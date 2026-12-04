@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: kdenetwork-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:13+0000\n"
-"PO-Revision-Date: 2026-11-16 19:17+0300\n"
+"PO-Revision-Date: 2026-12-03 21:06+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -37,7 +37,7 @@ msgstr "Dizgi"
 #: conf/autopastemodel.cpp:176
 #, kde-format
 msgid "Syntax"
-msgstr "Sözdizim"
+msgstr "Söz dizimi"
 
 #: conf/autopastemodel.cpp:209 conf/integrationpreferences.cpp:38
 #, kde-format
@@ -2864,7 +2864,7 @@ msgstr "Dosya sonlarını değiştir"
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:19
 #, kde-format
 msgid "Change string:"
-msgstr "Diziyi değiştir:"
+msgstr "Dizgeyi değiştir:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:33
@@ -2904,7 +2904,7 @@ msgstr "%1, %2 olmalı"
 #, kde-format
 msgctxt "the string that is used to modify an url"
 msgid "Change string"
-msgstr "Diziyi değiştir"
+msgstr "Dizgeyi değiştir"
 
 #: transfer-plugins/checksumsearch/dlgchecksumsearch.cpp:178
 #, kde-format
@@ -3606,7 +3606,7 @@ msgstr "Arşivler"
 #, kde-format
 msgctxt "of a filter, e.g. RegExp or Wildcard"
 msgid "Pattern Syntax"
-msgstr "Dizgi Sözdizimi"
+msgstr "Dizgi Söz Dizimi"
 
 #: ui/linkview/kget_linkview.cpp:75
 #, kde-format
