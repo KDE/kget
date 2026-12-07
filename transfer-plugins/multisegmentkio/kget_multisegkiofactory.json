@@ -37,6 +37,7 @@
                 "Name[sv]": "Manolo Valdes",
                 "Name[tr]": "Manolo Valdes",
                 "Name[uk]": "Manolo Valdes",
+                "Name[uz]": "Manolo Valdes",
                 "Name[zh_CN]": "Manolo Valdes",
                 "Name[zh_TW]": "Manolo Valdes"
             }
@@ -77,6 +78,7 @@
         "Description[sv]": "Flertrådigt insticksprogram för nerladdning av filer",
         "Description[tr]": "Çok parçacıklı dosya indirme eklentisi",
         "Description[uk]": "Додаток отримання файлів у декілька потоків",
+        "Description[uz]": "Köp oqimli fayl yuklab oliş plagini",
         "Description[zh_CN]": "多线程文件下载插件",
         "Description[zh_TW]": "多緒檔案下載外掛程式",
         "EnabledByDefault": true,
@@ -141,6 +143,7 @@
         "Name[tr]": "Çoklu Bölütlü KIO",
         "Name[ug]": "كۆپ بۆلەك KIO",
         "Name[uk]": "Багатосегментний KIO",
+        "Name[uz]": "Köp segmentli KIO",
         "Name[zh_CN]": "多段式 KIO",
         "Name[zh_TW]": "多段式 KIO"
     },

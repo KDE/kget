@@ -37,6 +37,7 @@
                 "Name[sv]": "Lukas Appelhans",
                 "Name[tr]": "Lukas Appelhans",
                 "Name[uk]": "Lukas Appelhans",
+                "Name[uz]": "Lukas Appelhans",
                 "Name[zh_CN]": "Lukas Appelhans",
                 "Name[zh_TW]": "Lukas Appelhans"
             }
@@ -77,6 +78,7 @@
         "Description[sv]": "Gör det möjligt att ladda ner filer med användning av Bittorrent",
         "Description[tr]": "Dosyaların Bittorrent kullanarak indirilebilmesine olanak tanır",
         "Description[uk]": "Надає змогу отримувати файли за допомогою Bittorrent",
+        "Description[uz]": "Fayllarni BitTorrent yordamida yuklab oliş imkonini beradi",
         "Description[zh_CN]": "允许使用 Bittorrent 协议下载文件",
         "Description[zh_TW]": "允許使用 Bittorrent 下載檔案",
         "EnabledByDefault": true,
@@ -141,6 +143,7 @@
         "Name[th]": "บิททอร์เรนท์",
         "Name[tr]": "Bittorrent",
         "Name[uk]": "Bittorrent",
+        "Name[uz]": "BitTorrent",
         "Name[zh_CN]": "BitTorrent",
         "Name[zh_TW]": "Bittorrent"
     },
