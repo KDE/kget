@@ -1,235 +1,228 @@
 # translation of kget.po to Uzbek
 # Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2007.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kget\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2007-02-03 14:08+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: conf/autopastemodel.cpp:174
 #, kde-format
 msgid "Pattern"
-msgstr ""
+msgstr "Andoza"
 
 #: conf/autopastemodel.cpp:176
 #, kde-format
 msgid "Syntax"
-msgstr ""
+msgstr "Sintaksis"
 
 #: conf/autopastemodel.cpp:209 conf/integrationpreferences.cpp:38
 #, kde-format
 msgid "Escape sequences"
-msgstr ""
+msgstr "Ekranlaş ketma-ketliklari"
 
 #: conf/autopastemodel.cpp:209 conf/integrationpreferences.cpp:39
 #, kde-format
 msgid "Regular expression"
-msgstr ""
+msgstr "Doimiy ifoda"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutomaticDeletionEnabled)
 #: conf/dlgadvanced.ui:19
 #, kde-format
 msgid "Automatically delete all transfer history older than:"
-msgstr ""
+msgstr "Bundan eski bölgan barça ötkazmalar tarixini avtomatik öçiriş:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableSystemTray)
 #: conf/dlgadvanced.ui:36
-#, fuzzy, kde-format
+#, kde-format
 msgid "Enable system tray icon"
-msgstr "Animatsiyadan foydalanish"
+msgstr "Tizim patnisi belgisini yoqiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AfterFinishActionEnabled)
 #: conf/dlgadvanced.ui:45
-#, fuzzy, kde-format
-#| msgid "All the downloads are finished."
+#, kde-format
 msgid "Execute action after all downloads have been finished:"
-msgstr "Hamma yozib olish vazifalari bajarildi."
+msgstr "Barça yuklab olişlar tugagandan söng amalni bajariş:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_AfterFinishAction)
 #: conf/dlgadvanced.ui:53 mainwindow.cpp:360 ui/droptarget.cpp:95
-#, fuzzy, kde-format
-#| msgid "KGet"
+#, kde-format
 msgid "Quit KGet"
-msgstr "KGet"
+msgstr "KGet’dan çiqiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: conf/dlgadvanced.ui:61
-#, fuzzy, kde-format
+#, kde-format
 msgid "At startup:"
-msgstr "Qaytadan bosh&lash"
+msgstr "Işga tuşganda:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_StartupAction)
 #: conf/dlgadvanced.ui:69
-#, fuzzy, kde-format
+#, kde-format
 msgid "Restore Download State"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş holatini tiklaş"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_StartupAction)
 #: conf/dlgadvanced.ui:74
-#, fuzzy, kde-format
+#, kde-format
 msgid "Start All Downloads"
-msgstr "Qisman yozib olinganni belgilash"
+msgstr "Barça yuklab olişlarni boşlaş"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_StartupAction)
 #: conf/dlgadvanced.ui:79
-#, fuzzy, kde-format
+#, kde-format
 msgid "Stop All Downloads"
-msgstr "Qisman yozib olinganni belgilash"
+msgstr "Barça yuklab olişlarni töxtatiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: conf/dlgadvanced.ui:90
-#, fuzzy, kde-format
+#, kde-format
 msgid "History backend:"
-msgstr "Vazifani ochish:"
+msgstr "Tarix backendi:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_EnableKUIServerIntegration)
 #: conf/dlgadvanced.ui:99
 #, kde-format
 msgid "Enable KDE Global Progress Tracking"
-msgstr ""
+msgstr "KDE global jarayon kuzatuvini yoqiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_ExportSingleTransfer)
 #: conf/dlgadvanced.ui:111
 #, kde-format
 msgid "Show every single download "
-msgstr ""
+msgstr "Har bir alohida yuklab olişni körsatiş "
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_ExportGlobalJob)
 #: conf/dlgadvanced.ui:118
 #, kde-format
 msgid "Show overall progress"
-msgstr ""
+msgstr "Umumiy jarayonni körsatiş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: conf/dlgadvanced.ui:128
 #, kde-format
 msgid "Handle existing Files/Transfers"
-msgstr ""
+msgstr "Mavjud fayllar/ötkazmalar bilan işlaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_FilesAlwaysAsk)
 #: conf/dlgadvanced.ui:134
 #, kde-format
 msgid "Always ask"
-msgstr ""
+msgstr "Har doim söralsin"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_FilesAutomaticRename)
 #: conf/dlgadvanced.ui:141
-#, fuzzy, kde-format
-#| msgid "Automation Options"
+#, kde-format
 msgid "Automatic rename"
-msgstr "Avtomatlashtirish moslamalari"
+msgstr "Avtomatik qayta nomlaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_FilesOverwrite)
 #: conf/dlgadvanced.ui:148
 #, kde-format
 msgid "Overwrite"
-msgstr "Almashtirish"
+msgstr "Qayta yoziş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_ShowDropTarget)
 #: conf/dlgappearance.ui:17
 #, kde-format
 msgid "Use Drop Target"
-msgstr ""
+msgstr "Taşlaş nişonidan (Drop Target) foydalaniş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AnimateDropTarget)
 #: conf/dlgappearance.ui:29
-#, fuzzy, kde-format
+#, kde-format
 msgid "Enable animations"
-msgstr "Animatsiyadan foydalanish"
+msgstr "Animatsiyadan foydalaniş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DirectoriesAsSuggestion)
 #: conf/dlggroups.ui:17
 #, kde-format
 msgid "Use default folders for groups as suggestion"
-msgstr ""
+msgstr "Guruhlar uçun standart jildlardan taklif sifatida foydalaniş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AskForDestination)
 #: conf/dlggroups.ui:24
 #, kde-format
 msgid "Ask for destination if there are no default folders"
-msgstr ""
+msgstr "Agar standart jildlar bölmasa, manzilni söraş"
 
 #. i18n: ectx: property (text), widget (QPushButton, rename)
 #: conf/dlggroups.ui:52 ui/transfersettingsdialog.ui:152
-#, fuzzy, kde-format
+#, kde-format
 msgid "Rename"
-msgstr "Andoza jild"
+msgstr "Qayta nomlaş"
 
 #. i18n: ectx: property (text), widget (KIconButton, selectIcon)
 #: conf/dlggroups.ui:65
 #, kde-format
 msgid "Select Icon..."
-msgstr ""
+msgstr "Nişonçani tanlaş..."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_KonquerorIntegration)
 #: conf/dlgintegration.ui:17
-#, fuzzy, kde-format
+#, kde-format
 msgid "Use as download manager for Konqueror"
-msgstr "Konqueror orqali yozib olish uchun KGet dasturidan foydalanish"
+msgstr "Konqueror uçun yuklab oliş menejeri sifatida işlatiş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_AutoPaste)
 #: conf/dlgintegration.ui:24
-#, fuzzy, kde-format
+#, kde-format
 msgid "Monitor Clipboard for Files to Download"
-msgstr "Yozib olish uchun fayl tanlanmagan."
+msgstr "Yuklab oliş uçun fayllarni almaşuv buferidan kuzatiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: conf/dlgintegration.ui:36
 #, kde-format
 msgid "Case sensitive:"
-msgstr ""
+msgstr "Registrga sezgir:"
 
 #. i18n: ectx: property (text), widget (QPushButton, increase)
 #: conf/dlgintegration.ui:93 conf/verificationpreferences.cpp:35
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "&Increase Priority"
-msgstr "Shrift:"
+msgstr "Ustuvorlikni &oşiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, decrease)
 #: conf/dlgintegration.ui:100 conf/verificationpreferences.cpp:36
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "&Decrease Priority"
-msgstr "Shrift:"
+msgstr "Ustuvorlikni &kamaytiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, lbl_maxnum)
 #: conf/dlgnetwork.ui:19
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgid "Maximum downloads per group:"
-msgstr "Yozib olish bajarildi"
+msgstr "Har bir guruhdagi maksimal yuklab olişlar:"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_MaxConnections)
 #: conf/dlgnetwork.ui:26
-#, fuzzy, kde-format
-#| msgid "Limits"
+#, kde-format
 msgctxt "no limit for maximum downloads has been set"
 msgid "No limit"
-msgstr "Cheklovlar"
+msgstr "Çeklov yöq"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_SpeedLimit)
 #: conf/dlgnetwork.ui:35
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Speed Limit"
-msgstr "Tezlik"
+msgstr "Tezlik çeklovi"
 
 #. i18n: ectx: property (text), widget (QLabel, dllimitlb)
 #: conf/dlgnetwork.ui:44
-#, fuzzy, kde-format
+#, kde-format
 msgid "Global &download limit:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Global &yuklab oliş çeklovi:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_GlobalDownloadLimit)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_GlobalUploadLimit)
@@ -241,255 +234,245 @@ msgstr "Yozib olish davom ettrildi"
 #: conf/dlgnetwork.ui:54 conf/dlgnetwork.ui:80 conf/dlgnetwork.ui:103
 #: ui/groupsettingsdialog.ui:90 ui/groupsettingsdialog.ui:109
 #: ui/transfersettingsdialog.ui:54 ui/transfersettingsdialog.ui:70
-#, fuzzy, kde-format
-#| msgid " %1 KB/s "
+#, kde-format
 msgid " KiB/s"
-msgstr " %1 Kb/s "
+msgstr " KiB/s"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: conf/dlgnetwork.ui:70
-#, fuzzy, kde-format
+#, kde-format
 msgid "Global &upload limit:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Global y&uklaş çeklovi:"
 
 #. i18n: ectx: property (text), widget (QLabel, lb_per_transfer)
 #: conf/dlgnetwork.ui:96
-#, fuzzy, kde-format
+#, kde-format
 msgid "Per transfer:"
-msgstr "&Vazifa"
+msgstr "Har bir ötkazma uçun:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_ReconnectOnBroken)
 #: conf/dlgnetwork.ui:119
-#, fuzzy, kde-format
+#, kde-format
 msgid "Reconnect on Broken Connection"
-msgstr "Aloqa uzilganda"
+msgstr "Ulaniş uzilganda qayta ulaniş"
 
 #. i18n: ectx: property (text), widget (QLabel, lb_retries_2)
 #: conf/dlgnetwork.ui:128
 #, kde-format
 msgid "Number of retries:"
-msgstr "Urinishlar soni:"
+msgstr "Qayta urinişlar soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, lb_after_2)
 #: conf/dlgnetwork.ui:142
-#, fuzzy, kde-format
+#, kde-format
 msgid "Retry after:"
-msgstr "Qayta ulanish vaqti:"
+msgstr "Qayta uriniş oraliği:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_ReconnectDelay)
 #: conf/dlgnetwork.ui:149
 #, kde-format
 msgid " sec"
-msgstr ""
+msgstr " soniya"
 
 #: conf/dlgwebinterface.cpp:44 conf/dlgwebinterface.cpp:56
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not open file for writing:\n"
-#| "%1"
+#, kde-format
 msgid "Could not open KWallet"
-msgstr ""
-"Yozish uchun faylni ochib boʻlmadi:\n"
-"%1"
+msgstr "KWallet’ni oçib bölmadi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_WebinterfaceEnabled)
 #: conf/dlgwebinterface.ui:29
-#, fuzzy, kde-format
+#, kde-format
 msgid "Enable Web Interface"
-msgstr "Animatsiyadan foydalanish"
+msgstr "Veb-interfeysni yoqiş"
 
 #. i18n: ectx: property (text), widget (QLabel, portLabel)
 #: conf/dlgwebinterface.ui:41
 #: transfer-plugins/bittorrent/btsettingswidget.ui:32
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "Port:"
-msgstr "Shrift:"
+msgstr "Port:"
 
 #. i18n: ectx: property (text), widget (QLabel, userLabel)
 #: conf/dlgwebinterface.ui:55
 #, kde-format
 msgid "User:"
-msgstr ""
+msgstr "Foydalanuvçi:"
 
 #. i18n: ectx: property (text), widget (QLabel, passwordLabel)
 #: conf/dlgwebinterface.ui:69
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "Parol:"
 
 #: conf/integrationpreferences.cpp:35
 #, kde-format
 msgid "Include"
-msgstr ""
+msgstr "Kiritiş"
 
 #: conf/integrationpreferences.cpp:36
 #, kde-format
 msgid "Exclude"
-msgstr ""
+msgstr "Istisno qiliş"
 
 #. i18n: ectx: label, entry (HistoryColumnWidths), group (Geometry)
 #: conf/kget.kcfg:185
 #, kde-format
 msgid "The width of the columns in the history view"
-msgstr ""
+msgstr "Tarix körinişidagi ustunlar kengligi"
 
 #: conf/pluginselector.cpp:23 conf/preferencesdialog.cpp:95
 #, kde-format
 msgid "Plugins"
-msgstr ""
+msgstr "Plaginlar"
 
 #: conf/preferencesdialog.cpp:57
 #, kde-format
 msgid "Xml"
-msgstr ""
+msgstr "Xml"
 
 #: conf/preferencesdialog.cpp:59
 #, kde-format
 msgid "Sqlite"
-msgstr ""
+msgstr "Sqlite"
 
 #: conf/preferencesdialog.cpp:62 mainwindow.cpp:365
 #, kde-format
 msgid "Turn Off Computer"
-msgstr ""
+msgstr "Kompyuterni öçiriş"
 
 #: conf/preferencesdialog.cpp:63 mainwindow.cpp:370
 #, kde-format
 msgid "Hibernate Computer"
-msgstr ""
+msgstr "Kompyuterni uyqu (hibernate) rejimiga ötkaziş"
 
 #: conf/preferencesdialog.cpp:64 mainwindow.cpp:375
 #, kde-format
 msgid "Suspend Computer"
-msgstr ""
+msgstr "Kompyuterni kutiş (suspend) rejimiga ötkaziş"
 
 #: conf/preferencesdialog.cpp:70
 #, kde-format
 msgid "Day(s)"
-msgstr ""
+msgstr "Kun"
 
 #: conf/preferencesdialog.cpp:71
 #, kde-format
 msgid "Hour(s)"
-msgstr ""
+msgstr "Soat"
 
 #: conf/preferencesdialog.cpp:72
 #, kde-format
 msgid "Minute(s)"
-msgstr ""
+msgstr "Daqiqa"
 
 #: conf/preferencesdialog.cpp:73
 #, kde-format
 msgid "Second(s)"
-msgstr ""
+msgstr "Soniya"
 
 #: conf/preferencesdialog.cpp:85
 #, kde-format
 msgid "Appearance"
-msgstr ""
+msgstr "Taşqi köriniş"
 
 #: conf/preferencesdialog.cpp:85
 #, kde-format
 msgid "Change appearance settings"
-msgstr ""
+msgstr "Taşqi köriniş sozlamalarini özgartiriş"
 
 #: conf/preferencesdialog.cpp:86
 #, kde-format
 msgid "Groups"
-msgstr ""
+msgstr "Guruhlar"
 
 #: conf/preferencesdialog.cpp:86
 #, kde-format
 msgid "Manage the groups"
-msgstr ""
+msgstr "Guruhlarni boşqariş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, networkGroupBox)
 #: conf/preferencesdialog.cpp:87
 #: transfer-plugins/bittorrent/btsettingswidget.ui:23
 #, kde-format
 msgid "Network"
-msgstr ""
+msgstr "Tarmoq"
 
 #: conf/preferencesdialog.cpp:87
-#, fuzzy, kde-format
+#, kde-format
 msgid "Network and Downloads"
-msgstr "Qisman yozib olinganni belgilash"
+msgstr "Tarmoq va yuklab olişlar"
 
 #: conf/preferencesdialog.cpp:88
 #, kde-format
 msgid "Web Interface"
-msgstr ""
+msgstr "Veb-interfeys"
 
 #: conf/preferencesdialog.cpp:88
 #, kde-format
 msgid "Control KGet over a Network or the Internet"
-msgstr ""
+msgstr "KGet’ni tarmoq yoki Internet orqali boşqariş"
 
 #: conf/preferencesdialog.cpp:89
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Verification"
-msgstr "Manzil:"
+msgstr "Tekşiriş"
 
 #: conf/preferencesdialog.cpp:91 conf/preferencesdialog.cpp:93
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "integration of KGet with other applications"
 msgid "Integration"
-msgstr "Konqueror'ga bogʻlash"
+msgstr "Integratsiya"
 
 #: conf/preferencesdialog.cpp:94
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "Advanced Options"
 msgid "Advanced"
-msgstr "Qoʻshimcha"
+msgstr "Qöşimça"
 
 #: conf/preferencesdialog.cpp:94
 #, kde-format
 msgid "Advanced Options"
-msgstr "Qoʻshimcha moslamalar"
+msgstr "Qöşimça parametrlar"
 
 #: conf/preferencesdialog.cpp:95
-#, fuzzy, kde-format
+#, kde-format
 msgid "Transfer Plugins"
-msgstr "Vazifani ochish:"
+msgstr "Ötkazma plaginlari"
 
 #: conf/transfersgrouptree.cpp:112 conf/transfersgrouptree.cpp:116
-#, fuzzy, kde-format
+#, kde-format
 msgid "New Group"
-msgstr "Andoza jild"
+msgstr "Yangi guruh"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_ChecksumAutomaticVerification)
 #: conf/verificationpreferences.ui:17
-#, fuzzy, kde-format
-#| msgid "Automation Options"
+#, kde-format
 msgid "Automatic checksums verification"
-msgstr "Avtomatlashtirish moslamalari"
+msgstr "Nazorat summalarini avtomatik tekşiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: conf/verificationpreferences.ui:32
 #, kde-format
 msgid "Used checksum:"
-msgstr ""
+msgstr "Işlatilgan nazorat summasi:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_4)
 #: conf/verificationpreferences.ui:51
 #, kde-format
 msgid "Weak (fastest)"
-msgstr ""
+msgstr "Zaif (eng tez)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_5)
 #: conf/verificationpreferences.ui:61
 #, kde-format
 msgid "Strong (recommended)"
-msgstr ""
+msgstr "Kuçli (tavsiya etiladi)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_6)
 #: conf/verificationpreferences.ui:71
 #, kde-format
 msgid "Strongest (slowest)"
-msgstr ""
+msgstr "Eng kuçli (eng sekin)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, signatureGroup)
 #. i18n: ectx: property (title), widget (QGroupBox, sigGroup)
@@ -498,27 +481,25 @@ msgstr ""
 #: ui/transfersettingsdialog.ui:172
 #, kde-format
 msgid "Signature"
-msgstr ""
+msgstr "Imzo"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SignatureAutomaticVerification)
 #: conf/verificationpreferences.ui:93
-#, fuzzy, kde-format
-#| msgid "Automation Options"
+#, kde-format
 msgid "Automatic verification"
-msgstr "Avtomatlashtirish moslamalari"
+msgstr "Avtomatik tekşiriş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SignatureAutomaticDownloading)
 #: conf/verificationpreferences.ui:100
 #, kde-format
 msgid "Automatic downloading of missing keys"
-msgstr ""
+msgstr "Yöqolgan kalitlarni avtomatik yuklab oliş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: conf/verificationpreferences.ui:123
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Keyservers:"
-msgstr "Tezlik"
+msgstr "Kalit serverlari:"
 
 #: core/datasourcefactory.cpp:269 core/datasourcefactory.cpp:580
 #: core/kget.cpp:1336 transfer-plugins/metalink/metalink.cpp:193
@@ -528,60 +509,63 @@ msgstr "Tezlik"
 #: ui/metalinkcreator/metalinkcreator.cpp:159
 #, kde-format
 msgid "Error"
-msgstr ""
+msgstr "Xato"
 
 #: core/datasourcefactory.cpp:269
 #, kde-format
 msgid "Filesize is larger than maximum file size supported by VFAT."
 msgstr ""
+"Fayl ölçami VFAT tomonidan qöllab-quvvatlanadigan maksimal fayl ölçamidan "
+"katta."
 
 #: core/datasourcefactory.cpp:579
 #, kde-format
 msgctxt "A mirror is removed when the file has the wrong download size"
 msgid "%1 removed as it did report a wrong file size."
-msgstr ""
+msgstr "%1 notöğri fayl ölçamini bildirgani sababli olib taşlandi."
 
 #: core/filemodel.cpp:248
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "file in a filesystem"
 msgid "File"
-msgstr "&Faylni ochish"
+msgstr "Fayl"
 
 #: core/filemodel.cpp:248
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "status of the download"
 msgid "Status"
-msgstr "Qaytadan bosh&lash"
+msgstr "Holati"
 
 #: core/filemodel.cpp:248
-#, fuzzy, kde-format
-#| msgid " Size: %1 "
+#, kde-format
 msgctxt "size of the download"
 msgid "Size"
-msgstr " Hajmi: %1 "
+msgstr "Ölçami"
 
 #: core/filemodel.cpp:249
 #, kde-format
 msgctxt "checksum of a file"
 msgid "Checksum"
-msgstr ""
+msgstr "Tekşiruv summasi"
 
 #: core/filemodel.cpp:249
 #, kde-format
 msgctxt "signature of a file"
 msgid "Signature"
-msgstr ""
+msgstr "Imzo"
 
 #: core/keydownloader.cpp:73
 #, kde-format
 msgid ""
 "No server for downloading keys is specified in settings. Downloading aborted."
 msgstr ""
+"Sozlamalarda kalitlarni yuklab oliş uçun server körsatilmagan. Yuklab oliş "
+"töxtatildi."
 
 #: core/keydownloader.cpp:73 core/keydownloader.cpp:93
 #, kde-format
 msgid "No key server"
-msgstr ""
+msgstr "Kalit serveri yöq"
 
 #: core/keydownloader.cpp:92
 #, kde-format
@@ -589,26 +573,29 @@ msgid ""
 "No useful key server found, key not downloaded. Add more servers to the "
 "settings or restart KGet and retry downloading."
 msgstr ""
+"Foydali kalit serveri topilmadi, kalit yuklab olinmadi. Sozlamalarga köproq "
+"server qöşing yoki KGet’ni qayta işga tuşirib yuklab olişni qayta urinib "
+"köring."
 
 #: core/kget.cpp:114
-#, fuzzy, kde-format
+#, kde-format
 msgid "Are you sure that you want to remove the group named %1?"
-msgstr "Rostdan ham ushbu vazifalarni olib tashlashni istaysizmi?"
+msgstr "%1 nomli guruhni olib taşlaşga işonçingiz komilmi?"
 
 #: core/kget.cpp:115
-#, fuzzy, kde-format
+#, kde-format
 msgid "Remove Group"
-msgstr "Andoza jild"
+msgstr "Guruhni olib taşlaş"
 
 #: core/kget.cpp:141
-#, fuzzy, kde-format
+#, kde-format
 msgid "Are you sure that you want to remove the following groups?"
-msgstr "Rostdan ham ushbu vazifalarni olib tashlashni istaysizmi?"
+msgstr "Quyidagi guruhlarni olib taşlaşga işonçingiz komilmi?"
 
 #: core/kget.cpp:143
-#, fuzzy, kde-format
+#, kde-format
 msgid "Remove groups"
-msgstr "Andoza jild"
+msgstr "Guruhlarni olib taşlaş"
 
 #: core/kget.cpp:248
 #, kde-format
@@ -616,46 +603,47 @@ msgid ""
 "<p>The following transfer has been added to the download list:</p><p style="
 "\"font-size: small;\">%1</p>"
 msgstr ""
+"<p>Quyidagi ötkazma yuklab oliş röyxatiga qöşildi:</p><p style=\"font-size: "
+"small;\">%1</p>"
 
 #: core/kget.cpp:250 core/kget.cpp:343
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download added"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş qöşildi"
 
 #: core/kget.cpp:338
 #, kde-format
 msgid "<p>The following transfer has been added to the download list:</p>"
-msgstr ""
+msgstr "<p>Quyidagi ötkazma yuklab oliş röyxatiga qöşildi:</p>"
 
 #: core/kget.cpp:340
 #, kde-format
 msgid "<p>The following transfers have been added to the download list:</p>"
-msgstr ""
+msgstr "<p>Quyidagi ötkazmalar yuklab oliş röyxatiga qöşildi:</p>"
 
 #: core/kget.cpp:502 core/kget.cpp:544
-#, fuzzy, kde-format
+#, kde-format
 msgid "My Downloads"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Mening yuklab olişlarim"
 
 #: core/kget.cpp:553
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "The file %1 already exists.\n"
 "Overwrite?"
 msgstr ""
-"Quyidagi fayl allaqachon mavjud:\n"
-"%1\n"
-"Uni almashtirishni istaysizmi?"
+"%1 fayli allaqaçon mavjud.\n"
+"Ustiga yozilsinmi?"
 
 #: core/kget.cpp:554
 #, kde-format
 msgid "Overwrite existing file?"
-msgstr ""
+msgstr "Mavjud fayl ustiga yozilsinmi?"
 
 #: core/kget.cpp:575 ui/metalinkcreator/metalinkcreator.cpp:159
 #, kde-format
 msgid "Unable to save to: %1"
-msgstr ""
+msgstr "Şu yerga saqlab bölmadi: %1"
 
 #: core/kget.cpp:870
 #, kde-format
@@ -666,33 +654,38 @@ msgid_plural ""
 "<p>The following URLs cannot be downloaded, their protocols are not "
 "supported by KGet:</p>"
 msgstr[0] ""
+"<p>Quyidagi URL manzilini yuklab olib bölmaydi, uning protokoli KGet "
+"tomonidan qöllab-quvvatlanmaydi:</p>"
+msgstr[1] ""
+"<p>Quyidagi URL manzillarini yuklab olib bölmaydi, ularning protokollari "
+"KGet tomonidan qöllab-quvvatlanmaydi:</p>"
 
 #: core/kget.cpp:880
 #, kde-format
 msgid "Protocol unsupported"
-msgstr ""
+msgstr "Protokol qöllab-quvvatlanmaydi"
 
 #: core/kget.cpp:933 ui/newtransferdialog.cpp:52
-#, fuzzy, kde-format
+#, kde-format
 msgid "New Download"
-msgstr "Qaytadan yozib olish"
+msgstr "Yangi yuklab oliş"
 
 #: core/kget.cpp:933
 #, kde-format
 msgid "Enter URL:"
-msgstr ""
+msgstr "URL manzilini kiriting:"
 
 #: core/kget.cpp:953
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Directory"
-msgstr ""
+msgstr "Jildni tanlaş"
 
 #: core/kget.cpp:974
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
-msgstr ""
+msgstr "Boşqaça saqlaş"
 
 #: core/kget.cpp:986 core/urlchecker.cpp:366
 #, kde-format
@@ -700,19 +693,16 @@ msgid ""
 "Malformed URL:\n"
 "%1"
 msgstr ""
-"Notoʻgʻri URL:\n"
+"Notöğri URL:\n"
 "%1"
 
 #: core/kget.cpp:992 core/urlchecker.cpp:368
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Malformed URL, protocol missing:\n"
 "%1"
 msgstr ""
-"Notoʻgʻri URL:\n"
+"Notöğri URL, protokol yetişmayapti:\n"
 "%1"
 
 #: core/kget.cpp:1003 core/urlchecker.cpp:424
@@ -724,27 +714,32 @@ msgid ""
 "\n"
 "Download it again?"
 msgstr ""
+"Siz allaqaçon uşbu joydan yuklab olişni yakunlagansiz: \n"
+"\n"
+"%1\n"
+"\n"
+"Qayta yuklab olinsinmi?"
 
 #: core/kget.cpp:1004 core/urlchecker.cpp:639
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download it again?"
-msgstr "Qaytadan yozib olish"
+msgstr "Qayta yuklab olinsinmi?"
 
 #: core/kget.cpp:1005 core/kget.cpp:1018 core/kget.cpp:1073
 #: transfer-plugins/kio/transferKio.cpp:277
 #: transfer-plugins/metalink/metalink.cpp:116
 #: transfer-plugins/metalink/metalinkxml.cpp:113
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:264
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Download Again"
-msgstr "Qaytadan yozib olish"
+msgstr "Qayta yuklab oliş"
 
 #: core/kget.cpp:1006 core/kget.cpp:1019 core/kget.cpp:1074
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip"
-msgstr ""
+msgstr "Ötkazib yuboriş"
 
 #: core/kget.cpp:1016 core/urlchecker.cpp:426
 #, kde-format
@@ -755,16 +750,21 @@ msgid ""
 "\n"
 "Delete it and download again?"
 msgstr ""
+"Sizda uşbu joydan yuklab oliş jarayoni ketmoqda: \n"
+"\n"
+"%1\n"
+"\n"
+"Uni öçirib qayta yuklab olinsinmi?"
 
 #: core/kget.cpp:1017 core/urlchecker.cpp:636
-#, fuzzy, kde-format
+#, kde-format
 msgid "Delete it and download again?"
-msgstr "Qaytadan yozib olish"
+msgstr "Öçirib qayta yuklab olinsinmi?"
 
 #: core/kget.cpp:1039 core/kget.cpp:1044
 #, kde-format
 msgid "Directory is not writable"
-msgstr ""
+msgstr "Jildga yozib bölmaydi"
 
 #: core/kget.cpp:1071
 #, kde-format
@@ -773,42 +773,41 @@ msgid ""
 "\n"
 "Download and delete the previous one?"
 msgstr ""
+"Siz uşbu faylni allaqaçon boşqa joydan yuklab olgansiz.\n"
+"\n"
+"Yuklab olib, oldingisini öçiraymi?"
 
 #: core/kget.cpp:1072 core/urlchecker.cpp:648
-#, fuzzy, kde-format
+#, kde-format
 msgid "File already downloaded. Download anyway?"
-msgstr ""
-"URL allaqachon yozib olingan\n"
-"%1\n"
-"Uni qaytadan yozib olishni istaysizmi?"
+msgstr "Fayl allaqaçon yuklab olingan. Baribir yuklab olinsinmi?"
 
 #: core/kget.cpp:1083
 #, kde-format
 msgid "You are already downloading the same file"
-msgstr ""
+msgstr "Siz allaqaçon xuddi şu faylni yuklab olmoqdasiz"
 
 #: core/kget.cpp:1089 core/kget.cpp:1091 core/urlchecker.cpp:651
 #: core/urlchecker.cpp:733 transfer-plugins/metalink/abstractmetalink.cpp:477
 #: transfer-plugins/metalink/metalink.cpp:662
-#, fuzzy, kde-format
-#| msgid "File Already exists"
+#, kde-format
 msgid "File already exists"
-msgstr "Fayl allaqachon mavjud"
+msgstr "Fayl allaqaçon mavjud"
 
 #: core/kget.cpp:1177
 #, kde-format
 msgid "Internet connection established, resuming transfers."
-msgstr ""
+msgstr "Internetga ulaniş tiklandi, ötkazmalar davom ettirilmoqda."
 
 #: core/kget.cpp:1180
 #, kde-format
 msgid "No internet connection, stopping transfers."
-msgstr ""
+msgstr "Internetga ulaniş yöq, ötkazmalar töxtatilmoqda."
 
 #: core/kget.cpp:1192
 #, kde-format
 msgid "Plugin loader could not load the plugin %1: %2."
-msgstr ""
+msgstr "Plagin yuklovçisi %1 plaginini yuklay olmadi: %2."
 
 #: core/kget.cpp:1203
 #, kde-format
@@ -817,9 +816,9 @@ msgid ""
 "%1\n"
 "as it is a directory."
 msgstr ""
-"Quyidagi oʻchirilmaydi\n"
+"Jild bölgani uçun\n"
 "%1\n"
-"chunki u jild."
+"öçirilmayapti."
 
 #: core/kget.cpp:1212
 #, kde-format
@@ -828,9 +827,9 @@ msgid ""
 "%1\n"
 "as it is not a local file."
 msgstr ""
-"Quyidagi oʻchirilmaydi\n"
+"Mahalliy fayl bölmagani uçun\n"
 "%1\n"
-"chunki u lokal fayl."
+"öçirilmayapti."
 
 #: core/kget.cpp:1324
 #, kde-format
@@ -838,24 +837,25 @@ msgid ""
 "<p>The following file has finished downloading:</p><p style=\"font-size: "
 "small;\">%1</p>"
 msgstr ""
+"<p>Quyidagi faylni yuklab oliş yakunlandi:</p><p style=\"font-size: small;\">"
+"%1</p>"
 
 #: core/kget.cpp:1326
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgid "Download completed"
-msgstr "Yozib olish bajarildi"
+msgstr "Yuklab oliş tugallandi"
 
 #: core/kget.cpp:1330
 #, kde-format
 msgid ""
 "<p>The following transfer has been started:</p><p style=\"font-size: small;"
 "\">%1</p>"
-msgstr ""
+msgstr "<p>Quyidagi ötkazma boşlandi:</p><p style=\"font-size: small;\">%1</p>"
 
 #: core/kget.cpp:1332
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download started"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş boşlandi"
 
 #: core/kget.cpp:1337
 #, kde-format
@@ -864,74 +864,72 @@ msgid ""
 "size: small;\">%1</p><p>The error message is:</p><p style=\"font-size: small;"
 "\">%2</p>"
 msgstr ""
+"<p>Quyidagi ötkazmada xatolik yuz berdi:</p><p style=\"font-size: small;\">"
+"%1</p><p>Xatolik xabari:</p><p style=\"font-size: small;\">%2</p>"
 
 #: core/kget.cpp:1345
-#, fuzzy, kde-format
-#| msgid "Open Transfer"
+#, kde-format
 msgctxt "@action:button"
 msgid "Resolve"
-msgstr "Vazifani ochish"
+msgstr "Hal qiliş"
 
 #: core/kget.cpp:1395
-#, fuzzy, kde-format
-#| msgid "All the downloads are finished."
+#, kde-format
 msgid "KGet is now closing, as all downloads have completed."
-msgstr "Hamma yozib olish vazifalari bajarildi."
+msgstr "Barça yuklab olişlar yakunlangani sababli KGet hozir yopilmoqda."
 
 #: core/kget.cpp:1402
-#, fuzzy, kde-format
-#| msgid "All the downloads are finished."
+#, kde-format
 msgid "The computer will now turn off, as all downloads have completed."
-msgstr "Hamma yozib olish vazifalari bajarildi."
+msgstr "Barça yuklab olişlar yakunlangani sababli kompyuter hozir öçiriladi."
 
 #: core/kget.cpp:1404
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Shutting down computer"
 msgid "Shutdown"
-msgstr "Avto-chiqish usuli yoqildi."
+msgstr "Öçiriş"
 
 #: core/kget.cpp:1409
-#, fuzzy, kde-format
-#| msgid "All the downloads are finished."
+#, kde-format
 msgid "The computer will now suspend to disk, as all downloads have completed."
-msgstr "Hamma yozib olish vazifalari bajarildi."
+msgstr ""
+"Barça yuklab olişlar yakunlangani sababli kompyuter hozir diskka uyqu "
+"rejimiga ötadi."
 
 #: core/kget.cpp:1411
 #, kde-format
 msgctxt "Hibernating computer"
 msgid "Hibernating"
-msgstr ""
+msgstr "Uyqu rejimiga ötilmoqda"
 
 #: core/kget.cpp:1416
-#, fuzzy, kde-format
-#| msgid "All the downloads are finished."
+#, kde-format
 msgid "The computer will now suspend to RAM, as all downloads have completed."
-msgstr "Hamma yozib olish vazifalari bajarildi."
+msgstr ""
+"Barça yuklab olişlar yakunlangani sababli kompyuter hozir tezkor xotiraga "
+"kutiş rejimiga ötadi."
 
 #: core/kget.cpp:1418
-#, fuzzy, kde-format
-#| msgid "Scheduling"
+#, kde-format
 msgctxt "Suspending computer"
 msgid "Suspending"
-msgstr "Rejalashtirilmoqda"
+msgstr "Kutiş rejimiga ötilmoqda"
 
 #: core/kget.cpp:1426
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgctxt "abort the proposed action"
 msgid "Abort"
-msgstr "Shrift:"
+msgstr "Töxtatiş (Bekor qiliş)"
 
 #: core/kget.cpp:1435
 #, kde-format
 msgid "<p>All transfers have been finished.</p>"
-msgstr ""
+msgstr "<p>Barça ötkazmalar yakunlandi.</p>"
 
 #: core/kget.cpp:1435
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgid "Downloads completed"
-msgstr "Yozib olish bajarildi"
+msgstr "Yuklab olişlar yakunlandi"
 
 #: core/kget.h:361 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:506
 #: ui/tray.cpp:44
@@ -940,42 +938,39 @@ msgid "KGet"
 msgstr "KGet"
 
 #: core/kgetglobaljob.cpp:56
-#, fuzzy, kde-format
+#, kde-format
 msgid "KGet is downloading %1 file"
 msgid_plural "KGet is downloading %1 files"
-msgstr[0] "Yozib olish boshqaruvchisi"
+msgstr[0] "KGet %1 ta faylni yuklab olmoqda"
+msgstr[1] "KGet %1 ta faylni yuklab olmoqda"
 
 #: core/kgetkjobadapter.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgid "KGet Transfer"
-msgstr "Vazifani ochish:"
+msgstr "KGet ötkazmasi"
 
 #: core/linkimporter.cpp:93
-#, fuzzy, kde-format
-#| msgid ""
-#| "Error while writing file:\n"
-#| "%1"
+#, kde-format
 msgid "Error trying to get %1"
-msgstr ""
-"Faylga yozishda xato roʻy berdi:\n"
-"%1"
+msgstr "%1 ni olişda xatolik"
 
 #: core/signature.cpp:230
 #, kde-format
 msgid "The key to verify the signature is missing, do you want to download it?"
 msgstr ""
+"Imzoni tekşiriş uçun kalit yetişmayapti, uni yuklab olişni xohlaysizmi?"
 
 #: core/signature.cpp:232
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Download"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş"
 
 #: core/signature.cpp:233
 #, kde-format
 msgctxt "@action:button"
 msgid "Continue Without"
-msgstr ""
+msgstr "Kalitsiz davom etiş"
 
 #: core/signature.cpp:256
 #, kde-format
@@ -983,59 +978,55 @@ msgid ""
 "The signature could not be verified for %1. See transfer settings for more "
 "information."
 msgstr ""
+"%1 uçun imzoni tekşirib bölmadi. Batafsil maʼlumot uçun ötkazma "
+"sozlamalariga qarang."
 
 #: core/signature.cpp:257
 #, kde-format
 msgid "Signature not verified"
-msgstr ""
+msgstr "Imzo tekşirilmadi"
 
 #: core/transfer.cpp:29
-#, fuzzy
 msgid "Downloading...."
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab olinmoqda...."
 
 #: core/transfer.cpp:30
-#, fuzzy
-#| msgid "De&lay"
 msgctxt "transfer state: delayed"
 msgid "Delayed"
-msgstr "K&echikish"
+msgstr "Keçiktirilgan"
 
 #: core/transfer.cpp:31 core/transfer.cpp:235 core/transfer.cpp:254
 #: transfer-plugins/bittorrent/bttransfer.cpp:313
 #: transfer-plugins/mmsthreads/mmstransfer.cpp:85
-#, fuzzy, kde-format
-#| msgid "Stopped"
+#, kde-format
 msgctxt "transfer state: stopped"
 msgid "Stopped"
-msgstr "Toʻxtatildi"
+msgstr "Töxtatilgan"
 
 #: core/transfer.cpp:32
-#, fuzzy
-#| msgid "Font:"
 msgctxt "transfer state: aborted"
 msgid "Aborted"
-msgstr "Shrift:"
+msgstr "Töxtatib qöyilgan"
 
 #: core/transfer.cpp:33 transfer-plugins/bittorrent/bttransfer.cpp:234
 #: transfer-plugins/bittorrent/bttransfer.cpp:311
-#, fuzzy, kde-format
-#| msgid "Finished"
+#, kde-format
 msgctxt "transfer state: finished"
 msgid "Finished"
 msgstr "Tugadi"
 
 #: core/transfer.cpp:35 transfer-plugins/bittorrent/bttransfer.cpp:184
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "changing the destination of the file"
 msgid "Changing destination"
-msgstr "M&anzilni ochish"
+msgstr "Manzil özgartirilmoqda"
 
 #: core/transfergrouphandler.cpp:94
 #, kde-format
 msgid "1 Item"
 msgid_plural "%1 Items"
-msgstr[0] ""
+msgstr[0] "1 ta element"
+msgstr[1] "%1 ta element"
 
 #: core/transfergrouphandler.cpp:108 core/transferhandler.cpp:140
 #: ui/transferdetails.cpp:93
@@ -1044,16 +1035,16 @@ msgid "%1/s"
 msgstr "%1/s"
 
 #: core/transfergrouphandler.cpp:163
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "start transfergroup downloads"
 msgid "Start"
-msgstr "Qaytadan bosh&lash"
+msgstr "Işga tuşiriş"
 
 #: core/transfergrouphandler.cpp:169
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "stop transfergroup downloads"
 msgid "Stop"
-msgstr "Toʻxtatildi"
+msgstr "Töxtatiş"
 
 #: core/transferhandler.cpp:129
 #: transfer-plugins/bittorrent/btdetailswidget.cpp:28
@@ -1076,48 +1067,45 @@ msgstr "Toʻxtatildi"
 #, kde-format
 msgctxt "not available"
 msgid "n/a"
-msgstr ""
+msgstr "mavjud emas"
 
 #: core/transferhandler.cpp:136 ui/transferdetails.cpp:89
 #, kde-format
 msgid "Stalled"
-msgstr "Toʻxtab qoldi"
+msgstr "Töxtab qolgan"
 
 #: core/transfertreemodel.cpp:625
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgctxt "name of download"
 msgid "Name"
 msgstr "Nomi"
 
 #: core/transfertreemodel.cpp:627
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "status of download"
 msgid "Status"
-msgstr "Qaytadan bosh&lash"
+msgstr "Holati"
 
 #: core/transfertreemodel.cpp:629
 #, kde-format
 msgctxt "size of download"
 msgid "Size"
-msgstr ""
+msgstr "Ölçami"
 
 #: core/transfertreemodel.cpp:631
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "progress of download"
 msgid "Progress"
-msgstr "Bajarish oynasi"
+msgstr "Jarayon"
 
 #: core/transfertreemodel.cpp:633
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgctxt "speed of download"
 msgid "Speed"
 msgstr "Tezlik"
 
 #: core/transfertreemodel.cpp:635
-#, fuzzy, kde-format
-#| msgid "Rem. Time"
+#, kde-format
 msgctxt "remaining time of download"
 msgid "Remaining Time"
 msgstr "Qolgan vaqt"
@@ -1130,74 +1118,60 @@ msgstr "Savol"
 #: core/urlchecker.cpp:60
 #, kde-format
 msgid "Appl&y to all"
-msgstr ""
+msgstr "Barçasiga qöl&laş"
 
 #: core/urlchecker.cpp:300 core/urlchecker.cpp:340
 #, kde-format
 msgid "No download directory specified."
-msgstr ""
+msgstr "Yuklab oliş jildi körsatilmagan."
 
 #: core/urlchecker.cpp:302
 #, kde-format
 msgid "Invalid download directory specified."
-msgstr ""
+msgstr "Notöğri yuklab oliş jildi körsatilgan."
 
 #: core/urlchecker.cpp:304
 #, kde-format
 msgid "Download directory is not writeable."
-msgstr ""
+msgstr "Yuklab oliş jildiga yozib bölmaydi."
 
 #: core/urlchecker.cpp:312 core/urlchecker.cpp:352
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "No download destination specified."
-msgstr "Manzil:"
+msgstr "Yuklab oliş manzili körsatilmagan."
 
 #: core/urlchecker.cpp:314
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Invalid download destination specified."
-msgstr "Manzil:"
+msgstr "Notöğri yuklab oliş manzili körsatilgan."
 
 #: core/urlchecker.cpp:316
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Download destination is not writeable."
-msgstr "Manzil:"
+msgstr "Yuklab oliş manziliga yozib bölmaydi."
 
 #: core/urlchecker.cpp:324 core/urlchecker.cpp:364 core/urlchecker.cpp:454
 #: core/urlchecker.cpp:468
 #, kde-format
 msgid "No URL specified."
-msgstr ""
+msgstr "URL manzil körsatilmagan."
 
 #: core/urlchecker.cpp:326
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.cpp:91
 #: transfer-plugins/bittorrent/bttransfer.cpp:275
-#, fuzzy, kde-format
-#| msgid "Malformed URL:\n"
+#, kde-format
 msgid "Malformed URL."
-msgstr "Notoʻgʻri URL:\n"
+msgstr "Notöğri URL."
 
 #: core/urlchecker.cpp:328
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid "Malformed URL, protocol missing."
-msgstr ""
-"Notoʻgʻri URL:\n"
-"%1"
+msgstr "Notöğri URL, protokol yetişmayapti."
 
 #: core/urlchecker.cpp:330
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid "Malformed URL, host missing."
-msgstr ""
-"Notoʻgʻri URL:\n"
-"%1"
+msgstr "Notöğri URL, xost yetişmayapti."
 
 #: core/urlchecker.cpp:342
 #, kde-format
@@ -1205,6 +1179,8 @@ msgid ""
 "Invalid download directory specified:\n"
 "%1"
 msgstr ""
+"Notöğri yuklab oliş jildi körsatilgan:\n"
+"%1"
 
 #: core/urlchecker.cpp:344
 #, kde-format
@@ -1212,42 +1188,40 @@ msgid ""
 "Download directory is not writeable:\n"
 "%1"
 msgstr ""
+"Yuklab oliş jildiga yozib bölmaydi:\n"
+"%1"
 
 #: core/urlchecker.cpp:354
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid ""
 "Invalid download destination specified:\n"
 "%1"
-msgstr "Manzil:"
+msgstr ""
+"Notöğri yuklab oliş manzili körsatilgan:\n"
+"%1"
 
 #: core/urlchecker.cpp:356
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid ""
 "Download destination is not writeable:\n"
 "%1"
-msgstr "Manzil:"
+msgstr ""
+"Yuklab oliş manziliga yozib bölmaydi:\n"
+"%1"
 
 #: core/urlchecker.cpp:370
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Malformed URL, host missing:\n"
 "%1"
 msgstr ""
-"Notoʻgʻri URL:\n"
+"Notöğri URL, xost yetişmayapti:\n"
 "%1"
 
 #: core/urlchecker.cpp:386 core/urlchecker.cpp:398
-#, fuzzy, kde-format
+#, kde-format
 msgid "File already exists. Overwrite it?"
-msgstr ""
-"Quyidagi fayl allaqachon mavjud:\n"
-"%1\n"
-"Uni almashtirishni istaysizmi?"
+msgstr "Fayl allaqaçon mavjud. Ustiga yozilsinmi?"
 
 #: core/urlchecker.cpp:388 core/urlchecker.cpp:414
 #, kde-format
@@ -1255,6 +1229,8 @@ msgid ""
 "You have already downloaded that file from another location.\n"
 "Download and delete the previous one?"
 msgstr ""
+"Siz uşbu faylni allaqaçon boşqa joydan yuklab olgansiz.\n"
+"Yuklab olib, oldingisini öçiraymi?"
 
 #: core/urlchecker.cpp:390 core/urlchecker.cpp:416
 #, kde-format
@@ -1262,12 +1238,16 @@ msgid ""
 "You are already downloading that file from another location.\n"
 "Download and delete the previous one?"
 msgstr ""
+"Siz allaqaçon uşbu faylni boşqa joydan yuklab olmoqdasiz.\n"
+"Yuklab olib, oldingisini öçiraymi?"
 
 #: core/urlchecker.cpp:400
 #, kde-format
 msgid ""
 "You have already completed a download from that location. Download it again?"
 msgstr ""
+"Siz allaqaçon uşbu joydan yuklab olişni yakunlagansiz. Qayta yuklab "
+"olinsinmi?"
 
 #: core/urlchecker.cpp:402
 #, kde-format
@@ -1275,78 +1255,60 @@ msgid ""
 "You have a download in progress from that location.\n"
 "Delete it and download again?"
 msgstr ""
+"Sizda uşbu joydan yuklab oliş jarayoni ketmoqda.\n"
+"Uni öçirib qayta yuklab olinsinmi?"
 
 #: core/urlchecker.cpp:412
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "File already exists:\n"
 "%1\n"
 "Overwrite it?"
 msgstr ""
-"Quyidagi fayl allaqachon mavjud:\n"
+"Fayl allaqaçon mavjud:\n"
 "%1\n"
-"Uni almashtirishni istaysizmi?"
+"Ustiga yozilsinmi?"
 
 #: core/urlchecker.cpp:456
-#, fuzzy, kde-format
-#| msgid "Malformed URL:\n"
+#, kde-format
 msgid "Malformed URLs."
-msgstr "Notoʻgʻri URL:\n"
+msgstr "Notöğri URL manzillar."
 
 #: core/urlchecker.cpp:458
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid "Malformed URLs, protocol missing."
-msgstr ""
-"Notoʻgʻri URL:\n"
-"%1"
+msgstr "Notöğri URL manzillar, protokol yetişmayapti."
 
 #: core/urlchecker.cpp:460
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid "Malformed URLs, host missing."
-msgstr ""
-"Notoʻgʻri URL:\n"
-"%1"
+msgstr "Notöğri URL manzillar, xost yetişmayapti."
 
 #: core/urlchecker.cpp:470
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Malformed URLs:\n"
 "%1"
 msgstr ""
-"Notoʻgʻri URL:\n"
+"Notöğri URL manzillar:\n"
 "%1"
 
 #: core/urlchecker.cpp:472
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Malformed URLs, protocol missing:\n"
 "%1"
 msgstr ""
-"Notoʻgʻri URL:\n"
+"Notöğri URL manzillar, protokol yetişmayapti:\n"
 "%1"
 
 #: core/urlchecker.cpp:474
-#, fuzzy, kde-format
-#| msgid ""
-#| "Malformed URL:\n"
-#| "%1"
+#, kde-format
 msgid ""
 "Malformed URLs, host missing:\n"
 "%1"
 msgstr ""
-"Notoʻgʻri URL:\n"
+"Notöğri URL manzillar, xost yetişmayapti:\n"
 "%1"
 
 #: core/urlchecker.cpp:476
@@ -1355,14 +1317,13 @@ msgid ""
 "Destinations are not writable:\n"
 "%1"
 msgstr ""
+"Manzillarga yozib bölmaydi:\n"
+"%1"
 
 #: core/urlchecker.cpp:500
-#, fuzzy, kde-format
+#, kde-format
 msgid "Files exist already. Overwrite them?"
-msgstr ""
-"Quyidagi fayl allaqachon mavjud:\n"
-"%1\n"
-"Uni almashtirishni istaysizmi?"
+msgstr "Fayllar allaqaçon mavjud. Ustiga yozilsinmi?"
 
 #: core/urlchecker.cpp:502
 #, kde-format
@@ -1370,6 +1331,8 @@ msgid ""
 "You have already completed downloads at those destinations. Download them "
 "again?"
 msgstr ""
+"Siz allaqaçon uşbu manzillarga yuklab olişni yakunlagansiz. Qayta yuklab "
+"olinsinmi?"
 
 #: core/urlchecker.cpp:504
 #, kde-format
@@ -1377,6 +1340,8 @@ msgid ""
 "You have downloads in progress to these destinations.\n"
 "Delete them and download again?"
 msgstr ""
+"Sizda uşbu manzillarga yuklab oliş jarayonlari ketmoqda.\n"
+"Ularni öçirib qayta yuklab olinsinmi?"
 
 #: core/urlchecker.cpp:512
 #, kde-format
@@ -1384,6 +1349,8 @@ msgid ""
 "You have already completed downloads from these locations. Download them "
 "again?"
 msgstr ""
+"Siz allaqaçon uşbu joylardan yuklab olişni yakunlagansiz. Qayta yuklab "
+"olinsinmi?"
 
 #: core/urlchecker.cpp:514
 #, kde-format
@@ -1391,6 +1358,8 @@ msgid ""
 "You have downloads in progress from these locations.\n"
 "Delete them and download again?"
 msgstr ""
+"Sizda uşbu joylardan yuklab oliş jarayonlari ketmoqda.\n"
+"Ularni öçirib qayta yuklab olinsinmi?"
 
 #: core/urlchecker.cpp:523
 #, kde-format
@@ -1399,6 +1368,9 @@ msgid ""
 "%1\n"
 "Overwrite them?"
 msgstr ""
+"Fayllar allaqaçon mavjud:\n"
+"%1\n"
+"Ustiga yozilsinmi?"
 
 #: core/urlchecker.cpp:525
 #, kde-format
@@ -1409,6 +1381,11 @@ msgid ""
 "\n"
 " Download them again?"
 msgstr ""
+"Siz allaqaçon uşbu manzillarga yuklab olişni yakunlagansiz: \n"
+"\n"
+"%1\n"
+"\n"
+" Qayta yuklab olinsinmi?"
 
 #: core/urlchecker.cpp:527
 #, kde-format
@@ -1419,6 +1396,11 @@ msgid ""
 "\n"
 "Delete them and download again?"
 msgstr ""
+"Sizda uşbu manzillarga yuklab oliş jarayonlari ketmoqda: \n"
+"\n"
+"%1\n"
+"\n"
+"Ularni öçirib qayta yuklab olinsinmi?"
 
 #: core/urlchecker.cpp:535
 #, kde-format
@@ -1429,6 +1411,11 @@ msgid ""
 "\n"
 "Download them again?"
 msgstr ""
+"Siz allaqaçon uşbu joylardan yuklab olişni yakunlagansiz: \n"
+"\n"
+"%1\n"
+"\n"
+"Qayta yuklab olinsinmi?"
 
 #: core/urlchecker.cpp:537
 #, kde-format
@@ -1439,30 +1426,34 @@ msgid ""
 "\n"
 "Delete them and download again?"
 msgstr ""
+"Sizda uşbu joylardan yuklab oliş jarayonlari ketmoqda: \n"
+"\n"
+"%1\n"
+"\n"
+"Ularni öçirib qayta yuklab olinsinmi?"
 
 #: core/verificationmodel.cpp:148
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "the type of the hash, e.g. MD5"
 msgid "Type"
-msgstr "Fayl turi"
+msgstr "Turi"
 
 #: core/verificationmodel.cpp:150
 #, kde-format
 msgctxt "the used hash for verification"
 msgid "Hash"
-msgstr ""
+msgstr "Xeş"
 
 #: core/verificationmodel.cpp:152
 #, kde-format
 msgctxt "verification-result of a file, can be true/false"
 msgid "Verified"
-msgstr ""
+msgstr "Tasdiqlangan"
 
 #: main.cpp:99
-#, fuzzy, kde-format
-#| msgid "An advanced download manager for KDE"
+#, kde-format
 msgid "An advanced download manager by KDE"
-msgstr "KDE uchun yozib olish boshqaruvchisi"
+msgstr "KDE tomonidan ilğor yuklab oliş menejeri"
 
 #: main.cpp:101
 #, kde-format
@@ -1472,225 +1463,224 @@ msgid ""
 "(C) 2002, Carsten Pfeiffer\n"
 "(C) 1998 - 2000, Matej Koss"
 msgstr ""
+"(C) 2005 - 2014, KGet dasturçilari\n"
+"(C) 2001 - 2002, Patrick Charbonnier\n"
+"(C) 2002, Carsten Pfeiffer\n"
+"(C) 1998 - 2000, Matej Koss"
 
 #: main.cpp:105
 #, kde-format
 msgid "<a href=\"mailto:kget@kde.org\">kget@kde.org</a>"
-msgstr ""
+msgstr "<a href=\"mailto:kget@kde.org\">kget@kde.org</a>"
 
 #: main.cpp:107
 #, kde-format
 msgid "Lukas Appelhans"
-msgstr ""
+msgstr "Lukas Appelhans"
 
 #: main.cpp:107
 #, kde-format
 msgid "Maintainer, Core Developer, Torrent Plugin Author"
-msgstr ""
+msgstr "Saqlovçi, asosiy dasturçi, Torrent plagini muallifi"
 
 #: main.cpp:108
 #, kde-format
 msgid "Dario Massarin"
-msgstr ""
+msgstr "Dario Massarin"
 
 #: main.cpp:108 main.cpp:109 main.cpp:111
 #, kde-format
 msgid "Core Developer"
-msgstr ""
+msgstr "Asosiy dasturçi"
 
 #: main.cpp:109
 #, kde-format
 msgid "Urs Wolfer"
-msgstr ""
+msgstr "Urs Wolfer"
 
 #: main.cpp:110
 #, kde-format
 msgid "Manolo Valdes"
-msgstr ""
+msgstr "Manolo Valdes"
 
 #: main.cpp:110
 #, kde-format
 msgid "Core Developer, Multithreaded Plugin Author"
-msgstr ""
+msgstr "Asosiy dasturçi, köp oqimli plagin muallifi"
 
 #: main.cpp:111
 #, kde-format
 msgid "Matthias Fuchs"
-msgstr ""
+msgstr "Matthias Fuchs"
 
 #: main.cpp:112
 #, kde-format
 msgid "Javier Goday"
-msgstr ""
+msgstr "Javier Goday"
 
 #: main.cpp:112
 #, kde-format
 msgid "Developer"
-msgstr ""
+msgstr "Dasturçi"
 
 #: main.cpp:113
 #, kde-format
 msgid "Aish Raj Dahal"
-msgstr ""
+msgstr "Aish Raj Dahal"
 
 #: main.cpp:113
 #, kde-format
 msgid "Google Summer of Code Student"
-msgstr ""
+msgstr "Google Summer of Code talabasi"
 
 #: main.cpp:114
 #, kde-format
 msgid "Ernesto Rodriguez Ortiz"
-msgstr ""
+msgstr "Ernesto Rodriguez Ortiz"
 
 #: main.cpp:114
 #, kde-format
 msgid "Mms Plugin Author"
-msgstr ""
+msgstr "Mms plagini muallifi"
 
 #: main.cpp:115
 #, kde-format
 msgid "Patrick Charbonnier"
-msgstr ""
+msgstr "Patrick Charbonnier"
 
 #: main.cpp:115 main.cpp:116 main.cpp:117
 #, kde-format
 msgid "Former Developer"
-msgstr ""
+msgstr "Avvalgi dasturçi"
 
 #: main.cpp:116
 #, kde-format
 msgid "Carsten Pfeiffer"
-msgstr ""
+msgstr "Carsten Pfeiffer"
 
 #: main.cpp:117
 #, kde-format
 msgid "Matej Koss"
-msgstr ""
+msgstr "Matej Koss"
 
 #: main.cpp:118
 #, kde-format
 msgid "Joris Guisson"
-msgstr ""
+msgstr "Joris Guisson"
 
 #: main.cpp:118
 #, kde-format
 msgid "BTCore (KTorrent) Developer"
-msgstr ""
+msgstr "BTCore (KTorrent) dasturçisi"
 
 #: main.cpp:119
 #, kde-format
 msgid "Mensur Zahirovic (Nookie)"
-msgstr ""
+msgstr "Mensur Zahirovic (Nookie)"
 
 #: main.cpp:119
 #, kde-format
 msgid "Design of Web Interface"
-msgstr ""
+msgstr "Veb-interfeys dizayni"
 
 #: main.cpp:121
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Nurali Abdurahmonov, Mashrab Quvatov"
+msgstr "Nurali Abdurahmonov, Mashrab Quvatov, Mirzobek Idiyev"
 
 #: main.cpp:121
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "mavnur@gmail.com, kmashrab@uni-bremen.de"
+msgstr "mavnur@gmail.com, kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: main.cpp:130
 #, kde-format
 msgid "Start KGet with drop target"
-msgstr ""
+msgstr "KGet’ni taşlaş nişoni (drop target) bilan işga tuşiriş"
 
 #: main.cpp:131
 #, kde-format
 msgid "Start KGet with hidden main window"
-msgstr ""
+msgstr "KGet’ni yaşirin asosiy oyna bilan işga tuşiriş"
 
 #: main.cpp:132
 #, kde-format
 msgid "Start KGet without drop target animation"
-msgstr ""
+msgstr "KGet’ni taşlaş nişoni animatsiyasisiz işga tuşiriş"
 
 #: main.cpp:134
 #, kde-format
 msgid "Execute Unit Testing"
-msgstr ""
+msgstr "Modulli testlarni bajariş"
 
 #: main.cpp:136
 #, kde-format
 msgid "URL(s) to download"
-msgstr "Yozib olish uchun URL(lar)"
+msgstr "Yuklab olinadigan URL manzil(lar)"
 
 #: mainwindow.cpp:146
 #, kde-format
 msgid "&New Download..."
-msgstr ""
+msgstr "&Yangi yuklab oliş..."
 
 #: mainwindow.cpp:153
-#, fuzzy, kde-format
-#| msgid "&Import Transfer List..."
+#, kde-format
 msgid "&Import Transfers..."
-msgstr "Vazifalar roʻyxatini &import qilish..."
+msgstr "Ötkazmalarni &import qiliş..."
 
 #: mainwindow.cpp:160
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Export Transfers List..."
-msgstr "Vazifalar roʻyxatini &eksport qilish..."
+msgstr "Ötkazmalar röyxatini &eksport qiliş..."
 
 #: mainwindow.cpp:167
 #, kde-format
 msgid "&Create a Metalink..."
-msgstr ""
+msgstr "&Metalink yaratiş..."
 
 #: mainwindow.cpp:173
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "Top Priority"
-msgstr "Shrift:"
+msgstr "Eng yuqori ustuvorlik"
 
 #: mainwindow.cpp:180
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "Least Priority"
-msgstr "Shrift:"
+msgstr "Eng past ustuvorlik"
 
 #: mainwindow.cpp:187
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "Increase Priority"
-msgstr "Shrift:"
+msgstr "Ustuvorlikni oşiriş"
 
 #: mainwindow.cpp:194
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "Decrease Priority"
-msgstr "Shrift:"
+msgstr "Ustuvorlikni kamaytiriş"
 
 #: mainwindow.cpp:202
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action"
 msgid "Delete Group"
-msgstr "Andoza jild"
+msgstr "Guruhni öçiriş"
 
 #: mainwindow.cpp:208
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action"
 msgid "Rename Group..."
-msgstr "Andoza jild"
+msgstr "Guruhni qayta nomlaş..."
 
 #: mainwindow.cpp:213
 #, kde-format
 msgid "Set Icon..."
-msgstr ""
+msgstr "Nişonçani örnatiş..."
 
 #: mainwindow.cpp:218
-#, fuzzy, kde-format
+#, kde-format
 msgid "Auto-Paste Mode"
-msgstr "Avto-qoʻ&yish usuli"
+msgstr "Avto-qöyiş rejimi"
 
 #: mainwindow.cpp:222
 #, kde-format
@@ -1699,230 +1689,222 @@ msgid ""
 "When set, KGet will periodically scan the clipboard for URLs and paste them "
 "automatically."
 msgstr ""
+"<b>Avto-qöyiş</b> tugmasi avto-qöyiş rejimini yoqadi va öçiradi.\n"
+"Yoqilganda, KGet vaqti-vaqti bilan almaşuv buferini URL manzillar uçun "
+"tekşiradi va ularni avtomatik qöyadi."
 
 #: mainwindow.cpp:227
-#, fuzzy, kde-format
+#, kde-format
 msgid "Use KGet as Konqueror Download Manager"
-msgstr "Konqueror orqali yozi&b olish uchun KGet dasturidan foydalanilmasin"
+msgstr "KGet’ni Konqueror yuklab oliş menejeri sifatida işlatiş"
 
 #: mainwindow.cpp:245
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "delete selected transfer item"
 msgid "Remove Selected"
-msgstr "Da&vom etish"
+msgstr "Tanlanganni olib taşlaş"
 
 #: mainwindow.cpp:252
-#, fuzzy, kde-format
-#| msgid "Download Selected Files"
+#, kde-format
 msgctxt "delete all finished transfers"
 msgid "Remove All Finished"
-msgstr "Tanlangan fayllarni yozib olish"
+msgstr "Barça yakunlanganlarni olib taşlaş"
 
 #: mainwindow.cpp:258
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "delete selected transfer item and files"
 msgid "Remove Selected and Delete Files"
-msgstr "Da&vom etish"
+msgstr "Tanlanganni olib taşlaş va fayllarni öçiriş"
 
 #: mainwindow.cpp:264
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgctxt "redownload selected transfer item"
 msgid "Redownload Selected"
-msgstr "Yozib olish bajarildi"
+msgstr "Tanlanganni qayta yuklab oliş"
 
 #: mainwindow.cpp:269
-#, fuzzy, kde-format
+#, kde-format
 msgid "Start All"
-msgstr "Qaytadan bosh&lash"
+msgstr "Barçasini boşlaş"
 
 #: mainwindow.cpp:276
-#, fuzzy, kde-format
+#, kde-format
 msgid "Start Selected"
-msgstr "Fayl tanlanmagan"
+msgstr "Tanlanganni boşlaş"
 
 #: mainwindow.cpp:282
-#, fuzzy, kde-format
-#| msgid "&Pause"
+#, kde-format
 msgid "Pause All"
-msgstr "Vaqtincha toʻ&xtatish"
+msgstr "Barçasini pauza qiliş"
 
 #: mainwindow.cpp:289
-#, fuzzy, kde-format
+#, kde-format
 msgid "Stop Selected"
-msgstr "Fayl tanlanmagan"
+msgstr "Tanlanganni töxtatiş"
 
 #: mainwindow.cpp:294
-#, fuzzy, kde-format
+#, kde-format
 msgid "Start"
-msgstr "Qaytadan bosh&lash"
+msgstr "Işga tuşiriş"
 
 #: mainwindow.cpp:301
-#, fuzzy, kde-format
-#| msgid "&Pause"
+#, kde-format
 msgid "Pause"
-msgstr "Vaqtincha toʻ&xtatish"
+msgstr "Pauza"
 
 #: mainwindow.cpp:309
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open Destination"
-msgstr "M&anzilni ochish"
+msgstr "Manzilni oçiş"
 
 #: mainwindow.cpp:314
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open File"
-msgstr "&Faylni ochish"
+msgstr "Faylni oçiş"
 
 #: mainwindow.cpp:318
-#, fuzzy, kde-format
+#, kde-format
 msgid "Show Details"
-msgstr "mavnur@gmail.com, kmashrab@uni-bremen.de"
+msgstr "Tafsilotlarni körsatiş"
 
 #: mainwindow.cpp:323
-#, fuzzy, kde-format
+#, kde-format
 msgid "Copy URL to Clipboard"
-msgstr "Manzilni (URL) xotiraga &olish"
+msgstr "URL’ni almaşuv buferiga nusxalaş"
 
 #: mainwindow.cpp:328
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Transfer History"
-msgstr "Vazifani ochish:"
+msgstr "&Ötkazmalar tarixi"
 
 #: mainwindow.cpp:334
-#, fuzzy, kde-format
-#| msgid "Default folder:"
+#, kde-format
 msgid "&Group Settings"
-msgstr "Andoza jild:"
+msgstr "&Guruh sozlamalari"
 
 #: mainwindow.cpp:340
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Transfer Settings"
-msgstr " Vazifalar: %1 "
+msgstr "&Ötkazma sozlamalari"
 
 #: mainwindow.cpp:346
-#, fuzzy, kde-format
-#| msgid "No Links"
+#, kde-format
 msgid "Import &Links..."
-msgstr "Bogʻlama yoʻq"
+msgstr "&Havolalarni import qiliş..."
 
 #: mainwindow.cpp:352
 #, kde-format
 msgid "After downloads finished action"
-msgstr ""
+msgstr "Yuklab olişlar yakunlangandan söngi amal"
 
 #. i18n("Choose an action that is executed after all downloads have been finished."));
 #: mainwindow.cpp:356
-#, fuzzy, kde-format
-#| msgid "Automation"
+#, kde-format
 msgid "No Action"
-msgstr "Avtomatlashtirish"
+msgstr "Amal yöq"
 
 #: mainwindow.cpp:422
-#, fuzzy, kde-format
-#| msgid ""
-#| "This is the first time that you have run KGet.\n"
-#| "Do you want to use KGet as Download Manager for Konqueror?"
+#, kde-format
 msgid ""
 "This is the first time you have run KGet.\n"
 "Would you like to enable KGet as the download manager for Konqueror?"
 msgstr ""
-"KGet birinchi marta ishga tushirilmoqda.\n"
-"Konqueror orqali yozib olish uchun KGet dasturidan foydalanishni istaysizmi?"
+"Siz KGet’ni birinçi marta işga tuşiryapsiz.\n"
+"KGet’ni Konqueror uçun yuklab oliş menejeri sifatida yoqişni xohlaysizmi?"
 
 #: mainwindow.cpp:424
-#, fuzzy, kde-format
+#, kde-format
 msgid "Konqueror Integration"
-msgstr "Konqueror'ga bogʻlash"
+msgstr "Konqueror integratsiyasi"
 
 #: mainwindow.cpp:425
 #, kde-format
 msgid "Enable"
-msgstr "Yoqish"
+msgstr "Yoqiş"
 
 #: mainwindow.cpp:426
 #, kde-format
 msgid "Do Not Enable"
-msgstr "Yoqilmasin"
+msgstr "Yoqmaslik"
 
 #: mainwindow.cpp:487
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Open File"
-msgstr "&Faylni ochish"
+msgstr "Faylni oçiş"
 
 #: mainwindow.cpp:489
 #, kde-format
 msgid "All Openable Files"
-msgstr ""
+msgstr "Barça oçiladigan fayllar"
 
 #: mainwindow.cpp:504
 #, kde-format
 msgctxt "window title including overall download progress in percent"
 msgid "KGet - %1%"
-msgstr ""
+msgstr "KGet - %1%"
 
 #: mainwindow.cpp:552
-#, fuzzy, kde-format
-#| msgid ""
-#| "Some transfers are still running.\n"
-#| "Are you sure you want to quit KGet?"
+#, kde-format
 msgid ""
 "Some transfers are still running.\n"
 "Are you sure you want to close KGet?"
 msgstr ""
-"Baʼzi vazifalar hali ham bajarilmoqda.\n"
-"Shunga qaramasdan KGet'dan chiqishni istaysizmi?"
+"Baʼzi ötkazmalar hali ham işlamoqda.\n"
+"KGet’ni yopişga işonçingiz komilmi?"
 
 #: mainwindow.cpp:554
 #, kde-format
 msgid "Confirm Quit"
-msgstr ""
+msgstr "Çiqişni tasdiqlaş"
 
 #: mainwindow.cpp:582
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Export Transfers"
-msgstr "Vazifalar roʻyxatini &eksport qilish..."
+msgstr "Ötkazmalarni eksport qiliş"
 
 #: mainwindow.cpp:584
-#, fuzzy, kde-format
+#, kde-format
 msgid "KGet Transfer List"
-msgstr "Vazifani ochish:"
+msgstr "KGet ötkazmalar röyxati"
 
 #: mainwindow.cpp:584
-#, fuzzy, kde-format
+#, kde-format
 msgid "Text File"
-msgstr "&Faylni ochish"
+msgstr "Matn fayli"
 
 #: mainwindow.cpp:613
-#, fuzzy, kde-format
+#, kde-format
 msgid "Enter Group Name"
-msgstr "Nurali Abdurahmonov, Mashrab Quvatov"
+msgstr "Guruh nomini kiriting"
 
 #: mainwindow.cpp:613
-#, fuzzy, kde-format
+#, kde-format
 msgid "Group name:"
-msgstr "Nurali Abdurahmonov, Mashrab Quvatov"
+msgstr "Guruh nomi:"
 
 #: mainwindow.cpp:697
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to delete this transfer?"
+#, kde-format
 msgid "Are you sure you want to delete the selected transfer?"
 msgid_plural "Are you sure you want to delete the selected transfers?"
-msgstr[0] "Rostdan ham ushbu vazifani olib tashlashni istaysizmi?"
+msgstr[0] "Tanlangan ötkazmani öçirişga işonçingiz komilmi?"
+msgstr[1] "Tanlangan ötkazmalarni öçirişga işonçingiz komilmi?"
 
 #: mainwindow.cpp:700 mainwindow.cpp:731
-#, fuzzy, kde-format
+#, kde-format
 msgid "Confirm transfer delete"
-msgstr "Vazifani ochish:"
+msgstr "Ötkazmani öçirişni tasdiqlaş"
 
 #: mainwindow.cpp:728
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to delete this transfer?"
+#, kde-format
 msgid "Are you sure you want to delete the selected transfer including files?"
 msgid_plural ""
 "Are you sure you want to delete the selected transfers including files?"
-msgstr[0] "Rostdan ham ushbu vazifani olib tashlashni istaysizmi?"
+msgstr[0] ""
+"Tanlangan ötkazmani fayllari bilan birga öçirişga işonçingiz komilmi?"
+msgstr[1] ""
+"Tanlangan ötkazmalarni fayllari bilan birga öçirişga işonçingiz komilmi?"
 
 #: mainwindow.cpp:1062
 #, kde-format
@@ -1931,93 +1913,92 @@ msgid ""
 "want to disable it forever, go to Settings->Advanced and disable \"Use as "
 "download manager for Konqueror\"."
 msgstr ""
+"KGet Konqueror uçun yuklab oliş menejeri sifatida vaqtinça öçirildi. Agar "
+"uni butunlay öçirmoqçi bölsangiz, Sozlamalar->Kengaytirilgan bölimiga öting "
+"va \"Konqueror uçun yuklab oliş menejeri sifatida işlatiş\" ni öçiring."
 
 #: mainwindow.cpp:1178 ui/droptarget.cpp:214
-#, fuzzy, kde-format
+#, kde-format
 msgid "The dropped file is a KGet Transfer List"
-msgstr "Vazifani ochish:"
+msgstr "Taşlangan fayl — KGet ötkazmalar röyxati"
 
 #: mainwindow.cpp:1180 ui/droptarget.cpp:216
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Download"
-msgstr "Yozib olish davom ettrildi"
+msgstr "&Yuklab oliş"
 
 #: mainwindow.cpp:1181 ui/droptarget.cpp:217
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Load transfer list"
-msgstr "Vazifani ochish:"
+msgstr "Ötkazmalar röyxatini &yuklaş"
 
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:53
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:57
-#, fuzzy, kde-format
-#| msgid "Default folder:"
+#, kde-format
 msgid "Advanced Details for %1"
-msgstr "Andoza jild:"
+msgstr "%1 uçun kengaytirilgan tafsilotlar"
 
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:65
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:226
-#, fuzzy, kde-format
+#, kde-format
 msgid "Files"
-msgstr "&Faylni ochish"
+msgstr "Fayllar"
 
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:73
-#, fuzzy, kde-format
+#, kde-format
 msgid "Trackers"
-msgstr "&Vazifa"
+msgstr "Trekerlar"
 
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:76
 #, kde-format
 msgid "Webseeds"
-msgstr ""
+msgstr "Veb-tarqatuçilar (Webseeds)"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:218
-#, fuzzy, kde-format
+#, kde-format
 msgid "Chunk"
-msgstr "Sanash"
+msgstr "Bölak"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:220
-#, fuzzy, kde-format
+#, kde-format
 msgid "Progress"
-msgstr "Bajarish oynasi"
+msgstr "Jarayon"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:222
 #, kde-format
 msgid "Peer"
-msgstr ""
+msgstr "Pir (Peer)"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:224
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:328
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Down Speed"
-msgstr "Tezlik"
+msgstr "Yuklab oliş tezligi"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:233
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of the chunk"
-msgstr "Urinishlar soni:"
+msgstr "Bölak raqami"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:235
 #, kde-format
 msgid "Download progress of the chunk"
-msgstr ""
+msgstr "Bölakni yuklab oliş jarayoni"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:237
 #, kde-format
 msgid "Which peer we are downloading it from"
-msgstr ""
+msgstr "Uni qaysi pirdan yuklab olayotganimiz"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:239
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgid "Download speed of the chunk"
-msgstr "Yozib olish bajarildi"
+msgstr "Bölakni yuklab oliş tezligi"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:241
 #, kde-format
 msgid "Which files the chunk is located in"
-msgstr ""
+msgstr "Bölak qaysi fayllarda joylaşganligi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #. i18n: ectx: property (windowTitle), widget (QWidget, ChunkDownloadView)
@@ -2025,28 +2006,27 @@ msgstr ""
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:163
 #, kde-format
 msgid "Chunks"
-msgstr ""
+msgstr "Bölaklar"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadview.ui:23
-#, fuzzy, kde-format
-#| msgid "Total"
+#, kde-format
 msgid "Total:"
-msgstr "Jami"
+msgstr "Jami:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadview.ui:59
 #, kde-format
 msgid "Currently downloading:"
-msgstr ""
+msgstr "Hozirda yuklab olinmoqda:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadview.ui:95
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:172
-#, fuzzy, kde-format
+#, kde-format
 msgid "Downloaded:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab olingan:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4)
@@ -2054,67 +2034,65 @@ msgstr "Yozib olish davom ettrildi"
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:214
 #, kde-format
 msgid "Excluded:"
-msgstr ""
+msgstr "Istisno qilingan:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4_2)
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadview.ui:167
 #, kde-format
 msgid "Left:"
-msgstr ""
+msgstr "Qolgan:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_8)
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadview.ui:203
-#, fuzzy, kde-format
-#| msgid " Size: %1 "
+#, kde-format
 msgid "Size:"
-msgstr " Hajmi: %1 "
+msgstr "Ölçami:"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:68
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Open file"
 msgid "Open"
-msgstr "&Faylni ochish"
+msgstr "Oçiş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:70
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download first"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Birinçi yuklab oliş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:71
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download normally"
-msgstr "Andoza jild"
+msgstr "Odatdagidek yuklab oliş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:72
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download last"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Oxirgi yuklab oliş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:74
-#, fuzzy, kde-format
+#, kde-format
 msgid "Do Not Download"
-msgstr "Qaytadan yozib olish"
+msgstr "Yuklab olinmasin"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:75
-#, fuzzy, kde-format
-#| msgid "Download Selected Files"
+#, kde-format
 msgid "Delete File(s)"
-msgstr "Tanlangan fayllarni yozib olish"
+msgstr "Fayl(lar)ni öçiriş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:77
-#, fuzzy, kde-format
+#, kde-format
 msgid "Move File"
-msgstr "&Faylni ochish"
+msgstr "Faylni köçiriş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:79
 #, kde-format
 msgid "Collapse Folder Tree"
-msgstr ""
+msgstr "Jild daraxtini yiğiş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:80
 #, kde-format
 msgid "Expand Folder Tree"
-msgstr ""
+msgstr "Jild daraxtini yoyiş"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:253
 #, kde-format
@@ -2122,49 +2100,52 @@ msgid "You will lose all data in this file, are you sure you want to do this?"
 msgid_plural ""
 "You will lose all data in these files, are you sure you want to do this?"
 msgstr[0] ""
+"Uşbu fayldagi barça maʼlumotlarni yöqotasiz, buni qilişga işonçingiz komilmi?"
+msgstr[1] ""
+"Uşbu fayllardagi barça maʼlumotlarni yöqotasiz, buni qilişga işonçingiz "
+"komilmi?"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:267
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:283
 #, kde-format
 msgid "Select a directory to move the data to"
-msgstr ""
+msgstr "Maʼlumotlarni köçiriş uçun jildni tanlang"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:66
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:68
 #, kde-format
 msgid "Priority"
-msgstr ""
+msgstr "Ustuvorlik"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:68
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:70
 #, kde-format
 msgid "Preview"
-msgstr ""
+msgstr "Oldindan köriş"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:71
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:73
 #, kde-format
 msgctxt "Percent of File Downloaded"
 msgid "% Complete"
-msgstr ""
+msgstr "% bajarildi"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:82
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:84
 #, kde-format
 msgctxt "Download first"
 msgid "First"
-msgstr ""
+msgstr "Birinçi"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:85
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:87
 #, kde-format
 msgctxt "Download last"
 msgid "Last"
-msgstr ""
+msgstr "Oxirgi"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:91
-#, fuzzy, kde-format
-#| msgid "Normal"
+#, kde-format
 msgctxt "Download Normal (not as first or last)"
 msgid "Normal"
 msgstr "Oddiy"
@@ -2175,7 +2156,7 @@ msgstr "Oddiy"
 #, kde-format
 msgctxt "Preview available"
 msgid "Available"
-msgstr ""
+msgstr "Mavjud"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:126
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:145
@@ -2184,7 +2165,7 @@ msgstr ""
 #, kde-format
 msgctxt "Preview pending"
 msgid "Pending"
-msgstr ""
+msgstr "Kutilmoqda"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:128
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:147
@@ -2193,21 +2174,19 @@ msgstr ""
 #, kde-format
 msgctxt "No preview available"
 msgid "No"
-msgstr ""
+msgstr "Yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:131
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:150
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:136
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:153
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:158
-#, fuzzy, kde-format
-#| msgid " %1/s "
+#, kde-format
 msgid "%1 %"
-msgstr " %1/s "
+msgstr "%1 %"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:93
-#, fuzzy, kde-format
-#| msgid "Normal"
+#, kde-format
 msgctxt "Download normally(not as first or last)"
 msgid "Normal"
 msgstr "Oddiy"
@@ -2216,160 +2195,156 @@ msgstr "Oddiy"
 #, kde-format
 msgctxt "preview available"
 msgid "Available"
-msgstr ""
+msgstr "Mavjud"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerview.cpp:52
 #, kde-format
 msgid "Kick Peer"
-msgstr ""
+msgstr "Pirni çiqarib yuboriş"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerview.cpp:53
 #, kde-format
 msgid "Ban Peer"
-msgstr ""
+msgstr "Pirni taqiqlaş"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:146
 #, kde-format
 msgctxt "Choked"
 msgid "Yes"
-msgstr ""
+msgstr "Ha"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:146
 #, kde-format
 msgctxt "Not choked"
 msgid "No"
-msgstr ""
+msgstr "Yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:148
 #, kde-format
 msgctxt "Snubbed"
 msgid "Yes"
-msgstr ""
+msgstr "Ha"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:148
 #, kde-format
 msgctxt "Not snubbed"
 msgid "No"
-msgstr ""
+msgstr "Yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:164
 #, kde-format
 msgctxt "Interested"
 msgid "Yes"
-msgstr ""
+msgstr "Ha"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:164
 #, kde-format
 msgctxt "Not Interested"
 msgid "No"
-msgstr ""
+msgstr "Yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:166
 #, kde-format
 msgctxt "Interesting"
 msgid "Yes"
-msgstr ""
+msgstr "Ha"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:166
 #, kde-format
 msgctxt "Not Interesting"
 msgid "No"
-msgstr ""
+msgstr "Yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:324
-#, fuzzy, kde-format
-#| msgid "Address (URL)"
+#, kde-format
 msgid "IP Address"
-msgstr "Manzili (URL)"
+msgstr "IP manzil"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:326
 #, kde-format
 msgid "Client"
-msgstr ""
+msgstr "Mijoz"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:330
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Up Speed"
-msgstr "Tezlik"
+msgstr "Yuklaş tezligi"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:332
 #, kde-format
 msgid "Choked"
-msgstr ""
+msgstr "Böğilgan (Choked)"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:334
 #, kde-format
 msgid "Snubbed"
-msgstr ""
+msgstr "Eʼtiborsiz qoldirilgan (Snubbed)"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:336
 #, kde-format
 msgid "Availability"
-msgstr ""
+msgstr "Mavjudlik"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:338
 #, kde-format
 msgid "DHT"
-msgstr ""
+msgstr "DHT"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:340
-#, fuzzy, kde-format
-#| msgid "Source:"
+#, kde-format
 msgid "Score"
-msgstr "Manba:"
+msgstr "Hisob"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:342
 #, kde-format
 msgid "Upload Slot"
-msgstr ""
+msgstr "Yuklaş sloti"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:344
 #, kde-format
 msgid "Requests"
-msgstr ""
+msgstr "Sörovlar"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:346
 #: transfer-plugins/bittorrent/advanceddetails/webseedsmodel.cpp:124
-#, fuzzy, kde-format
+#, kde-format
 msgid "Downloaded"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab olingan"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:348
 #, kde-format
 msgid "Uploaded"
-msgstr ""
+msgstr "Yuklangan"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:350
 #, kde-format
 msgid "Interested"
-msgstr ""
+msgstr "Qiziqqan"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:352
-#, fuzzy, kde-format
+#, kde-format
 msgid "Interesting"
-msgstr "Konqueror'ga bogʻlash"
+msgstr "Qiziqarli"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:359
 #, kde-format
 msgid "IP address of the peer"
-msgstr ""
+msgstr "Pirning IP manzili"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:361
 #, kde-format
 msgid "Which client the peer is using"
-msgstr ""
+msgstr "Pir qaysi mijoz dasturidan foydalanayotgani"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:363
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download speed"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş tezligi"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:365
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Upload speed"
-msgstr "Tezlik"
+msgstr "Yuklaş tezligi"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:367
 #, kde-format
@@ -2377,63 +2352,67 @@ msgid ""
 "Whether or not the peer has choked us. If we are choked, the peer will not "
 "send us any data."
 msgstr ""
+"Pir bizni böğganmi yoki yöq. Agar böğilgan bölsak, pir bizga heç qanday "
+"maʼlumot yubormaydi."
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:369
 #, kde-format
 msgid "Snubbed means the peer has not sent us any data in the last 2 minutes"
 msgstr ""
+"Eʼtiborsiz qoldirilgan — pir oxirgi 2 daqiqa içida bizga heç qanday maʼlumot "
+"yubormaganini bildiradi"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:371
 #, kde-format
 msgid "How much of the torrent's data the peer has"
-msgstr ""
+msgstr "Pirda torrent maʼlumotlarining qança qismi borligi"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:373
 #, kde-format
 msgid "Whether or not the peer has DHT enabled"
-msgstr ""
+msgstr "Pirda DHT yoqilganmi yoki yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:375
 #, kde-format
 msgid ""
 "The score of the peer. KTorrent uses this to determine who to upload to."
-msgstr ""
+msgstr "Pir reytingi. KTorrent bundan kimga yuklaşni aniqlaş uçun foydalanadi."
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:377
 #, kde-format
 msgid "Only peers which have an upload slot will get data from us"
-msgstr ""
+msgstr "Faqat yuklaş slotiga ega bölgan pirlar bizdan maʼlumot oladi"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:379
 #, kde-format
 msgid "The number of download and upload requests"
-msgstr ""
+msgstr "Yuklab oliş va yuklaş sörovlari soni"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:381
 #, kde-format
 msgid "How much data we have downloaded from this peer"
-msgstr ""
+msgstr "Uşbu pirdan qança maʼlumot yuklab olganimiz"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:383
 #, kde-format
 msgid "How much data we have uploaded to this peer"
-msgstr ""
+msgstr "Uşbu pirga qança maʼlumot yuklaganimiz"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:385
 #, kde-format
 msgid "Whether the peer is interested in downloading data from us"
-msgstr ""
+msgstr "Pir bizdan maʼlumot yuklab olişga qiziqadimi yoki yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:387
 #, kde-format
 msgid "Whether we are interested in downloading from this peer"
-msgstr ""
+msgstr "Biz uşbu pirdan maʼlumot yuklab olişga qiziqamizmi yoki yöq"
 
 #: transfer-plugins/bittorrent/advanceddetails/torrentfilelistmodel.cpp:71
 #: transfer-plugins/bittorrent/advanceddetails/torrentfiletreemodel.cpp:338
-#, fuzzy, kde-format
+#, kde-format
 msgid "File"
-msgstr "&Faylni ochish"
+msgstr "Fayl"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, rangeType)
 #: transfer-plugins/bittorrent/advanceddetails/torrentfilelistmodel.cpp:73
@@ -2441,83 +2420,80 @@ msgstr "&Faylni ochish"
 #: ui/history/transferhistory.ui:90
 #, kde-format
 msgid "Size"
-msgstr ""
+msgstr "Ölçami"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:134
 #, kde-format
 msgid "Url"
-msgstr ""
+msgstr "Url"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:136
 #: transfer-plugins/bittorrent/advanceddetails/webseedsmodel.cpp:126
 #: ui/history/transferhistory.cpp:247
-#, fuzzy, kde-format
+#, kde-format
 msgid "Status"
-msgstr "Qaytadan bosh&lash"
+msgstr "Holati"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:138
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Seeders"
-msgstr "Tezlik"
+msgstr "Tarqatuçilar (Seeders)"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:140
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Leechers"
-msgstr "Tezlik"
+msgstr "Yuklovçilar (Leechers)"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:142
-#, fuzzy, kde-format
+#, kde-format
 msgid "Times Downloaded"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab olingan marta"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:144
 #, kde-format
 msgid "Next Update"
-msgstr ""
+msgstr "Keyingi yangilaniş"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_add_tracker)
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.cpp:84
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.ui:21
 #, kde-format
 msgid "Add Tracker"
-msgstr ""
+msgstr "Treker qöşiş"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.cpp:84
 #, kde-format
 msgid "Enter the URL of the tracker:"
-msgstr ""
+msgstr "Treker URL manzilini kiriting:"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.cpp:97
 #, kde-format
 msgid "There already is a tracker named <b>%1</b>."
-msgstr ""
+msgstr "Allaqaçon <b>%1</b> nomli treker mavjud."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_remove_tracker)
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.ui:28
-#, fuzzy, kde-format
-#| msgid "Open Transfer"
+#, kde-format
 msgid "Remove Tracker"
-msgstr "Vazifani ochish"
+msgstr "Trekerni olib taşlaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_change_tracker)
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.ui:35
 #, kde-format
 msgid "Change Tracker"
-msgstr ""
+msgstr "Trekerni özgartiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_scrape)
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.ui:42
-#, fuzzy, kde-format
+#, kde-format
 msgid "Update Trackers"
-msgstr "&Vazifa"
+msgstr "Trekerlarni yangilaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_restore_defaults)
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.ui:62
 #, kde-format
 msgid "Restore Defaults"
-msgstr ""
+msgstr "Standartlarni tiklaş"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, enginesTreeWidget)
 #: transfer-plugins/bittorrent/advanceddetails/webseedsmodel.cpp:120
@@ -2525,11 +2501,10 @@ msgstr ""
 #: ui/linkview/kget_linkview.cpp:91
 #, kde-format
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 #: transfer-plugins/bittorrent/advanceddetails/webseedsmodel.cpp:122
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Speed"
 msgstr "Tezlik"
 
@@ -2537,11 +2512,13 @@ msgstr "Tezlik"
 #, kde-format
 msgid "Cannot add the webseed %1, it is already part of the list of webseeds."
 msgstr ""
+"%1 veb-tarqatuvçisini qöşib bölmadi, u allaqaçon veb-tarqatuvçilar röyxatida "
+"bor."
 
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.cpp:109
 #, kde-format
 msgid "Cannot remove webseed %1, it is part of the torrent."
-msgstr ""
+msgstr "%1 veb-tarqatuvçisini olib taşlab bölmadi, u torrentning bir qismidir."
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_webseed)
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.ui:21
@@ -2563,31 +2540,45 @@ msgid ""
 "weight:600;\">Note: </span>Only http webseeds are supported.</p></body></"
 "html>"
 msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Bitstream Vera Sans'; font-"
+"size:8pt; font-weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Torrentga qöşiladigan veb-"
+"tarqatuvçi (webseed).</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"weight:600;\">Eslatma: </span>Faqat http veb-tarqatuvçilari qöllab-"
+"quvvatlanadi.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_add)
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.ui:28
 #, kde-format
 msgid "Add Webseed"
-msgstr ""
+msgstr "Veb-tarqatuçi qöşiş"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_remove)
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.ui:50
-#, fuzzy, kde-format
+#, kde-format
 msgid "Remove Webseed"
-msgstr "Da&vom etish"
+msgstr "Veb-tarqatuçini olib taşlaş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:30
-#, fuzzy, kde-format
+#, kde-format
 msgid "Stats"
-msgstr "Qaytadan bosh&lash"
+msgstr "Statistika"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:49
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Seeders:"
-msgstr "Tezlik"
+msgstr "Tarqatuçilar:"
 
 #. i18n: ectx: property (text), widget (QLabel, seederLabel)
 #. i18n: ectx: property (text), widget (QLabel, dlSpeedLabel)
@@ -2607,45 +2598,43 @@ msgstr "Tezlik"
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:221
 #, kde-format
 msgid "<n>"
-msgstr ""
+msgstr "<n>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:77
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download speed:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş tezligi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:105
 #, kde-format
 msgid "Leechers:"
-msgstr ""
+msgstr "Yuklovçilar:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:133
-#, fuzzy, kde-format
-#| msgid "Speed"
+#, kde-format
 msgid "Upload speed:"
-msgstr "Tezlik"
+msgstr "Yuklaş tezligi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:186
 #, kde-format
 msgctxt "chunks left"
 msgid "Left:"
-msgstr ""
+msgstr "Qolgan:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:200
 #, kde-format
 msgctxt "all chunks"
 msgid "All:"
-msgstr ""
+msgstr "Barçasi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:249
-#, fuzzy, kde-format
-#| msgid "Source:"
+#, kde-format
 msgctxt "source-file"
 msgid "Source:"
 msgstr "Manba:"
@@ -2656,7 +2645,7 @@ msgstr "Manba:"
 #: ui/transferdetailsfrm.ui:44
 #, kde-format
 msgid "Saving to:"
-msgstr ""
+msgstr "Saqlaş joyi:"
 
 #. i18n: ectx: property (format), widget (QProgressBar, progress)
 #. i18n: ectx: property (format), widget (QProgressBar, progressBar)
@@ -2666,22 +2655,21 @@ msgstr ""
 #: ui/transferdetailsfrm.ui:83 ui/verificationdialog.ui:81
 #, no-c-format, kde-format
 msgid "%p%"
-msgstr ""
+msgstr "%p%"
 
 #. i18n: ectx: property (text), widget (QLabel, uploadLimitLabel)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:49
-#, fuzzy, kde-format
+#, kde-format
 msgid "Upload limit per transfer:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Har bir ötkazma uçun yuklaş çeklovi:"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, uploadBox)
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, downloadBox)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:56
 #: transfer-plugins/bittorrent/btsettingswidget.ui:76
-#, fuzzy, kde-format
-#| msgid "Limits"
+#, kde-format
 msgid "No Limit"
-msgstr "Cheklovlar"
+msgstr "Çeklovsiz"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, uploadBox)
 #. i18n: ectx: property (suffix), widget (QSpinBox, downloadBox)
@@ -2689,19 +2677,19 @@ msgstr "Cheklovlar"
 #: transfer-plugins/bittorrent/btsettingswidget.ui:79
 #, kde-format
 msgid "KiB"
-msgstr ""
+msgstr "Kb"
 
 #. i18n: ectx: property (text), widget (QLabel, downloadLabel)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:69
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download limit per transfer:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Har bir ötkazma uçun yuklab oliş çeklovi:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, utpBox)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:89
 #, kde-format
 msgid "Enable UTP protocol"
-msgstr ""
+msgstr "UTP protokolini yoqiş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, folderGroupBox)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:105
@@ -2711,129 +2699,117 @@ msgstr "Jildlar"
 
 #. i18n: ectx: property (text), widget (QLabel, torrentFolderLabel)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:117
-#, fuzzy, kde-format
-#| msgid "Default Folder"
+#, kde-format
 msgid "Default torrent folder:"
-msgstr "Andoza jild"
+msgstr "Standart torrent jildi:"
 
 #. i18n: ectx: property (text), widget (QLabel, tempFolderLabel)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:134
-#, fuzzy, kde-format
-#| msgid "Default Folder"
+#, kde-format
 msgid "Default temporary folder:"
-msgstr "Andoza jild"
+msgstr "Standart vaqtinçalik jild:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, preallocBox)
 #: transfer-plugins/bittorrent/btsettingswidget.ui:151
 #, kde-format
 msgid "Pre-allocate disk space"
-msgstr ""
+msgstr "Diskda joyni oldindan ajratiş"
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:126
-#, fuzzy, kde-format
-#| msgid "Default Folder"
+#, kde-format
 msgctxt "@title"
 msgid "Select a New Torrent File"
-msgstr "Andoza jild"
+msgstr "Yangi Torrent faylini tanlaş"
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:158
-#, fuzzy, kde-format
+#, kde-format
 msgid "Downloading Torrent File...."
-msgstr "Yozib olish davom ettrildi"
+msgstr "Torrent fayli yuklab olinmoqda...."
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:198
 #: transfer-plugins/bittorrent/bttransfer.cpp:295
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "transfer state: downloading"
 msgid "Downloading...."
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab olinmoqda...."
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:269
 #, kde-format
 msgid "Cannot add a tracker to a private torrent."
-msgstr ""
+msgstr "Şaxsiy torrentga treker qöşib bölmaydi."
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:410
-#, fuzzy, kde-format
-#| msgid ""
-#| "Folder does not exist:\n"
-#| "%1"
+#, kde-format
 msgid "Torrent file does not exist"
-msgstr ""
-"Quyidagi jild mavjud emas\n"
-"%1"
+msgstr "Torrent fayli mavjud emas"
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:417
-#, fuzzy, kde-format
+#, kde-format
 msgid "Analyzing torrent...."
-msgstr "Yozib olish davom ettrildi"
+msgstr "Torrent tahlil qilinmoqda...."
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:433
 #, kde-format
 msgid "Cannot initialize port..."
-msgstr ""
+msgstr "Portni işga tuşirib bölmadi..."
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:503
-#, fuzzy, kde-format
-#| msgid "Scheduling"
+#, kde-format
 msgctxt "Transfer status: seeding"
 msgid "Seeding...."
-msgstr "Rejalashtirilmoqda"
+msgstr "Tarqatilmoqda...."
 
 #: transfer-plugins/bittorrent/bttransferfactory.cpp:32
 #, kde-format
 msgid "Cannot initialize libktorrent. Torrent support might not work."
 msgstr ""
+"libktorrent’ni işga tuşirib bölmadi. Torrent qöllab-quvvatlovi işlamasligi "
+"mumkin."
 
 #: transfer-plugins/bittorrent/bttransferfactory.cpp:75
-#, fuzzy, kde-format
-#| msgid "Advanced Options"
+#, kde-format
 msgid "&Advanced Details"
-msgstr "Qoʻshimcha moslamalar"
+msgstr "&Kengaytirilgan tafsilotlar"
 
 #: transfer-plugins/bittorrent/bttransferfactory.cpp:81
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Scan Files"
-msgstr "&Faylni ochish"
+msgstr "Fayllarni &skanerlaş"
 
 #: transfer-plugins/bittorrent/scandlg.cpp:107
 #, kde-format
 msgid "Error scanning data: %1"
-msgstr ""
+msgstr "Maʼlumotlarni skanerlaşda xatolik: %1"
 
 #. i18n: ectx: property (text), widget (QLabel, torrent_label)
 #: transfer-plugins/bittorrent/scandlg.ui:17
 #, kde-format
 msgid "Scanning data of torrent:"
-msgstr ""
+msgstr "Torrent maʼlumotlari skanerlanmoqda:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: transfer-plugins/bittorrent/scandlg.ui:31
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of chunks found:"
-msgstr "Urinishlar soni:"
+msgstr "Topilgan bölaklar soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: transfer-plugins/bittorrent/scandlg.ui:41
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of chunks failed:"
-msgstr "Urinishlar soni:"
+msgstr "Muvaffaqiyatsiz bölaklar soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: transfer-plugins/bittorrent/scandlg.ui:51
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of chunks not downloaded:"
-msgstr "Urinishlar soni:"
+msgstr "Yuklab olinmagan bölaklar soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: transfer-plugins/bittorrent/scandlg.ui:58
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of chunks downloaded:"
-msgstr "Urinishlar soni:"
+msgstr "Yuklab olingan bölaklar soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, chunks_found)
 #. i18n: ectx: property (text), widget (QLabel, chunks_failed)
@@ -2845,88 +2821,86 @@ msgstr "Urinishlar soni:"
 #: transfer-plugins/bittorrent/scandlg.ui:138
 #, kde-format
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #. i18n: ectx: property (text), widget (QPushButton, cancel)
 #: transfer-plugins/bittorrent/scandlg.ui:187
 #, kde-format
 msgid "Cancel"
-msgstr ""
+msgstr "Bekor qiliş"
 
 #: transfer-plugins/checksumsearch/checksumsearch.cpp:31
-#, fuzzy, kde-format
-#| msgid "Stopped"
+#, kde-format
 msgid "Append"
-msgstr "Toʻxtatildi"
+msgstr "Qöşiş"
 
 #: transfer-plugins/checksumsearch/checksumsearch.cpp:31
-#, fuzzy, kde-format
+#, kde-format
 msgid "Replace file"
-msgstr "&Faylni ochish"
+msgstr "Faylni almaştiriş"
 
 #: transfer-plugins/checksumsearch/checksumsearch.cpp:31
 #, kde-format
 msgid "Replace file-ending"
-msgstr ""
+msgstr "Fayl oxirini almaştiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_1)
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:19
 #, kde-format
 msgid "Change string:"
-msgstr ""
+msgstr "Satrni özgartiriş:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:33
-#, fuzzy, kde-format
+#, kde-format
 msgid "Mode:"
-msgstr "Jildlar"
+msgstr "Rejim:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:43
 #, kde-format
 msgid "Checksum type:"
-msgstr ""
+msgstr "Nazorat summasi turi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:77
 #, kde-format
 msgid "Result:"
-msgstr ""
+msgstr "Natija:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:84
 #, kde-format
 msgid "label"
-msgstr ""
+msgstr "yorliq"
 
 #: transfer-plugins/checksumsearch/dlgchecksumsearch.cpp:44
 #, kde-format
 msgid "Add item"
-msgstr ""
+msgstr "Element qöşiş"
 
 #: transfer-plugins/checksumsearch/dlgchecksumsearch.cpp:70
 #, kde-format
 msgid "%1 would become %2"
-msgstr ""
+msgstr "%1 -> %2 ga aylanadi"
 
 #: transfer-plugins/checksumsearch/dlgchecksumsearch.cpp:177
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "the string that is used to modify an url"
 msgid "Change string"
-msgstr "Ulanish"
+msgstr "Satrni özgartiriş"
 
 #: transfer-plugins/checksumsearch/dlgchecksumsearch.cpp:178
 #, kde-format
 msgctxt "the mode defines how the url should be changed"
 msgid "Change mode"
-msgstr ""
+msgstr "Rejimni özgartiriş"
 
 #: transfer-plugins/checksumsearch/dlgchecksumsearch.cpp:179
 #, kde-format
 msgctxt "the type of the checksum e.g. md5"
 msgid "Checksum type"
-msgstr ""
+msgstr "Nazorat summasi turi"
 
 #. i18n: ectx: label, entry (SearchStrings), group (ChecksumSearch)
 #. i18n: ectx: label, entry (SearchEnginesNameList), group (SearchEngines)
@@ -2934,7 +2908,7 @@ msgstr ""
 #: transfer-plugins/mirrorsearch/kget_mirrorsearchfactory.kcfg:12
 #, kde-format
 msgid "List of the available search engines"
-msgstr ""
+msgstr "Mavjud qidiruv tizimlari röyxati"
 
 #. i18n: ectx: label, entry (UrlChangeModeList), group (ChecksumSearch)
 #. i18n: ectx: label, entry (ChecksumTypeList), group (ChecksumSearch)
@@ -2944,20 +2918,19 @@ msgstr ""
 #: transfer-plugins/mirrorsearch/kget_mirrorsearchfactory.kcfg:16
 #, kde-format
 msgid "List of the available search engine URLs"
-msgstr ""
+msgstr "Mavjud qidiruv tizimi URL manzillari röyxati"
 
 #: transfer-plugins/kio/transferKio.cpp:101
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "transfer state: connecting"
 msgid "Connecting...."
-msgstr "Ulanish"
+msgstr "Ulaniş...."
 
 #: transfer-plugins/kio/transferKio.cpp:273
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:260
 #, kde-format
 msgid "The download (%1) could not be verified. Do you want to repair it?"
-msgstr ""
+msgstr "Yuklab oliş (%1) ni tekşirib bölmadi. Uni tiklaşni xohlaysizmi?"
 
 #: transfer-plugins/kio/transferKio.cpp:274
 #: transfer-plugins/metalink/abstractmetalink.cpp:218
@@ -2967,25 +2940,26 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Repair"
-msgstr ""
+msgstr "Tiklaş"
 
 #: transfer-plugins/kio/transferKio.cpp:276
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:263
 #, kde-format
 msgid "The download (%1) could not be verified. Do you want to redownload it?"
 msgstr ""
+"Yuklab oliş (%1) ni tekşirib bölmadi. Uni qayta yuklab olişni xohlaysizmi?"
 
 #: transfer-plugins/kio/transferKio.cpp:279
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:266
 #, kde-format
 msgid "Verification failed."
-msgstr ""
+msgstr "Tekşiriş muvaffaqiyatsiz tugadi."
 
 #: transfer-plugins/kio/transferKio.cpp:279
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:266
 #, kde-format
 msgid "Ignore"
-msgstr ""
+msgstr "Eʼtibor berilmasin"
 
 #: transfer-plugins/metalink/abstractmetalink.cpp:215
 #: transfer-plugins/metalink/metalink.cpp:452
@@ -2994,6 +2968,8 @@ msgid ""
 "The download could not be verified, do you want to repair (if repairing does "
 "not work the download would be restarted) it?"
 msgstr ""
+"Yuklab olişni tekşirib bölmadi, uni tiklaşni (agar tiklaş işlamasa, yuklab "
+"oliş qayta boşlanadi) xohlaysizmi?"
 
 #: transfer-plugins/metalink/abstractmetalink.cpp:219
 #: transfer-plugins/metalink/metalink.cpp:117
@@ -3003,49 +2979,45 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore"
-msgstr ""
+msgstr "Eʼtibor berilmasin"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: transfer-plugins/metalink/dlgmetalink.ui:22
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of simultaneous file downloads:"
-msgstr "Urinishlar soni:"
+msgstr "Bir vaqtdagi fayl yuklab olişlar soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: transfer-plugins/metalink/dlgmetalink.ui:39
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of mirrors per file:"
-msgstr "Urinishlar soni:"
+msgstr "Har bir fayl uçun közgular (mirrors) soni:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: transfer-plugins/metalink/dlgmetalink.ui:56
 #: transfer-plugins/mmsthreads/dlgmms.ui:22
 #: transfer-plugins/multisegmentkio/dlgmultisegkio.ui:22
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of connections per URL:"
-msgstr "Urinishlar soni:"
+msgstr "Har bir URL uçun ulanişlar soni:"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget)
 #: transfer-plugins/metalink/fileselection.ui:17
 #, kde-format
 msgid "Select the files you want to be downloaded."
-msgstr ""
+msgstr "Yuklab olinişini xohlagan fayllarni tanlang."
 
 #: transfer-plugins/metalink/fileselectiondlg.cpp:35
-#, fuzzy, kde-format
-#| msgid "Scheduling"
+#, kde-format
 msgid "File Selection"
-msgstr "Rejalashtirilmoqda"
+msgstr "Fayl tanlaş"
 
 #: transfer-plugins/metalink/metalink.cpp:75
 #: transfer-plugins/metalink/metalinkxml.cpp:72
-#, fuzzy, kde-format
+#, kde-format
 msgid "Downloading Metalink File...."
-msgstr "Yozib olish davom ettrildi"
+msgstr "Metalink fayli yuklab olinmoqda...."
 
 #: transfer-plugins/metalink/metalink.cpp:114
 #: transfer-plugins/metalink/metalinkxml.cpp:111
@@ -3053,13 +3025,14 @@ msgstr "Yozib olish davom ettrildi"
 msgid ""
 "A newer version of this Metalink might exist, do you want to download it?"
 msgstr ""
+"Uşbu Metalink’ning yangiroq versiyasi mavjud bölişi mumkin, uni yuklab "
+"olişni xohlaysizmi?"
 
 #: transfer-plugins/metalink/metalink.cpp:115
 #: transfer-plugins/metalink/metalinkxml.cpp:112
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgid "Redownload Metalink"
-msgstr "Yozib olish bajarildi"
+msgstr "Metalink’ni qayta yuklab oliş"
 
 #: transfer-plugins/metalink/metalink.cpp:193
 #: transfer-plugins/metalink/metalinkhttp.cpp:240
@@ -3067,19 +3040,19 @@ msgstr "Yozib olish bajarildi"
 #, kde-format
 msgid "Download failed, no working URLs were found."
 msgstr ""
+"Yuklab oliş muvaffaqiyatsiz tugadi, işlaydigan URL manzillar topilmadi."
 
 #: transfer-plugins/metalink/metalinkhttp.cpp:156
 #, kde-format
 msgid "The download could not be verified, try to repair it?"
-msgstr ""
+msgstr "Yuklab olişni tekşirib bölmadi, uni tiklaşga urinib köraymi?"
 
 #. i18n: ectx: property (text), widget (QLabel, engineNameLabel)
 #: transfer-plugins/mirrorsearch/dlgengineediting.ui:16
 #: transfer-plugins/mirrorsearch/dlgmirrorsearch.cpp:44
-#, fuzzy, kde-format
-#| msgid "Local File Name"
+#, kde-format
 msgid "Engine name:"
-msgstr "Lokal faylning nomi"
+msgstr "Tizim nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, urlLabel)
 #. i18n: ectx: property (text), widget (QLabel, label_21)
@@ -3088,49 +3061,45 @@ msgstr "Lokal faylning nomi"
 #: ui/metalinkcreator/commondata.ui:170 ui/newtransferwidget.ui:23
 #, kde-format
 msgid "URL:"
-msgstr ""
+msgstr "URL:"
 
 #: transfer-plugins/mirrorsearch/dlgmirrorsearch.cpp:34
 #, kde-format
 msgid "Insert Engine"
-msgstr ""
+msgstr "Tizim qöyiş"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget)
 #: transfer-plugins/mirrorsearch/dlgmirrorsearch.ui:16
 #, kde-format
 msgid "Search Engines"
-msgstr ""
+msgstr "Qidiruv tizimlari"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, enginesTreeWidget)
 #: transfer-plugins/mirrorsearch/dlgmirrorsearch.ui:27
-#, fuzzy, kde-format
-#| msgid "Local File Name"
+#, kde-format
 msgid "Engine Name"
-msgstr "Lokal faylning nomi"
+msgstr "Tizim nomi"
 
 #. i18n: ectx: property (text), widget (QPushButton, newEngineBt)
 #: transfer-plugins/mirrorsearch/dlgmirrorsearch.ui:55
 #, kde-format
 msgid "New Engine..."
-msgstr ""
+msgstr "Yangi tizim..."
 
 #. i18n: ectx: property (text), widget (QPushButton, removeEngineBt)
 #: transfer-plugins/mirrorsearch/dlgmirrorsearch.ui:62
-#, fuzzy, kde-format
-#| msgid "Open Transfer"
+#, kde-format
 msgid "Remove"
-msgstr "Vazifani ochish"
+msgstr "Olib taşlaş"
 
 #: transfer-plugins/mmsthreads/mmstransfer.cpp:57
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "transfer state: running"
 msgid "Running...."
-msgstr "Ulanish"
+msgstr "Işlamoqda...."
 
 #: transfer-plugins/mmsthreads/mmstransfer.cpp:116
-#, fuzzy, kde-format
-#| msgid "Finished"
+#, kde-format
 msgctxt "Transfer State:Finished"
 msgid "Finished"
 msgstr "Tugadi"
@@ -3138,7 +3107,7 @@ msgstr "Tugadi"
 #: transfer-plugins/mmsthreads/mmstransfer.cpp:162
 #, kde-format
 msgid "Download failed, could not access this URL."
-msgstr ""
+msgstr "Yuklab oliş muvaffaqiyatsiz tugadi, uşbu URL manziliga kirib bölmadi."
 
 #: transfer-plugins/mmsthreads/mmstransfer.cpp:173
 #, kde-format
@@ -3146,132 +3115,126 @@ msgid ""
 "This URL does not allow multiple connections,\n"
 "the download will take longer."
 msgstr ""
+"Uşbu URL köp ulanişlarga ruxsat bermaydi,\n"
+"yuklab oliş köproq vaqt oladi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, enginesCheckBox)
 #: transfer-plugins/multisegmentkio/dlgmultisegkio.ui:44
 #, kde-format
 msgid "Use search engines"
-msgstr ""
+msgstr "Qidiruv tizimlaridan foydalaniş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, verificationCheckBox)
 #: transfer-plugins/multisegmentkio/dlgmultisegkio.ui:51
 #, kde-format
 msgid "Search for verification information"
-msgstr ""
+msgstr "Tekşiriş maʼlumotlarini qidiriş"
 
 #: transfer-plugins/multisegmentkio/segment.cpp:287
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not write to file:\n"
-#| "%1"
+#, kde-format
 msgid "Failed to write to the file."
-msgstr ""
-"Faylga yozib boʻlmadi:\n"
-"%1"
+msgstr "Faylga yozib bölmadi."
 
 #: ui/contextmenu.cpp:115
 #, kde-format
 msgid "Delete Group"
 msgid_plural "Delete Groups"
-msgstr[0] ""
+msgstr[0] "Guruhni öçiriş"
+msgstr[1] "Guruhlarni öçiriş"
 
 #: ui/contextmenu.cpp:119
-#, fuzzy, kde-format
+#, kde-format
 msgid "Rename Group..."
 msgid_plural "Rename Groups..."
-msgstr[0] "Andoza jild"
+msgstr[0] "Guruhni qayta nomlaş..."
+msgstr[1] "Guruhlarni qayta nomlaş..."
 
 #: ui/droptarget.cpp:88
-#, fuzzy, kde-format
-#| msgid "Sticky"
+#, kde-format
 msgctxt "fix position for droptarget"
 msgid "Sticky"
-msgstr "Yopishqoq"
+msgstr "Qotirilgan"
 
 #: ui/droptarget.cpp:261
-#, fuzzy, kde-format
+#, kde-format
 msgid "Show Main Window"
-msgstr "Ishga tushganda asosiy oynani koʻrsatish"
+msgstr "Asosiy oynani körsatiş"
 
 #: ui/droptarget.cpp:261
-#, fuzzy, kde-format
+#, kde-format
 msgid "Hide Main Window"
-msgstr "&Log oynasini bekitish"
+msgstr "Asosiy oynani yaşiriş"
 
 #: ui/droptarget.cpp:342
 #, kde-format
 msgid "Drop Target"
-msgstr ""
+msgstr "Taşlaş nişoni (Drop Target)"
 
 #: ui/droptarget.cpp:342
 #, kde-format
 msgid "You can drag download links into the drop target."
-msgstr ""
+msgstr "Yuklab oliş havolalarini taşlaş nişoniga surib taşlaşingiz mumkin."
 
 #: ui/droptarget.cpp:387
-#, fuzzy, kde-format
-#| msgid " %1/s "
+#, kde-format
 msgctxt "%1 filename, %2 total size, %3 status"
 msgid "%1(%2) %3"
-msgstr " %1/s "
+msgstr "%1(%2) %3"
 
 #: ui/droptarget.cpp:394
 #, kde-format
 msgctxt "%1 filename, %2 percent complete, %3 downloaded out of %4 total size"
 msgid "%1(%2% %3/%4) Speed:%5/s"
-msgstr ""
+msgstr "%1(%2% %3/%4) Tezlik:%5/s"
 
 #: ui/droptarget.cpp:403
-#, fuzzy, kde-format
-#| msgid " %1/s "
+#, kde-format
 msgctxt ""
 "%1 filename, %2 percent complete, %3 downloaded out of %4 total size, %5 "
 "status"
 msgid "%1(%2% %3/%4) %5"
-msgstr " %1/s "
+msgstr "%1(%2% %3/%4) %5"
 
 #: ui/droptarget.cpp:417
 #, kde-format
 msgid "Ready"
-msgstr ""
+msgstr "Tayyor"
 
 #: ui/groupsettingsdialog.cpp:19
-#, fuzzy, kde-format
-#| msgid "Default folder:"
+#, kde-format
 msgid "Group Settings for %1"
-msgstr "Andoza jild:"
+msgstr "%1 uçun guruh sozlamalari"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget)
 #: ui/groupsettingsdialog.ui:32
-#, fuzzy, kde-format
-#| msgid "Default folder:"
+#, kde-format
 msgid "Group Settings"
-msgstr "Andoza jild:"
+msgstr "Guruh sozlamalari"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/groupsettingsdialog.ui:44
-#, fuzzy, kde-format
-#| msgid "Default Folder"
+#, kde-format
 msgid "Defau&lt folder:"
-msgstr "Andoza jild"
+msgstr "&Standart jild:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_2)
 #: ui/groupsettingsdialog.ui:61
 #, kde-format
 msgid "Moves all transfers with the regular expression to this group"
 msgstr ""
+"Muntazam ifodaga mos keladigan barça ötkazmalarni uşbu guruhga köçiradi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/groupsettingsdialog.ui:64
 #, kde-format
 msgid "Re&gular expression:"
-msgstr ""
+msgstr "&Muntazam ifoda:"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, regExpEdit)
 #: ui/groupsettingsdialog.ui:74
 #, kde-format
 msgid "*movies*"
-msgstr ""
+msgstr "*movies*"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, downloadBox)
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, uploadBox)
@@ -3281,142 +3244,133 @@ msgstr ""
 #: ui/groupsettingsdialog.ui:87 ui/groupsettingsdialog.ui:106
 #: ui/transfersettingsdialog.ui:51 ui/transfersettingsdialog.ui:67
 #: ui/transfersettingsdialog.ui:83
-#, fuzzy, kde-format
-#| msgid "No Links"
+#, kde-format
 msgctxt "No value has been set"
 msgid "Not set"
-msgstr "Bogʻlama yoʻq"
+msgstr "Örnatilmagan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ui/groupsettingsdialog.ui:119
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgid "Ma&ximum download speed:"
-msgstr "Yozib olish bajarildi"
+msgstr "&Maksimal yuklab oliş tezligi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/groupsettingsdialog.ui:129
-#, fuzzy, kde-format
-#| msgid "Download finished"
+#, kde-format
 msgid "Maximum &upload speed:"
-msgstr "Yozib olish bajarildi"
+msgstr "Maksimal &yuklaş tezligi:"
 
 #: ui/history/transferhistory.cpp:51
-#, fuzzy, kde-format
+#, kde-format
 msgid "Transfer History"
-msgstr "Vazifani ochish:"
+msgstr "Ötkazmalar tarixi"
 
 #: ui/history/transferhistory.cpp:72
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Open File"
-msgstr "&Faylni ochish"
+msgstr "&Faylni oçiş"
 
 #: ui/history/transferhistory.cpp:74
 #, kde-format
 msgctxt "Progress bar percent value"
 msgid "%p%"
-msgstr ""
+msgstr "%p%"
 
 #: ui/history/transferhistory.cpp:214
 #, kde-format
 msgctxt "The transfer is running"
 msgid "Running"
-msgstr ""
+msgstr "Işlayapti"
 
 #: ui/history/transferhistory.cpp:216
-#, fuzzy, kde-format
-#| msgid "Stopped"
+#, kde-format
 msgctxt "The transfer is stopped"
 msgid "Stopped"
-msgstr "Toʻxtatildi"
+msgstr "Töxtatilgan"
 
 #: ui/history/transferhistory.cpp:218
 #, kde-format
 msgctxt "The transfer is aborted"
 msgid "Aborted"
-msgstr ""
+msgstr "Töxtatib qöyilgan"
 
 #: ui/history/transferhistory.cpp:220
-#, fuzzy, kde-format
-#| msgid "Finished"
+#, kde-format
 msgctxt "The transfer is finished"
 msgid "Finished"
 msgstr "Tugadi"
 
 #: ui/history/transferhistory.cpp:247
-#, fuzzy, kde-format
-#| msgid "Source:"
+#, kde-format
 msgid "Source File"
-msgstr "Manba:"
+msgstr "Manba fayl"
 
 #: ui/history/transferhistory.cpp:247
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Destination"
-msgstr "Manzil:"
+msgstr "Manzil"
 
 #: ui/history/transferhistory.cpp:247
-#, fuzzy, kde-format
-#| msgid "Timer"
+#, kde-format
 msgid "Time"
-msgstr "Taymer"
+msgstr "Vaqt"
 
 #: ui/history/transferhistory.cpp:247
-#, fuzzy, kde-format
+#, kde-format
 msgid "File Size"
-msgstr "&Faylni ochish"
+msgstr "Fayl hajmi"
 
 #: ui/history/transferhistory.cpp:255
 #, kde-format
 msgid "Less than 1MiB"
-msgstr ""
+msgstr "1MiB dan kam"
 
 #: ui/history/transferhistory.cpp:256
 #, kde-format
 msgid "Between 1MiB-10MiB"
-msgstr ""
+msgstr "1MiB-10MiB orasida"
 
 #: ui/history/transferhistory.cpp:257
 #, kde-format
 msgid "Between 10MiB-100MiB"
-msgstr ""
+msgstr "10MiB-100MiB orasida"
 
 #: ui/history/transferhistory.cpp:258
 #, kde-format
 msgid "Between 100MiB-1GiB"
-msgstr ""
+msgstr "100MiB-1GiB orasida"
 
 #: ui/history/transferhistory.cpp:259
 #, kde-format
 msgid "More than 1GiB"
-msgstr ""
+msgstr "1GiB dan köp"
 
 #: ui/history/transferhistory.cpp:262
 #: ui/history/transferhistorycategorizeddelegate.cpp:46
 #, kde-format
 msgid "Today"
-msgstr ""
+msgstr "Bugun"
 
 #: ui/history/transferhistory.cpp:263
 #: ui/history/transferhistorycategorizeddelegate.cpp:49
 #, kde-format
 msgid "Last week"
-msgstr ""
+msgstr "Ötgan hafta"
 
 #: ui/history/transferhistory.cpp:264
 #, kde-format
 msgid "Last month"
-msgstr ""
+msgstr "Ötgan oy"
 
 #: ui/history/transferhistory.cpp:265
 #: ui/history/transferhistorycategorizeddelegate.cpp:55
 #, kde-format
 msgid "A long time ago"
-msgstr ""
+msgstr "Ança oldin"
 
 #: ui/history/transferhistory.cpp:281
-#, fuzzy, kde-format
-#| msgid "Finished"
+#, kde-format
 msgctxt "the transfer has been finished"
 msgid "Finished"
 msgstr "Tugadi"
@@ -3425,267 +3379,261 @@ msgstr "Tugadi"
 #: ui/history/transferhistory.ui:27
 #, kde-format
 msgid "Clear History"
-msgstr ""
+msgstr "Tarixni tozalaş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/history/transferhistory.ui:47
-#, fuzzy, kde-format
-#| msgid "Offline mode"
+#, kde-format
 msgid "View Modes:"
-msgstr "Oflan usuli"
+msgstr "Köriniş rejimlari:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/history/transferhistory.ui:77
 #, kde-format
 msgid "Select Ranges:"
-msgstr ""
+msgstr "Diapazonlarni tanlaş:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, rangeType)
 #: ui/history/transferhistory.ui:85
-#, fuzzy, kde-format
+#, kde-format
 msgid "Date"
-msgstr "Qaytadan bosh&lash"
+msgstr "Sana"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, rangeType)
 #: ui/history/transferhistory.ui:95
 #, kde-format
 msgid "Host"
-msgstr ""
+msgstr "Xost"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, searchBar)
 #: ui/history/transferhistory.ui:106
-#, fuzzy, kde-format
+#, kde-format
 msgid "Filter history"
-msgstr "Vazifani ochish:"
+msgstr "Tarixni filtrlaş"
 
 #. i18n: ectx: property (text), widget (KLineEdit, searchBar)
 #: ui/history/transferhistory.ui:120
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "delete selected transfer"
 msgid "Delete Selected"
-msgstr "Fayl tanlanmagan"
+msgstr "Tanlanganni öçiriş"
 
 #. i18n: ectx: property (text), widget (KLineEdit, searchBar)
 #: ui/history/transferhistory.ui:125
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş"
 
 #: ui/history/transferhistorycategorizeddelegate.cpp:52
 #, kde-format
 msgid "Last Month"
-msgstr ""
+msgstr "Ötgan oy"
 
 #: ui/history/transferhistorycategorizeddelegate.cpp:78
 #, kde-format
 msgid "Under 10MiB"
-msgstr ""
+msgstr "10MiB dan kam"
 
 #: ui/history/transferhistorycategorizeddelegate.cpp:80
 #, kde-format
 msgid "Between 10MiB and 50MiB"
-msgstr ""
+msgstr "10MiB va 50MiB orasida"
 
 #: ui/history/transferhistorycategorizeddelegate.cpp:83
 #, kde-format
 msgid "Between 50MiB and 100MiB"
-msgstr ""
+msgstr "50MiB va 100MiB orasida"
 
 #: ui/history/transferhistorycategorizeddelegate.cpp:87
 #, kde-format
 msgid "More than 100MiB"
-msgstr ""
+msgstr "100MiB dan köp"
 
 #: ui/history/transferhistoryitemdelegate.cpp:41
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download again"
-msgstr "Qaytadan yozib olish"
+msgstr "Qayta yuklab oliş"
 
 #: ui/history/transferhistoryitemdelegate.cpp:46
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Delete selected history-item"
 msgid "Delete selected"
-msgstr "Fayl tanlanmagan"
+msgstr "Tanlanganni öçiriş"
 
 #: ui/history/transferhistoryitemdelegate.cpp:51
-#, fuzzy, kde-format
+#, kde-format
 msgid "Open file"
-msgstr "&Faylni ochish"
+msgstr "Faylni oçiş"
 
 #. i18n: ectx: Menu (file)
 #: ui/kgetui.rc:5
-#, fuzzy, kde-format
+#, kde-format
 msgid "&File"
-msgstr "&Faylni ochish"
+msgstr "&Fayl"
 
 #. i18n: ectx: Menu (Downloads)
 #: ui/kgetui.rc:17
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Downloads"
-msgstr "Yozib olish davom ettrildi"
+msgstr "&Yuklab olişlar"
 
 #. i18n: ectx: Menu (settings)
 #: ui/kgetui.rc:34
 #, kde-format
 msgid "&Settings"
-msgstr ""
+msgstr "&Moslamalar"
 
 #. i18n: ectx: Menu (help)
 #: ui/kgetui.rc:37
 #, kde-format
 msgid "&Help"
-msgstr ""
+msgstr "&Yordam"
 
 #. i18n: ectx: ToolBar (kget_toolbar)
 #: ui/kgetui.rc:40
 #, kde-format
 msgid "Main Toolbar"
-msgstr ""
+msgstr "Asosiy asboblar paneli"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/linkview/importlinkdialog.ui:34
 #, kde-format
 msgid "File with &links to import:"
-msgstr ""
+msgstr "Import qilinadigan &havolalar fayli:"
 
 #. i18n: ectx: property (text), widget (QPushButton, importLinks)
 #: ui/linkview/importlinkdialog.ui:50
-#, fuzzy, kde-format
-#| msgid "No Links"
+#, kde-format
 msgid "&Import Links"
-msgstr "Bogʻlama yoʻq"
+msgstr "&Havolalarni import qiliş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/linkview/importlinkdialog.ui:67
 #, kde-format
 msgid "Show:"
-msgstr ""
+msgstr "Körsatiş:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showWebContent)
 #: ui/linkview/importlinkdialog.ui:77
 #, kde-format
 msgid "Show &web content"
-msgstr ""
+msgstr "&Veb tarkibni körsatiş"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, textFilter)
 #: ui/linkview/importlinkdialog.ui:115
 #, kde-format
 msgid "You can use wildcards for filtering."
-msgstr ""
+msgstr "Filtrlaş uçun joker (wildcard) lardan foydalanişingiz mumkin."
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, textFilter)
 #: ui/linkview/importlinkdialog.ui:118
 #, kde-format
 msgid "Filter files here...."
-msgstr ""
+msgstr "Fayllarni şu yerda filtrlang...."
 
 #. i18n: ectx: property (text), widget (QPushButton, selectAll)
 #: ui/linkview/importlinkdialog.ui:192 ui/linkview/kget_linkview.cpp:321
 #, kde-format
 msgid "&Select All"
-msgstr ""
+msgstr "&Hammasini tanlaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, deselectAll)
 #: ui/linkview/importlinkdialog.ui:208 ui/linkview/kget_linkview.cpp:322
 #, kde-format
 msgid "D&eselect All"
-msgstr ""
+msgstr "Tanlovni &bekor qiliş"
 
 #. i18n: ectx: property (text), widget (QPushButton, invertSelection)
 #: ui/linkview/importlinkdialog.ui:224
 #, kde-format
 msgid "Inver&t Selection"
-msgstr ""
+msgstr "Tanlovni &teskari qiliş"
 
 #: ui/linkview/kget_linkview.cpp:42
-#, fuzzy, kde-format
-#| msgid "No Links"
+#, kde-format
 msgid "Import Links"
-msgstr "Bogʻlama yoʻq"
+msgstr "Havolalarni import qiliş"
 
 #: ui/linkview/kget_linkview.cpp:59
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgid "Contains"
-msgstr "Ulanish"
+msgstr "Öz içiga oladi"
 
 #: ui/linkview/kget_linkview.cpp:60
-#, fuzzy, kde-format
+#, kde-format
 msgid "Does Not Contain"
-msgstr "Qaytadan yozib olish"
+msgstr "Öz içiga olmaydi"
 
 #: ui/linkview/kget_linkview.cpp:64
 #, kde-format
 msgid "All"
-msgstr ""
+msgstr "Hammasi"
 
 #: ui/linkview/kget_linkview.cpp:65
 #, kde-format
 msgid "Videos"
-msgstr ""
+msgstr "Videolar"
 
 #: ui/linkview/kget_linkview.cpp:66
 #, kde-format
 msgid "Images"
-msgstr ""
+msgstr "Rasmlar"
 
 #: ui/linkview/kget_linkview.cpp:67
 #, kde-format
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #: ui/linkview/kget_linkview.cpp:68
 #, kde-format
 msgid "Archives"
-msgstr ""
+msgstr "Arxivlar"
 
 #: ui/linkview/kget_linkview.cpp:74
 #, kde-format
 msgctxt "of a filter, e.g. RegExp or Wildcard"
 msgid "Pattern Syntax"
-msgstr ""
+msgstr "Şablon sintaksisi"
 
 #: ui/linkview/kget_linkview.cpp:75
 #, kde-format
 msgid "Escape Sequences"
-msgstr ""
+msgstr "Ekranlaş ketma-ketliklari"
 
 #: ui/linkview/kget_linkview.cpp:78
 #, kde-format
 msgid "Regular Expression"
-msgstr ""
+msgstr "Muntazam ifoda"
 
 #: ui/linkview/kget_linkview.cpp:88
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgctxt "name of a file"
 msgid "Name"
 msgstr "Nomi"
 
 #: ui/linkview/kget_linkview.cpp:118
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Download the items which have been selected"
 msgid "&Download"
-msgstr "Yozib olish davom ettrildi"
+msgstr "&Yuklab oliş"
 
 #: ui/linkview/kget_linkview.cpp:156
 #, kde-format
 msgid "Auxiliary header"
-msgstr ""
+msgstr "Yordamçi sarlavha"
 
 #: ui/linkview/kget_linkview.cpp:157
-#, fuzzy, kde-format
-#| msgid "Local File Name"
+#, kde-format
 msgid "File Name"
-msgstr "Lokal faylning nomi"
+msgstr "Fayl nomi"
 
 #: ui/linkview/kget_linkview.cpp:158
 #, kde-format
 msgid "Description"
-msgstr "Taʼrifi"
+msgstr "Tavsif"
 
 #: ui/linkview/kget_linkview.cpp:159
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "list header: type of file"
 msgid "File Type"
 msgstr "Fayl turi"
@@ -3693,155 +3641,149 @@ msgstr "Fayl turi"
 #: ui/linkview/kget_linkview.cpp:160
 #, kde-format
 msgid "Location (URL)"
-msgstr ""
+msgstr "Joylaşuv (URL)"
 
 #: ui/linkview/kget_linkview.cpp:260
 #, kde-format
 msgid "Links in: %1 - KGet"
-msgstr "Bogʻlamalar: %1 -KGet"
+msgstr "Havolalar: %1 - KGet"
 
 #: ui/linkview/kget_linkview.cpp:321
 #, kde-format
 msgid "&Select All Filtered"
-msgstr ""
+msgstr "Filtrlanganlarning &barçasini tanlaş"
 
 #: ui/linkview/kget_linkview.cpp:322
 #, kde-format
 msgid "D&eselect All Filtered"
-msgstr ""
+msgstr "Filtrlanganlarning tanlovini &bekor qiliş"
 
 #: ui/linkview/kget_linkview.cpp:432
 #, kde-format
 msgid "Filter Column"
-msgstr ""
+msgstr "Filtr ustuni"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/metalinkcreator/commondata.ui:22
 #, kde-format
 msgid "Identity"
-msgstr ""
+msgstr "Şaxsiyat"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: ui/metalinkcreator/commondata.ui:32
-#, fuzzy, kde-format
-#| msgid "Description"
+#, kde-format
 msgid "Description:"
-msgstr "Taʼrifi"
+msgstr "Tavsifi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/metalinkcreator/commondata.ui:46
-#, fuzzy, kde-format
+#, kde-format
 msgid "Version:"
-msgstr "Kengaytma"
+msgstr "Versiya:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
 #: ui/metalinkcreator/commondata.ui:56
-#, fuzzy, kde-format
-#| msgid "Log"
+#, kde-format
 msgid "Logo:"
-msgstr "Log"
+msgstr "Logotip:"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, logo)
 #: ui/metalinkcreator/commondata.ui:63
 #, kde-format
 msgid "URL to the logo"
-msgstr ""
+msgstr "Logotip URL manzili"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_13)
 #: ui/metalinkcreator/commondata.ui:73
 #, kde-format
 msgid "The language of the file"
-msgstr ""
+msgstr "Fayl tili"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
 #: ui/metalinkcreator/commondata.ui:76
 #, kde-format
 msgid "Language:"
-msgstr ""
+msgstr "Til:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
 #: ui/metalinkcreator/commondata.ui:86
 #, kde-format
 msgid "Operating systems:"
-msgstr ""
+msgstr "Operatsion tizimlar:"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, os)
 #: ui/metalinkcreator/commondata.ui:93
 #, kde-format
 msgid "Supported OSes, separated with commas"
-msgstr ""
+msgstr "Qöllab-quvvatlanadigan OT lar, vergul bilan ajratilgan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_18)
 #: ui/metalinkcreator/commondata.ui:103
 #, kde-format
 msgid "Copyright:"
-msgstr ""
+msgstr "Mualliflik huquqi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_20)
 #: ui/metalinkcreator/commondata.ui:141
 #, kde-format
 msgid "Publisher:"
-msgstr ""
+msgstr "Naşriyotçi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: ui/metalinkcreator/commondata.ui:150
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgid "Name:"
-msgstr "Nomi"
+msgstr "Ismi:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, pub_name)
 #. i18n: ectx: property (toolTip), widget (KLineEdit, pub_url)
 #: ui/metalinkcreator/commondata.ui:157 ui/metalinkcreator/commondata.ui:177
 #, kde-format
 msgid "publisher"
-msgstr ""
+msgstr "naşriyotçi"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, pub_name)
 #: ui/metalinkcreator/commondata.ui:160
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Name of the publisher"
-msgstr "Urinishlar soni:"
+msgstr "Naşriyotçi nomi"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, pub_url)
 #: ui/metalinkcreator/commondata.ui:180
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "URL to the publisher"
-msgstr "Urinishlar soni:"
+msgstr "Naşriyotçi URL manzili"
 
 #: ui/metalinkcreator/dragdlg.cpp:73
-#, fuzzy, kde-format
-#| msgid "Import Text &File..."
+#, kde-format
 msgid "Import dropped files"
-msgstr "Matn &faylini import qilish..."
+msgstr "Taşlangan fayllarni import qiliş"
 
 #: ui/metalinkcreator/dragdlg.cpp:94 ui/metalinkcreator/filedlg.cpp:73
 #: ui/metalinkcreator/filedlg.cpp:181
 #, kde-format
 msgctxt "comma, to separate members of a list"
 msgid ","
-msgstr ""
+msgstr ","
 
 #. i18n: ectx: attribute (title), widget (QWidget, Seite)
 #: ui/metalinkcreator/dragdlg.ui:21
 #, kde-format
 msgctxt "General options."
 msgid "General"
-msgstr ""
+msgstr "Umumiy"
 
 #. i18n: ectx: property (text), widget (QCheckBox, partialChecksums)
 #: ui/metalinkcreator/dragdlg.ui:27
 #, kde-format
 msgid "Create partial checksums"
-msgstr ""
+msgstr "Qisman nazorat summalarini yaratiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/metalinkcreator/dragdlg.ui:40
 #, kde-format
 msgid "General URL:"
-msgstr ""
+msgstr "Umumiy URL:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ui/metalinkcreator/dragdlg.ui:66
@@ -3850,6 +3792,8 @@ msgid ""
 "Automatically create checksums for the selected types. Keep in mind that "
 "this might take a while."
 msgstr ""
+"Tanlangan turlar uçun nazorat summalarini avtomatik yaratiş. Bu biroz vaqt "
+"olişi mumkinligini yodda tuting."
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/metalinkcreator/dragdlg.ui:92
@@ -3859,176 +3803,174 @@ msgid ""
 "directory. For each dropped file the URL would consist of the entered part "
 "and the filename."
 msgstr ""
+"Agar barça taşlangan fayllar öşa serverda va bir xil jildda bölsa, URL "
+"manzillarini şu yerga kiriting. Har bir taşlangan fayl uçun URL kiritilgan "
+"qism va fayl nomidan iborat böladi."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: ui/metalinkcreator/dragdlg.ui:102
 #, kde-format
 msgid "Types of the checksums:"
-msgstr ""
+msgstr "Nazorat summalari turlari:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/metalinkcreator/dragdlg.ui:115
 #, kde-format
 msgid "Create checksums:"
-msgstr ""
+msgstr "Nazorat summalarini yaratiş:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, Seite_2)
 #: ui/metalinkcreator/dragdlg.ui:123
 #, kde-format
 msgctxt "These entries are optional."
 msgid "Optional"
-msgstr ""
+msgstr "Ixtiyoriy"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: ui/metalinkcreator/dragdlg.ui:135
 #, kde-format
 msgid "Optional data:"
-msgstr ""
+msgstr "Ixtiyoriy maʼlumotlar:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: ui/metalinkcreator/dragdlg.ui:160
 #, kde-format
 msgid "Enter information that all chosen files share."
-msgstr ""
+msgstr "Barça tanlangan fayllar uçun umumiy bölgan maʼlumotlarni kiriting."
 
 #: ui/metalinkcreator/filedlg.cpp:122
-#, fuzzy, kde-format
-#| msgid "Scheduling"
+#, kde-format
 msgid "File Properties"
-msgstr "Rejalashtirilmoqda"
+msgstr "Fayl xususiyatlari"
 
 #: ui/metalinkcreator/filedlg.cpp:134
-#, fuzzy, kde-format
-#| msgid "Ethernet"
+#, kde-format
 msgid "Enter a filename."
-msgstr "Ethernet"
+msgstr "Fayl nomini kiriting."
 
 #: ui/metalinkcreator/filedlg.cpp:137
 #, kde-format
 msgid "The filename exists already, choose a different one."
-msgstr ""
+msgstr "Fayl nomi allaqaçon mavjud, boşqasini tanlang."
 
 #: ui/metalinkcreator/filedlg.cpp:140
-#, fuzzy, kde-format
-#| msgid "Ethernet"
+#, kde-format
 msgid "Enter at least one URL."
-msgstr "Ethernet"
+msgstr "Kamida bitta URL kiriting."
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
 #: ui/metalinkcreator/filedlg.ui:24
-#, fuzzy, kde-format
-#| msgid "Resumed"
+#, kde-format
 msgid "Required"
-msgstr "Davom etilgan"
+msgstr "Majburiy"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: ui/metalinkcreator/filedlg.ui:54
-#, fuzzy, kde-format
-#| msgid "Local File Name"
+#, kde-format
 msgid "Filename:"
-msgstr "Lokal faylning nomi"
+msgstr "Fayl nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: ui/metalinkcreator/filedlg.ui:95
 #, kde-format
 msgid "Used Mirrors:"
-msgstr ""
+msgstr "Işlatilgan közgular:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_4)
 #: ui/metalinkcreator/filedlg.ui:103
 #, kde-format
 msgid "Recommended"
-msgstr ""
+msgstr "Tavsiya etilgan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: ui/metalinkcreator/filedlg.ui:111
-#, fuzzy, kde-format
-#| msgid "Total size is %1 bytes"
+#, kde-format
 msgid "File size (in bytes):"
-msgstr "Umumiy hajmi %1 bayt"
+msgstr "Fayl ölçami (baytlarda):"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/metalinkcreator/filedlg.ui:149 ui/signaturedlg.ui:34
-#, fuzzy, kde-format
-#| msgid "Description"
+#, kde-format
 msgid "Verification:"
-msgstr "Taʼrifi"
+msgstr "Tekşiriş:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, Seite)
 #: ui/metalinkcreator/filedlg.ui:196
 #, kde-format
 msgid "Optional"
-msgstr ""
+msgstr "Ixtiyoriy"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, add_local_file)
 #: ui/metalinkcreator/files.ui:26
 #, kde-format
 msgid "Adds local files adding a lot information automatically."
-msgstr ""
+msgstr "Köp maʼlumotlarni avtomatik qöşib mahalliy fayllarni qöşadi."
 
 #. i18n: ectx: property (text), widget (QPushButton, add_local_file)
 #: ui/metalinkcreator/files.ui:29
 #, kde-format
 msgid "Add local files"
-msgstr ""
+msgstr "Mahalliy fayllarni qöşiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ui/metalinkcreator/files.ui:75
 #, kde-format
 msgid "Adding local files..."
-msgstr ""
+msgstr "Mahalliy fayllar qöşilmoqda..."
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: ui/metalinkcreator/generalwidget.ui:23
 #, kde-format
 msgid "General information:"
-msgstr ""
+msgstr "Umumiy maʼlumotlar:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: ui/metalinkcreator/generalwidget.ui:30
 #, kde-format
 msgid "Here you can enter optional general information on the metalink."
 msgstr ""
+"Bu yerda metalink haqida ixtiyoriy umumiy maʼlumotlarni kiritişingiz mumkin."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/metalinkcreator/generalwidget.ui:61
 #, kde-format
 msgid "Origin:"
-msgstr ""
+msgstr "Manba (Origin):"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, origin)
 #: ui/metalinkcreator/generalwidget.ui:68
 #, kde-format
 msgid "Web URL to the metalink"
-msgstr ""
+msgstr "Metalink’ka veb URL"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelDynamic)
 #: ui/metalinkcreator/generalwidget.ui:75
 #, kde-format
 msgid "Dynamic means that updated metalinks can be found at \"Origin\"."
 msgstr ""
+"Dinamik — yangilangan metalinklar \"Manba (Origin)\" da topilişi "
+"mumkinligini bildiradi."
 
 #. i18n: ectx: property (text), widget (QLabel, labelDynamic)
 #: ui/metalinkcreator/generalwidget.ui:78
 #, kde-format
 msgid "Dynamic:"
-msgstr ""
+msgstr "Dinamik:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, publishedGroupBox)
 #: ui/metalinkcreator/generalwidget.ui:110
 #, kde-format
 msgid "Metalink published"
-msgstr ""
+msgstr "Metalink naşr etilgan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_30)
 #. i18n: ectx: property (text), widget (QLabel, label_29)
 #: ui/metalinkcreator/generalwidget.ui:122
 #: ui/metalinkcreator/generalwidget.ui:231
-#, fuzzy, kde-format
-#| msgid "Rem. Time"
+#, kde-format
 msgid "Date and time:"
-msgstr "Qolgan vaqt"
+msgstr "Sana va vaqt:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, use_publishedtimeoffset)
 #. i18n: ectx: property (text), widget (QCheckBox, use_updatedtimeoffset)
@@ -4036,7 +3978,7 @@ msgstr "Qolgan vaqt"
 #: ui/metalinkcreator/generalwidget.ui:217
 #, kde-format
 msgid "Timezone offset:"
-msgstr ""
+msgstr "Vaqt mintaqasi siljişi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, label_8)
@@ -4044,13 +3986,13 @@ msgstr ""
 #: ui/metalinkcreator/generalwidget.ui:210
 #, kde-format
 msgid "Negative offset:"
-msgstr ""
+msgstr "Manfiy siljiş:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, updatedGroupBox)
 #: ui/metalinkcreator/generalwidget.ui:182
 #, kde-format
 msgid "Metalink updated"
-msgstr ""
+msgstr "Metalink yangilangan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/metalinkcreator/introduction.ui:17
@@ -4061,238 +4003,231 @@ msgid ""
 "enter them if desired. The minimum is a save location, at least one file and "
 "one URL."
 msgstr ""
+"Uşbu yordamçi sizga noldan metalinklar yaratiş yoki ularni mavjud "
+"metalinklar asosida tuziş imkonini beradi. Maydonlarning köpi ixtiyoriy yoki "
+"tavsiya etilgan, şuning uçun xohlasangiz ularni kiriting. Minimal talab — "
+"saqlaş joyi, kamida bitta fayl va bitta URL."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/metalinkcreator/introduction.ui:48
 #, kde-format
 msgid "Save created Metalink at:"
-msgstr ""
+msgstr "Yaratilgan Metalink’ni şu yerga saqlaş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, createButton)
 #: ui/metalinkcreator/introduction.ui:78
 #, kde-format
 msgid "Create new Metalink"
-msgstr ""
+msgstr "Yangi Metalink yaratiş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, loadButton)
 #: ui/metalinkcreator/introduction.ui:88
 #, kde-format
 msgid "Load existing Metalink:"
-msgstr ""
+msgstr "Mavjud Metalink’ni yuklaş:"
 
 #: ui/metalinkcreator/metalinkcreator.cpp:82
 #, kde-format
 msgid "Create a Metalink"
-msgstr ""
+msgstr "Metalink yaratiş"
 
 #: ui/metalinkcreator/metalinkcreator.cpp:100
-#, fuzzy, kde-format
-#| msgid "Ethernet"
+#, kde-format
 msgid "Add at least one file."
-msgstr "Ethernet"
+msgstr "Kamida bitta fayl qöşing."
 
 #: ui/metalinkcreator/metalinkcreator.cpp:102
 #, kde-format
 msgid "You need to set mirrors for the entries with an icon."
-msgstr ""
+msgstr "Nişonçali yozuvlar uçun közgularni belgilaşingiz kerak."
 
 #: ui/metalinkcreator/metalinkcreator.cpp:115
 #, kde-format
 msgid "General optional information for the metalink."
-msgstr ""
+msgstr "Metalink uçun umumiy ixtiyoriy maʼlumotlar."
 
 #: ui/metalinkcreator/metalinkcreator.cpp:144
 #, kde-format
 msgid "Unable to load: %1"
-msgstr ""
+msgstr "Yuklab bölmadi: %1"
 
 #: ui/metalinkcreator/metalinkcreator.cpp:170
-#, fuzzy, kde-format
+#, kde-format
 msgid "Metalink Version 4.0 file"
-msgstr "&Faylni ochish"
+msgstr "Metalink 4.0 versiya fayli"
 
 #: ui/metalinkcreator/metalinkcreator.cpp:170
-#, fuzzy, kde-format
+#, kde-format
 msgid "Metalink Version 3.0 file"
-msgstr "&Faylni ochish"
+msgstr "Metalink 3.0 versiya fayli"
 
 #: ui/metalinkcreator/metalinkcreator.cpp:171
-#, fuzzy, kde-format
+#, kde-format
 msgid "Metalink file (*.metalink *.meta4)"
-msgstr "&Faylni ochish"
+msgstr "Metalink fayli (*.metalink *.meta4)"
 
 #: ui/metalinkcreator/metalinkcreator.cpp:178
 #, kde-format
 msgid "Define the saving location."
-msgstr ""
+msgstr "Saqlaş joyini belgilang."
 
 #: ui/metalinkcreator/metalinkcreator.cpp:224
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "file as in file on hard drive"
 msgid "Files"
-msgstr "&Faylni ochish"
+msgstr "Fayllar"
 
 #. i18n: ectx: property (text), widget (QLabel, labelMirror)
 #: ui/mirror/mirroradddlg.ui:19
 #, kde-format
 msgid "Mirror:"
-msgstr ""
+msgstr "Közgu:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelConnections)
 #: ui/mirror/mirroradddlg.ui:26
-#, fuzzy, kde-format
-#| msgid "Number of retries:"
+#, kde-format
 msgid "Number of connections:"
-msgstr "Urinishlar soni:"
+msgstr "Ulanişlar soni:"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, url)
 #: ui/mirror/mirroradddlg.ui:33
-#, fuzzy, kde-format
-#| msgid "Ethernet"
+#, kde-format
 msgid "Enter a URL"
-msgstr "Ethernet"
+msgstr "URL kiriting"
 
 #. i18n: ectx: property (text), widget (QLabel, labelPriority)
 #: ui/mirror/mirroradddlg.ui:53
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgid "Priority:"
-msgstr "Shrift:"
+msgstr "Ustuvorlik:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, priority)
 #: ui/mirror/mirroradddlg.ui:60
 #, kde-format
 msgid "Optional: The priority of the mirror, 1 highest 999999 lowest."
-msgstr ""
+msgstr "Ixtiyoriy: Közgu ustuvorligi, 1 eng yuqori 999999 eng past."
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, priority)
 #: ui/mirror/mirroradddlg.ui:72 ui/mirror/mirrormodel.cpp:179
 #: ui/mirror/mirrormodel.cpp:189
 #, kde-format
 msgid "not specified"
-msgstr ""
+msgstr "körsatilmagan"
 
 #. i18n: ectx: property (text), widget (QLabel, labelLocation)
 #: ui/mirror/mirroradddlg.ui:79
-#, fuzzy, kde-format
-#| msgid "Automation"
+#, kde-format
 msgid "Location:"
-msgstr "Avtomatlashtirish"
+msgstr "Manzil:"
 
 #: ui/mirror/mirrormodel.cpp:290
 #, kde-format
 msgctxt "Mirror as in server, in url"
 msgid "Mirror"
-msgstr ""
+msgstr "Közgu"
 
 #: ui/mirror/mirrormodel.cpp:293
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgctxt "The priority of the mirror"
 msgid "Priority"
-msgstr "Shrift:"
+msgstr "Ustuvorlik"
 
 #: ui/mirror/mirrormodel.cpp:298
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgctxt "Number of parallel connections to the mirror"
 msgid "Connections"
-msgstr "Ulanish"
+msgstr "Ulanişlar"
 
 #: ui/mirror/mirrormodel.cpp:300
-#, fuzzy, kde-format
-#| msgid "Automation"
+#, kde-format
 msgctxt "Location = country"
 msgid "Location"
-msgstr "Avtomatlashtirish"
+msgstr "Joylaşuv"
 
 #: ui/mirror/mirrorsettings.cpp:54
 #, kde-format
 msgid "Add mirror"
-msgstr ""
+msgstr "Közgu qöşiş"
 
 #: ui/mirror/mirrorsettings.cpp:144
 #, kde-format
 msgid "Modify the used mirrors"
-msgstr ""
+msgstr "Işlatilgan közgularni özgartiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, closeButton)
 #: ui/mirror/mirrorsettings.ui:36
 #, kde-format
 msgid "PushButton"
-msgstr ""
+msgstr "PushButton"
 
 #: ui/newtransferdialog.cpp:315
-#, fuzzy, kde-format
-#| msgid "Default Folder"
+#, kde-format
 msgid "Select at least one source url."
-msgstr "Andoza jild"
+msgstr "Kamida bitta manba url manzilini tanlang."
 
 #: ui/newtransferdialog.cpp:333
 #, kde-format
 msgid "Files that exist already in the current folder have been marked."
-msgstr ""
+msgstr "Joriy jildda allaqaçon mavjud bölgan fayllar belgilandi."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/newtransferwidget.ui:30
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Destination:"
 msgstr "Manzil:"
 
 #. i18n: ectx: property (text), widget (QLabel, groupLabel)
 #: ui/newtransferwidget.ui:40
-#, fuzzy, kde-format
+#, kde-format
 msgid "Transfer group:"
-msgstr "&Vazifa"
+msgstr "Ötkazma guruhi:"
 
 #: ui/renamefile.cpp:33
-#, fuzzy, kde-format
+#, kde-format
 msgid "Rename File"
-msgstr "Andoza jild"
+msgstr "Faylni qayta nomlaş"
 
 #: ui/renamefile.cpp:39
-#, fuzzy, kde-format
+#, kde-format
 msgid "Rename %1 to:"
-msgstr "Andoza jild"
+msgstr "%1 ni qayta nomlaş:"
 
 #: ui/renamefile.cpp:42
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Rename"
-msgstr "Andoza jild"
+msgstr "&Qayta nomlaş"
 
 #: ui/signaturedlg.cpp:47
 #, kde-format
 msgctxt ""
 "Signature here is meant in cryptographic terms, so the signature of a file."
 msgid "Signature of %1."
-msgstr ""
+msgstr "%1 ning imzosi."
 
 #: ui/signaturedlg.cpp:70
 #, kde-format
 msgid "This option is not supported for the current transfer."
-msgstr ""
+msgstr "Uşbu parametr joriy ötkazma uçun qöllab-quvvatlanmaydi."
 
 #: ui/signaturedlg.cpp:98
-#, fuzzy, kde-format
-#| msgid "Source:"
+#, kde-format
 msgid "Load Signature File"
-msgstr "Manba:"
+msgstr "Imzo faylini yuklaş"
 
 #: ui/signaturedlg.cpp:100
 #, kde-format
 msgid "Detached OpenPGP ASCII signature (*.asc)"
-msgstr ""
+msgstr "Ajratilgan OpenPGP ASCII imzosi (*.asc)"
 
 #: ui/signaturedlg.cpp:101
 #, kde-format
 msgid "Detached OpenPGP binary signature (*.sig)"
-msgstr ""
+msgstr "Ajratilgan OpenPGP ikkilik imzosi (*.sig)"
 
 #: ui/signaturedlg.cpp:154
 #, kde-format
 msgid "You need to define a signature."
-msgstr ""
+msgstr "Imzoni belgilaşingiz kerak."
 
 #: ui/signaturedlg.cpp:158
 #, kde-format
@@ -4300,95 +4235,96 @@ msgid ""
 "No fingerprint could be found, check if the signature is correct or verify "
 "the download."
 msgstr ""
+"Barmoq izi topilmadi, imzo töğri ekanligini tekşiring yoki yuklab olişni "
+"tasdiqlang."
 
 #: ui/signaturedlg.cpp:196
-#, fuzzy, kde-format
-#| msgid "unknown"
+#, kde-format
 msgctxt "trust level"
 msgid "Unknown"
-msgstr "nomaʼlum"
+msgstr "Nomaʼlum"
 
 #: ui/signaturedlg.cpp:196
 #, kde-format
 msgctxt "trust level"
 msgid "Undefined"
-msgstr ""
+msgstr "Noaniq"
 
 #: ui/signaturedlg.cpp:196
 #, kde-format
 msgctxt "trust level"
 msgid "Never"
-msgstr ""
+msgstr "Heç qaçon"
 
 #: ui/signaturedlg.cpp:196
 #, kde-format
 msgctxt "trust level"
 msgid "Marginal"
-msgstr ""
+msgstr "Qisman işonçli"
 
 #: ui/signaturedlg.cpp:197
 #, kde-format
 msgctxt "trust level"
 msgid "Full"
-msgstr ""
+msgstr "Töliq"
 
 #: ui/signaturedlg.cpp:197
 #, kde-format
 msgctxt "trust level"
 msgid "Ultimate"
-msgstr ""
+msgstr "Töliq işonçli"
 
 #: ui/signaturedlg.cpp:200
 #, kde-format
 msgid "The key has been revoked."
-msgstr ""
+msgstr "Kalit bekor qilingan."
 
 #: ui/signaturedlg.cpp:204
 #, kde-format
 msgid "The key is disabled."
-msgstr ""
+msgstr "Kalit öçirilgan."
 
 #: ui/signaturedlg.cpp:208
 #, kde-format
 msgid "The key is invalid."
-msgstr ""
+msgstr "Kalit yaroqsiz."
 
 #: ui/signaturedlg.cpp:213
 #, kde-format
 msgid "The key is expired."
-msgstr ""
+msgstr "Kalit muddati tugagan."
 
 #: ui/signaturedlg.cpp:227
 #, kde-format
 msgid "The key is not to be trusted."
-msgstr ""
+msgstr "Kalitga işonib bölmaydi."
 
 #: ui/signaturedlg.cpp:232
 #, kde-format
 msgid "The key is to be trusted marginally."
-msgstr ""
+msgstr "Kalitga qisman işoniş mumkin."
 
 #: ui/signaturedlg.cpp:245
 #, kde-format
 msgid "Trust level of the key is unclear."
-msgstr ""
+msgstr "Kalitning işonçlilik darajasi noaniq."
 
 #: ui/signaturedlg.cpp:274
 #, kde-format
 msgid "Unlimited"
-msgstr ""
+msgstr "Çeksiz"
 
 #: ui/signaturedlg.cpp:292
 #, kde-format
 msgctxt "pgp signature is verified"
 msgid "Verified"
-msgstr ""
+msgstr "Tasdiqlangan"
 
 #: ui/signaturedlg.cpp:295
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "pgp signature is not verified"
 msgid "Failed"
-msgstr "&Faylni ochish"
+msgstr "Xatolik yuz berdi"
 
 #: ui/signaturedlg.cpp:298
 #, kde-format
@@ -4396,6 +4332,8 @@ msgid ""
 "Caution: Verification failed. Either you entered the wrong signature, or the "
 "data has been modified."
 msgstr ""
+"Ogohlantiriş: Tekşiriş muvaffaqiyatsiz tugadi. Siz notöğri imzo kiritgansiz "
+"yoki maʼlumotlar özgartirilgan."
 
 #: ui/signaturedlg.cpp:304
 #, kde-format
@@ -4403,101 +4341,101 @@ msgid ""
 "Verification not possible. Check the entered data, whether gpg-agent is "
 "running, or whether you have an Internet connection (for retrieving keys.)"
 msgstr ""
+"Tekşiriş imkonsiz. Kiritilgan maʼlumotlarni, gpg-agent işlayotganligini yoki "
+"(kalitlarni oliş uçun) Internetga ulanişingiz borligini tekşiring."
 
 #: ui/signaturedlg.cpp:322
 #, kde-format
 msgid "Feature is not supported, as KGet is not compiled with QPGME support."
 msgstr ""
+"KGet QPGME qöllab-quvvatlovi bilan kompilyatsiya qilinmagani sababli "
+"funksiya qöllab-quvvatlanmaydi."
 
 #. i18n: ectx: property (text), widget (QLabel, binaryLabel)
 #: ui/signaturedlg.ui:80
 #, kde-format
 msgid "Has binary PGP signature."
-msgstr ""
+msgstr "Ikkilik PGP imzosiga ega."
 
 #. i18n: ectx: property (text), widget (QLabel, asciiLabel)
 #: ui/signaturedlg.ui:87
 #, kde-format
 msgid "Ascii PGP signature:"
-msgstr ""
+msgstr "Ascii PGP imzosi:"
 
 #. i18n: ectx: property (text), widget (QPushButton, loadSignature)
 #: ui/signaturedlg.ui:112
 #, kde-format
 msgid "Load Signature"
-msgstr ""
+msgstr "Imzoni yuklaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, verify)
 #: ui/signaturedlg.ui:119
 #, kde-format
 msgid "Verify"
-msgstr ""
+msgstr "Tekşiriş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, keyGroup)
 #: ui/signaturedlg.ui:131
 #, kde-format
 msgid "Key"
-msgstr ""
+msgstr "Kalit"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/signaturedlg.ui:143
 #, kde-format
 msgid "Issuer:"
-msgstr ""
+msgstr "Beruvçi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/signaturedlg.ui:166
 #, kde-format
 msgid "E-Mail:"
-msgstr ""
+msgstr "E-poçta:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: ui/signaturedlg.ui:183
 #, kde-format
 msgid "Comment:"
-msgstr ""
+msgstr "Izoh:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ui/signaturedlg.ui:197
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Creation:"
-msgstr "Manzil:"
+msgstr "Yaratilgan:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/signaturedlg.ui:214
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Expiration:"
-msgstr "Manzil:"
+msgstr "Muddati tugaydi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: ui/signaturedlg.ui:255
 #, kde-format
 msgid "Trust:"
-msgstr ""
+msgstr "Işonç:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: ui/signaturedlg.ui:296
 #, kde-format
 msgid "Fingerprint:"
-msgstr ""
+msgstr "Barmoq izi:"
 
 #: ui/transferdetails.cpp:72
 #, kde-format
 msgid "Average speed: %1/s"
-msgstr ""
+msgstr "Örtaça tezlik: %1/s"
 
 #: ui/transferdetails.cpp:77
-#, fuzzy, kde-format
-#| msgid "%1% of %2 - %3"
+#, kde-format
 msgid "%1 of %2"
-msgstr "%3 - %2'dan %1%"
+msgstr "%2 tadan %1"
 
 #. i18n: ectx: property (text), widget (QLabel, sourceLabel)
 #: ui/transferdetailsfrm.ui:51
-#, fuzzy, kde-format
-#| msgid "Source:"
+#, kde-format
 msgctxt "@label transfer source"
 msgid "Source:"
 msgstr "Manba:"
@@ -4506,1340 +4444,161 @@ msgstr "Manba:"
 #: ui/transferdetailsfrm.ui:118
 #, kde-format
 msgid "Status:"
-msgstr ""
+msgstr "Holati:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/transferdetailsfrm.ui:169
-#, fuzzy, kde-format
-#| msgid "Rem. Time"
+#, kde-format
 msgid "Remaining Time:"
-msgstr "Qolgan vaqt"
+msgstr "Qolgan vaqt:"
 
 #: ui/transfersettingsdialog.cpp:33
-#, fuzzy, kde-format
-#| msgid "Default folder:"
+#, kde-format
 msgid "Transfer Settings for %1"
-msgstr "Andoza jild:"
+msgstr "%1 uçun ötkazma sozlamalari"
 
 #: ui/transfersettingsdialog.cpp:164
 #, kde-format
 msgid ""
 "Changing the destination did not work, the destination stays unmodified."
-msgstr ""
+msgstr "Manzilni özgartiriş işlamadi, manzil özgarişsiz qoladi."
 
 #: ui/transfersettingsdialog.cpp:164
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Destination unmodified"
-msgstr "Manzil:"
+msgstr "Manzil özgarişsiz qoldi"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget)
 #: ui/transfersettingsdialog.ui:23
-#, fuzzy, kde-format
+#, kde-format
 msgid "Transfer Settings"
-msgstr " Vazifalar: %1 "
+msgstr "Ötkazma sozlamalari"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/transfersettingsdialog.ui:35
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgid "Download des&tination:"
-msgstr "Manzil:"
+msgstr "Yuklab oliş &manzili:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelUpload)
 #: ui/transfersettingsdialog.ui:90
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Upload limit:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "&Yuklaş çeklovi:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelDownload)
 #: ui/transfersettingsdialog.ui:100
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download &limit:"
-msgstr "Yozib olish davom ettrildi"
+msgstr "Yuklab oliş &çeklovi:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelShareRatio)
 #: ui/transfersettingsdialog.ui:110
-#, fuzzy, kde-format
-#| msgid "Maximum open connections:"
+#, kde-format
 msgid "Ma&ximum share ratio:"
-msgstr "Maksimal ulanish soni:"
+msgstr "Maksimal &ulaşiş nisbati:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, mirrors)
 #: ui/transfersettingsdialog.ui:139
 #, kde-format
 msgid "Modify the mirrors used for downloading."
-msgstr ""
+msgstr "Yuklab oliş uçun işlatiladigan közgularni özgartiriş."
 
 #. i18n: ectx: property (text), widget (QPushButton, mirrors)
 #: ui/transfersettingsdialog.ui:142
 #, kde-format
 msgctxt "The available mirrors (servers) for downloading"
 msgid "Mirrors"
-msgstr ""
+msgstr "Közgular"
 
 #. i18n: ectx: property (text), widget (QPushButton, verification)
 #: ui/transfersettingsdialog.ui:162
-#, fuzzy, kde-format
-#| msgid "Destination:"
+#, kde-format
 msgctxt "verification of the download (e.g. by using MD5)"
 msgid "Verification"
-msgstr "Manzil:"
+msgstr "Tekşiriş"
 
 #: ui/transfersview.cpp:124
 #, kde-format
 msgid "Select columns"
-msgstr ""
+msgstr "Ustunlarni tanlaş"
 
 #: ui/transfersview.cpp:312
-#, fuzzy, kde-format
+#, kde-format
 msgid "Transfer Details"
-msgstr " Vazifalar: %1 "
+msgstr "Ötkazma tafsilotlari"
 
 #: ui/transfersviewdelegate.cpp:361
-#, fuzzy, kde-format
-#| msgid " %1/s "
+#, kde-format
 msgctxt "Progress bar percent value"
 msgid "%1%"
-msgstr " %1/s "
+msgstr "%1%"
 
 #: ui/tray.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgid "Download Manager"
-msgstr "Yozib olish boshqaruvchisi"
+msgstr "Yuklab oliş menejeri"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/verificationadddlg.ui:19
 #, kde-format
 msgctxt "hash type as in md5t, sha1 etc."
 msgid "Hash type:"
-msgstr ""
+msgstr "Xeş turi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/verificationadddlg.ui:26
-#, fuzzy, kde-format
-#| msgid "Font:"
+#, kde-format
 msgctxt "hash as a hash of type md5, sha1 etc."
 msgid "Hash:"
-msgstr "Shrift:"
+msgstr "Xeş:"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, newHash)
 #: ui/verificationadddlg.ui:33
 #, kde-format
 msgid "Enter a hash key"
-msgstr ""
+msgstr "Xeş kalitini kiriting"
 
 #: ui/verificationdialog.cpp:38
 #, kde-format
 msgid "Add checksum"
-msgstr ""
+msgstr "Nazorat summasi qöşiş"
 
 #: ui/verificationdialog.cpp:94
-#, fuzzy, kde-format
-#| msgid "Default folder:"
+#, kde-format
 msgid "Transfer Verification for %1"
-msgstr "Andoza jild:"
+msgstr "%1 uçun ötkazmani tekşiriş"
 
 #: ui/verificationdialog.cpp:205
-#, fuzzy, kde-format
-#| msgid "<i>%1</i> successfully downloaded."
+#, kde-format
 msgid "%1 was successfully verified."
-msgstr "<i>%1</i> muvaffaqiyatli yozib olindi."
+msgstr "%1 muvaffaqiyatli tekşirildi."
 
 #: ui/verificationdialog.cpp:205
 #, kde-format
 msgid "Verification successful"
-msgstr ""
+msgstr "Tekşiriş muvaffaqiyatli yakunlandi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/verificationdialog.ui:65
 #, kde-format
 msgid "Verifying:"
-msgstr ""
+msgstr "Tekşirilmoqda:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, verify)
 #: ui/verificationdialog.ui:121
 #, kde-format
 msgid "Verify the finished download with the selected checksum."
-msgstr ""
+msgstr "Yakunlangan yuklab olişni tanlangan nazorat summasi bilan tekşiriş."
 
 #. i18n: ectx: property (text), widget (QPushButton, verify)
 #: ui/verificationdialog.ui:124
 #, kde-format
 msgid "&Verify"
-msgstr ""
+msgstr "&Tekşiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, closeButton)
 #: ui/verificationdialog.ui:150
 #, kde-format
 msgid "Close"
-msgstr ""
-
-#, fuzzy
-#~ msgid "Metalink Version 4.0 file (*.meta4)"
-#~ msgstr "&Faylni ochish"
-
-#, fuzzy
-#~ msgid "Metalink Version 3.0 file (*.metalink)"
-#~ msgstr "&Faylni ochish"
-
-#, fuzzy
-#~| msgid "Finished"
-#~ msgctxt "Transfer State: Finished"
-#~ msgid "Finished"
-#~ msgstr "Tugadi"
-
-#, fuzzy
-#~| msgid "Description"
-#~ msgid "Set Script File"
-#~ msgstr "Taʼrifi"
-
-#, fuzzy
-#~| msgid "Font:"
-#~ msgid "Path:"
-#~ msgstr "Shrift:"
-
-#, fuzzy
-#~| msgid "Scheduling"
-#~ msgid "File Settings"
-#~ msgstr "Rejalashtirilmoqda"
-
-#, fuzzy
-#~| msgid "Log Window"
-#~ msgid "Login Info"
-#~ msgstr "Log oynasi"
-
-#, fuzzy
-#~ msgid "Username:"
-#~ msgstr "Andoza jild"
-
-#, fuzzy
-#~ msgctxt "@info"
-#~ msgid "Unable to start WebInterface: %1"
-#~ msgstr "Animatsiyadan foydalanish"
-
-#, fuzzy
-#~| msgid "%1/s"
-#~ msgctxt "@item speed of transfer per seconds"
-#~ msgid "%1/s"
-#~ msgstr "%1/s"
-
-#, fuzzy
-#~| msgid "Local File Name"
-#~ msgctxt "@label"
-#~ msgid "File name"
-#~ msgstr "Lokal faylning nomi"
-
-#, fuzzy
-#~| msgid "Finished"
-#~ msgctxt "@label Progress of transfer"
-#~ msgid "Finished"
-#~ msgstr "Tugadi"
-
-#, fuzzy
-#~| msgid "Speed"
-#~ msgctxt "@label Speed of transfer"
-#~ msgid "Speed"
-#~ msgstr "Tezlik"
-
-#, fuzzy
-#~ msgctxt "@label Status of transfer"
-#~ msgid "Status"
-#~ msgstr "Qaytadan bosh&lash"
-
-#, fuzzy
-#~ msgctxt "@action:button start a transfer"
-#~ msgid "Start"
-#~ msgstr "Qaytadan bosh&lash"
-
-#, fuzzy
-#~ msgctxt "@action:button"
-#~ msgid "Stop"
-#~ msgstr "Toʻxtatildi"
-
-#, fuzzy
-#~| msgid "Open Transfer"
-#~ msgctxt "@action:button"
-#~ msgid "Remove"
-#~ msgstr "Vazifani ochish"
-
-#, fuzzy
-#~| msgid "Source:"
-#~ msgctxt "@label Download from"
-#~ msgid "Source:"
-#~ msgstr "Manba:"
-
-#, fuzzy
-#~| msgid "Scheduling"
-#~ msgctxt "@action"
-#~ msgid "Settings"
-#~ msgstr "Rejalashtirilmoqda"
-
-#, fuzzy
-#~| msgctxt "OK as in 'finished'"
-#~| msgid "OK"
-#~ msgctxt "@action:button"
-#~ msgid "OK"
-#~ msgstr "Ok"
-
-#, fuzzy
-#~| msgid "Download finished"
-#~ msgctxt "@action Refresh download list every x (seconds)"
-#~ msgid "Refresh download list every"
-#~ msgstr "Yozib olish bajarildi"
-
-#, fuzzy
-#~ msgctxt "@action:button"
-#~ msgid "Save Settings"
-#~ msgstr " Vazifalar: %1 "
-
-#, fuzzy
-#~ msgctxt "@title"
-#~ msgid "Downloads"
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~| msgid "Connection"
-#~ msgctxt "Number of paralell connections to the mirror"
-#~ msgid "Connections"
-#~ msgstr "Ulanish"
-
-#, fuzzy
-#~| msgid "Default folder:"
-#~ msgid "Select a default temporary folder"
-#~ msgstr "Andoza jild:"
-
-#, fuzzy
-#~ msgid "Imports a list of transfers"
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~ msgid "Download selected transfer first"
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~ msgid "Download selected transfer last"
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~ msgid "Delete selected group"
-#~ msgstr "Fayl tanlanmagan"
-
-#, fuzzy
-#~ msgid "Starts / resumes all transfers"
-#~ msgstr "Fayl tanlanmagan"
-
-#, fuzzy
-#~ msgid "Starts / resumes selected transfer"
-#~ msgstr "Fayl tanlanmagan"
-
-#, fuzzy
-#~ msgid "Pauses all transfers"
-#~ msgstr "&Vazifa"
-
-#, fuzzy
-#~| msgid "All the downloads are finished."
-#~ msgid ""
-#~ "Choose an action that is executed after all downloads have been finished."
-#~ msgstr "Hamma yozib olish vazifalari bajarildi."
-
-#, fuzzy
-#~| msgid "Normal"
-#~ msgctxt "on a question"
-#~ msgid "No all"
-#~ msgstr "Oddiy"
-
-#, fuzzy
-#~| msgid "Download finished"
-#~ msgctxt "Download the items which have been selected"
-#~ msgid "&Download Checked"
-#~ msgstr "Yozib olish bajarildi"
-
-#, fuzzy
-#~| msgid "Number of retries:"
-#~ msgid "Number of downloads:"
-#~ msgstr "Urinishlar soni:"
-
-#, fuzzy
-#~ msgctxt "Check as in mark, not as in verify"
-#~ msgid "Chec&k Selected"
-#~ msgstr "Fayl tanlanmagan"
-
-#, fuzzy
-#~ msgid "Stop"
-#~ msgstr "Toʻxtatildi"
-
-#, fuzzy
-#~| msgid "Move to &End"
-#~ msgid "Move &Up"
-#~ msgstr "&Oxiriga koʻchirish"
-
-#, fuzzy
-#~| msgid "Move to &End"
-#~ msgid "Move &Down"
-#~ msgstr "&Oxiriga koʻchirish"
-
-#, fuzzy
-#~ msgid "After Completing Downloads"
-#~ msgstr "Vazifalar tugagach dasturdan avto-chiqish"
-
-#, fuzzy
-#~ msgid "Auto shutdown"
-#~ msgstr "Avto-chiqish usuli yoqildi."
-
-#, fuzzy
-#~ msgid "Auto disconnect"
-#~ msgstr "Avto-uzish usuli yoqildi."
-
-#, fuzzy
-#~ msgid "Startup"
-#~ msgstr "Qaytadan bosh&lash"
-
-#, fuzzy
-#~| msgid " %1 KB/s "
-#~ msgid " KiB"
-#~ msgstr " %1 Kb/s "
-
-#, fuzzy
-#~ msgid "&Export Transfers as Plain Text..."
-#~ msgstr "Vazifalar roʻyxatini &eksport qilish..."
-
-#, fuzzy
-#~| msgid "Description"
-#~ msgid "Automatic verification:"
-#~ msgstr "Taʼrifi"
-
-#, fuzzy
-#~ msgid "History"
-#~ msgstr "Vazifani ochish:"
-
-#, fuzzy
-#~| msgid "<i>%1</i> successfully downloaded."
-#~ msgid "The signature has been verified successfully."
-#~ msgstr "<i>%1</i> muvaffaqiyatli yozib olindi."
-
-#, fuzzy
-#~| msgid "To: %1"
-#~ msgid "Error:"
-#~ msgstr "Bu yerga: %1"
-
-#, fuzzy
-#~ msgid "Information:"
-#~ msgstr "Konqueror'ga bogʻlash"
-
-#, fuzzy
-#~| msgid "To: %1"
-#~ msgctxt "an error happened in connection with the user input"
-#~ msgid "Error:"
-#~ msgstr "Bu yerga: %1"
-
-#, fuzzy
-#~ msgctxt "Files as in files on a server"
-#~ msgid "Files:"
-#~ msgstr "&Faylni ochish"
-
-#, fuzzy
-#~| msgid "<i>%1</i> successfully downloaded."
-#~ msgid "%1 has been successfully added."
-#~ msgstr "<i>%1</i> muvaffaqiyatli yozib olindi."
-
-#, fuzzy
-#~| msgid "<i>%1</i> successfully downloaded."
-#~ msgid "%1 %2 has been successfully added."
-#~ msgstr "<i>%1</i> muvaffaqiyatli yozib olindi."
-
-#~ msgid "List All Links"
-#~ msgstr "Hamma bogʻlamalarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "List All Links"
-#~ msgid "List Selected Links"
-#~ msgstr "Hamma bogʻlamalarni koʻrsatish"
-
-#~ msgid "No Links"
-#~ msgstr "Bogʻlama yoʻq"
-
-#, fuzzy
-#~ msgid "Form"
-#~ msgstr "yoki"
-
-#, fuzzy
-#~| msgid "Open Transfer"
-#~ msgid "Remove Tag"
-#~ msgstr "Vazifani ochish"
-
-#, fuzzy
-#~| msgid "Default folder:"
-#~ msgid "Tag Settings for the groups"
-#~ msgstr "Andoza jild:"
-
-#, fuzzy
-#~| msgid "Scheduling"
-#~ msgid "Tag Settings"
-#~ msgstr "Rejalashtirilmoqda"
-
-#, fuzzy
-#~| msgid "Open Transfer"
-#~ msgid "Available tags:"
-#~ msgstr "Vazifani ochish"
-
-#, fuzzy
-#~| msgid "Ethernet"
-#~ msgid "Enter a new Tag"
-#~ msgstr "Ethernet"
-
-#, fuzzy
-#~| msgid "Ethernet"
-#~ msgid "Enter a new tag"
-#~ msgstr "Ethernet"
-
-#, fuzzy
-#~| msgctxt "OK as in 'finished'"
-#~| msgid "OK"
-#~ msgid "OK"
-#~ msgstr "Ok"
-
-#, fuzzy
-#~| msgid "To: %1"
-#~ msgid "Error: %1"
-#~ msgstr "Bu yerga: %1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not open file:\n"
-#~| "%1"
-#~ msgid "Cannot open log file %1 : %2"
-#~ msgstr ""
-#~ "Faylni ochib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not write to file:\n"
-#~| "%1"
-#~ msgid "Cannot write to %1 : %2"
-#~ msgstr ""
-#~ "Faylga yozib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~ msgid "Cannot read from %1"
-#~ msgstr "Bu yerdan fayl nusxasini olish: %1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot create directory %1"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot expand file: %1"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not open file:\n"
-#~| "%1"
-#~ msgid "Cannot seek in file : %1"
-#~ msgstr ""
-#~ "Faylni ochib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~ msgid "Tracker"
-#~ msgstr "&Vazifa"
-
-#, fuzzy
-#~| msgid "Stay Connected"
-#~ msgid "Not connected"
-#~ msgstr "Ulangan holatda qolish"
-
-#, fuzzy
-#~| msgid "No Links"
-#~ msgid "Not in use"
-#~ msgstr "Bogʻlama yoʻq"
-
-#, fuzzy
-#~| msgid "Connection Type"
-#~ msgid "Connection closed"
-#~ msgstr "Ulanish turi"
-
-#, fuzzy
-#~| msgid "Stay Connected"
-#~ msgid "Connected"
-#~ msgstr "Ulangan holatda qolish"
-
-#, fuzzy
-#~| msgid "Connection"
-#~ msgid "Connecting"
-#~ msgstr "Ulanish"
-
-#, fuzzy
-#~| msgid ""
-#~| "The specified file does not exist:\n"
-#~| "%1"
-#~ msgid "The directory %1 does not exist"
-#~ msgstr ""
-#~ "Koʻrsatilgan fayl mavjud emas:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not open file:\n"
-#~| "%1"
-#~ msgid "Cannot open index file %1 : %2"
-#~ msgstr ""
-#~ "Faylni ochib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot create file %1 : %2"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not write to file:\n"
-#~| "%1"
-#~ msgid "Failed to write last chunk to DND file : %1"
-#~ msgstr ""
-#~ "Faylga yozib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot expand file %1 : %2"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Failed to seek file %1 : %2"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Error while reading file:\n"
-#~| "%1"
-#~ msgid "Error reading from %1"
-#~ msgstr ""
-#~ "Faylni oʻqishda xato roʻy berdi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not open file:\n"
-#~| "%1"
-#~ msgid "Cannot open file %1 : %2"
-#~ msgstr ""
-#~ "Faylni ochib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~ msgid "Not started"
-#~ msgstr "Olib tashlanmadi"
-
-#, fuzzy
-#~| msgid "Scheduling"
-#~ msgctxt "Status of a torrent file"
-#~ msgid "Seeding"
-#~ msgstr "Rejalashtirilmoqda"
-
-#, fuzzy
-#~ msgid "Downloading"
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~| msgid "Stopped"
-#~ msgid "Stopped"
-#~ msgstr "Toʻxtatildi"
-
-#, fuzzy
-#~| msgid "Queueing"
-#~ msgid "Queued for seeding"
-#~ msgstr "Navbatga qoʻyilmoqda"
-
-#, fuzzy
-#~| msgid "Number of retries:"
-#~ msgid "Queued for downloading"
-#~ msgstr "Urinishlar soni:"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not open file:\n"
-#~| "%1"
-#~ msgid "Cannot open file %1: %2"
-#~ msgstr ""
-#~ "Faylni ochib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot create index file: %1"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not open file:\n"
-#~| "%1"
-#~ msgid "Cannot open file : %1 : %2"
-#~ msgstr ""
-#~ "Faylni ochib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~ msgid "Delete"
-#~ msgstr "Olib tashlanmadi"
-
-#, fuzzy
-#~| msgid "Default folder:"
-#~ msgid "Details for: %1"
-#~ msgstr "Andoza jild:"
-
-#, fuzzy
-#~ msgid "All downloads"
-#~ msgstr "Qisman yozib olinganni belgilash"
-
-#, fuzzy
-#~ msgid "Finished downloads"
-#~ msgstr "Tugadi"
-
-#, fuzzy
-#~ msgid "Transfers:"
-#~ msgstr "&Vazifa"
-
-#, fuzzy
-#~ msgid "Downloads"
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~ msgid "Transfer details:"
-#~ msgstr " Vazifalar: %1 "
-
-#, fuzzy
-#~ msgid "Transfer List"
-#~ msgstr "Vazifani ochish:"
-
-#, fuzzy
-#~| msgid "Number of retries:"
-#~ msgid "Number of threads:"
-#~ msgstr "Urinishlar soni:"
-
-#, fuzzy
-#~| msgid "Number of retries:"
-#~ msgid "Name of the license"
-#~ msgstr "Urinishlar soni:"
-
-#, fuzzy
-#~| msgid "Number of retries:"
-#~ msgid "URL to the license"
-#~ msgstr "Urinishlar soni:"
-
-#, fuzzy
-#~| msgid "De&lay"
-#~ msgctxt "The transfer is delayed"
-#~ msgid "Delayed"
-#~ msgstr "K&echikish"
-
-#~ msgid ""
-#~ "Destination file \n"
-#~ "%1\n"
-#~ "already exists.\n"
-#~ "Do you want to overwrite it?"
-#~ msgstr ""
-#~ "Quyidagi fayl allaqachon mavjud:\n"
-#~ "%1\n"
-#~ "Uni almashtirishni istaysizmi?"
-
-#, fuzzy
-#~ msgid "Overwrite destination"
-#~ msgstr "M&anzilni ochish"
-
-#~ msgid "Queued"
-#~ msgstr "Navbatga qoʻyilgan"
-
-#, fuzzy
-#~| msgid "Open Transfer"
-#~ msgid "Current Tracker"
-#~ msgstr "Vazifani ochish"
-
-#, fuzzy
-#~| msgid "Source:"
-#~ msgid "Scrape"
-#~ msgstr "Manba:"
-
-#, fuzzy
-#~| msgid "Open Transfer"
-#~ msgid "Available Trackers"
-#~ msgstr "Vazifani ochish"
-
-#, fuzzy
-#~ msgctxt "delete selected transfer item"
-#~ msgid "Delete Selected"
-#~ msgstr "Fayl tanlanmagan"
-
-#, fuzzy
-#~| msgid "We are online."
-#~ msgid "We are sorry"
-#~ msgstr "Biz onlaynmiz."
-
-#, fuzzy
-#~| msgid "Open Transfer"
-#~ msgid "Rename transfer"
-#~ msgstr "Vazifani ochish"
-
-#, fuzzy
-#~ msgid "Download URL again?"
-#~ msgstr "Qaytadan yozib olish"
-
-#, fuzzy
-#~ msgctxt "file in a filsystem"
-#~ msgid "File"
-#~ msgstr "&Faylni ochish"
-
-#, fuzzy
-#~ msgid "Are you sure that you want to remove all selected groups?"
-#~ msgstr "Rostdan ham ushbu vazifalarni olib tashlashni istaysizmi?"
-
-#, fuzzy
-#~| msgid "Rem. Time"
-#~ msgid "Remaining Time"
-#~ msgstr "Qolgan vaqt"
-
-#, fuzzy
-#~ msgid "KGet - Download Manager"
-#~ msgstr "Yozib olish boshqaruvchisi"
-
-#, fuzzy
-#~| msgid "0 B/s"
-#~ msgid "kBi"
-#~ msgstr "0 B/s"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot expand file : %1"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~ msgid "&Transfer History..."
-#~ msgstr "Vazifani ochish:"
-
-#, fuzzy
-#~| msgid "Default folder:"
-#~ msgid "&Group Settings..."
-#~ msgstr "Andoza jild:"
-
-#, fuzzy
-#~ msgid "&Transfer Settings..."
-#~ msgstr " Vazifalar: %1 "
-
-#, fuzzy
-#~| msgid "Speed"
-#~ msgid "Speed limit"
-#~ msgstr "Tezlik"
-
-#, fuzzy
-#~| msgid "Download finished"
-#~ msgid "Download Speed:"
-#~ msgstr "Yozib olish bajarildi"
-
-#, fuzzy
-#~| msgid "Speed"
-#~ msgid "Upload Speed:"
-#~ msgstr "Tezlik"
-
-#, fuzzy
-#~| msgid "No Links"
-#~ msgid "&Import links"
-#~ msgstr "Bogʻlama yoʻq"
-
-#, fuzzy
-#~ msgid "&Delete"
-#~ msgstr "Olib tashlanmadi"
-
-#, fuzzy
-#~ msgid "Default Download Folders"
-#~ msgstr "Andoza jild"
-
-#, fuzzy
-#~| msgid "Extension"
-#~ msgid "File Extension"
-#~ msgstr "Kengaytma"
-
-#~ msgid "Default Folder"
-#~ msgstr "Andoza jild"
-
-#, fuzzy
-#~| msgid "Default folder:"
-#~ msgid "Set as default folder"
-#~ msgstr "Andoza jild:"
-
-#, fuzzy
-#~| msgid "Default folder:"
-#~ msgid "extRegExp, defaultFolder"
-#~ msgstr "Andoza jild:"
-
-#, fuzzy
-#~ msgid "Downloading.."
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~| msgid "Default folder:"
-#~ msgid "Advanced-Details for %1"
-#~ msgstr "Andoza jild:"
-
-#, fuzzy
-#~ msgctxt "transfer state: downloading"
-#~ msgid "Downloading.."
-#~ msgstr "Yozib olish davom ettrildi"
-
-#, fuzzy
-#~ msgid "Downloads number:"
-#~ msgstr "Yozib olish boshqaruvchisi"
-
-#, fuzzy
-#~| msgid " %1/s "
-#~ msgid "%1 GB"
-#~ msgstr " %1/s "
-
-#, fuzzy
-#~| msgid " %1/s "
-#~ msgid "%1 MB"
-#~ msgstr " %1/s "
-
-#, fuzzy
-#~| msgid " %1 KB/s "
-#~ msgid "%1 KB"
-#~ msgstr " %1 Kb/s "
-
-#, fuzzy
-#~| msgid " %1/s "
-#~ msgid "%1 B"
-#~ msgstr " %1/s "
-
-#, fuzzy
-#~| msgid " %1 KB/s "
-#~ msgid "%1 KB/s"
-#~ msgstr " %1 Kb/s "
-
-#, fuzzy
-#~| msgid "0 B/s"
-#~ msgid "kBi/s"
-#~ msgstr "0 B/s"
-
-#, fuzzy
-#~ msgid "Not Deleted"
-#~ msgstr "Olib tashlanmadi"
-
-#, fuzzy
-#~ msgid "Konqueror Integration disabled"
-#~ msgstr "Konqueror'ga bogʻlash"
-
-#~ msgid "Show main window at startup"
-#~ msgstr "Ishga tushganda asosiy oynani koʻrsatish"
-
-#, fuzzy
-#~ msgid "<speed>"
-#~ msgstr "Tezlik"
-
-#, fuzzy
-#~| msgid "Rem. Time"
-#~ msgid "<remaining time>"
-#~ msgstr "Qolgan vaqt"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot expand file %1"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Error while writing file:\n"
-#~| "%1"
-#~ msgid "Error writing to %1 : %2"
-#~ msgstr ""
-#~ "Faylga yozishda xato roʻy berdi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid ""
-#~| "Error while writing file:\n"
-#~| "%1"
-#~ msgid "Error writing to %1"
-#~ msgstr ""
-#~ "Faylga yozishda xato roʻy berdi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid "List All Links"
-#~ msgid "&List Links"
-#~ msgstr "Hamma bogʻlamalarni koʻrsatish"
-
-#, fuzzy
-#~| msgid ""
-#~| "Could not read file:\n"
-#~| "%1"
-#~ msgid "Cannot expand file"
-#~ msgstr ""
-#~ "Faylni oʻqib boʻlmadi:\n"
-#~ "%1"
-
-#, fuzzy
-#~| msgid "Normal"
-#~ msgctxt "Download normally(not as first or last"
-#~ msgid "Normal"
-#~ msgstr "Oddiy"
-
-#, fuzzy
-#~| msgid "Speed"
-#~ msgid "Bittorrent-Speedlimits"
-#~ msgstr "Tezlik"
-
-#, fuzzy
-#~| msgid "Speed"
-#~ msgid "Speed-Limits"
-#~ msgstr "Tezlik"
-
-#, fuzzy
-#~ msgid " of "
-#~ msgstr "%2'dan %1"
-
-#, fuzzy
-#~ msgid "Download Folder"
-#~ msgstr "Andoza jild"
-
-#~ msgid ""
-#~ "Already saving URL\n"
-#~ "%1"
-#~ msgstr ""
-#~ "URL allaqachon yozib olinmoqda:\n"
-#~ "%1"
-
-#, fuzzy
-#~ msgid "Default Group"
-#~ msgstr "Andoza jild"
-
-#, fuzzy
-#~ msgid "DlgAdvanced"
-#~ msgstr "Qoʻshimcha"
-
-#, fuzzy
-#~ msgid "Hide Me"
-#~ msgstr "Fayl nomi"
-
-#~ msgid "&Keep this window open after the operation is complete."
-#~ msgstr "Bajarish tugagach oynani &ochiq qoldirish"
-
-#~ msgid "Not resumed"
-#~ msgstr "Davom etilmagan"
-
-#~ msgid "System"
-#~ msgstr "Tizim"
-
-#~ msgid "Maximize"
-#~ msgstr "Yoyish"
-
-#~ msgid "Minimize"
-#~ msgstr "Yigʻish"
-
-#~ msgid ""
-#~ "This is a folder and not a file:\n"
-#~ "%1"
-#~ msgstr ""
-#~ "Bu fayl emas, aksincha jild:\n"
-#~ "%1"
-
-#~ msgid ""
-#~ "You do not have read permission for the file:\n"
-#~ "%1"
-#~ msgstr ""
-#~ "Sizda ushbu faylni oʻqishga ruxsat yoʻq:\n"
-#~ "%1"
-
-#~ msgid "Could only read %1 bytes of %2."
-#~ msgstr "%2 baytdan faqat %1 baytni oʻqib boʻldi."
-
-#~ msgid ""
-#~ "File %1 exists.\n"
-#~ "Do you want to replace it?"
-#~ msgstr ""
-#~ "%1 fayli allaqachon mavjud.\n"
-#~ "Uni almashtirishni istaysizmi?"
-
-#~ msgid ""
-#~ "Failed to make a backup copy of %1.\n"
-#~ "Continue anyway?"
-#~ msgstr ""
-#~ "%1 uchun zahira nusxani yaratib boʻlmadi.\n"
-#~ "Shunga qaramasdan davom etishni istaysizmi?"
-
-#~ msgid "Could only write %1 bytes of %2."
-#~ msgstr "%2 baytdan faqat %1 baytni yozib boʻldi."
-
-#~ msgid "Welcome to KGet"
-#~ msgstr "KGet'ga marhamat"
-
-#~ msgid "Could not create valid socket"
-#~ msgstr "Yaroqli soket yaratib boʻlmadi"
-
-#~ msgid "Offline"
-#~ msgstr "Oflayn"
-
-#~ msgid "Starting offline"
-#~ msgstr "Oflayn holatiga oʻtilmoqda"
-
-#~ msgid "&Open Individual Window"
-#~ msgstr "Alohida oy&nada ochish"
-
-#~ msgid "Move to &Beginning"
-#~ msgstr "&Boshiga koʻchirish"
-
-#~ msgid "&Queue"
-#~ msgstr "&Navbatga qoʻyish"
-
-#~ msgid "&Timer"
-#~ msgstr "&Taymer"
-
-#~ msgid "Use &Animation"
-#~ msgstr "&Animatsiyadan foydalanish"
-
-#~ msgid "&Expert Mode"
-#~ msgstr "&Ekspert usuli"
-
-#~ msgid "&Use-Last-Folder Mode"
-#~ msgstr "Oxirgi &jild usulidan foydalanish"
-
-#~ msgid "Auto-&Disconnect Mode"
-#~ msgstr "Avto-&uzilish usuli"
-
-#~ msgid "Auto-S&hutdown Mode"
-#~ msgstr "Avto-&chiqish usuli"
-
-#~ msgid "&Offline Mode"
-#~ msgstr "&Oflayn usuli"
-
-#~ msgid "Show &Log Window"
-#~ msgstr "&Log oynasini koʻrsatish"
-
-#~ msgid "Enable &KGet as Konqueror Download Manager"
-#~ msgstr "Konqueror orqali yozi&b olish uchun KGet dasturidan foydalanish"
-
-#~ msgid " Files: %1 "
-#~ msgstr " Fayllar: %1 "
-
-#~ msgid " Size: %1 KB "
-#~ msgstr " Hajmi: %1 Kb "
-
-#~ msgid " Time: %1 "
-#~ msgstr " Vaqti: %1 "
-
-#~ msgid ""
-#~ "*.kgt|*.kgt\n"
-#~ "*|All Files"
-#~ msgstr ""
-#~ "*.kgt|*.kgt\n"
-#~ "*|Hamma fayllar"
-
-#~ msgid "Quitting..."
-#~ msgstr "Chiqilmoqda..."
-
-#~ msgid "Stopping all jobs"
-#~ msgstr "Barcha vazifalar toʻxtatilmoqda"
-
-#~ msgid "Do Not Overwrite"
-#~ msgstr "Almashtirilmasin"
-
-#~ msgid "<i>%1</i> has been added."
-#~ msgstr "<i>%1</i> qoʻshildi."
-
-#~ msgid "1 download has been added."
-#~ msgid_plural "%n downloads have been added."
-#~ msgstr[0] "Bitta yozib olish vazifasi qoʻshildi."
-
-#~ msgid "Starting another queued job."
-#~ msgstr "Navbatdagi boshqa vazifa boshlanmoqda."
-
-#~ msgid "Offline mode on."
-#~ msgstr "Oflayn usuli yoqildi."
-
-#~ msgid "Offline mode off."
-#~ msgstr "Oflayn usuli oʻchirildi."
-
-#~ msgid "Expert mode on."
-#~ msgstr "Ekspert usuli yoqildi."
-
-#~ msgid "Expert mode off."
-#~ msgstr "Ekspert usuli oʻchirildi."
-
-#~ msgid "Auto disconnect off."
-#~ msgstr "Avto-uzish usuli oʻchirildi."
-
-#~ msgid "Auto shutdown off."
-#~ msgstr "Avto-chiqish usuli oʻchirildi."
-
-#~ msgid "Auto paste on."
-#~ msgstr "Avto-qoʻyish usuli yoqildi."
-
-#~ msgid "Auto paste off."
-#~ msgstr "Avto-qoʻyish usuli oʻchirildi."
-
-#~ msgid "<b>Transfers:</b> %1 "
-#~ msgstr "<b>Vazifalar:</b> %1 "
-
-#~ msgid "<br /><b>Files:</b> %1 "
-#~ msgstr "<br /><b>Fayllar:</b> %1 "
-
-#~ msgid "<br /><b>Size:</b> %1 "
-#~ msgstr "<br /><b>Hajmi:</b> %1 "
-
-#~ msgid "<br /><b>Time:</b> %1 "
-#~ msgstr "<br /><b>Vaqti:</b> %1 "
-
-#~ msgid "<br /><b>Speed:</b> %1/s"
-#~ msgstr "<br /><b>Tezligi:</b> %1/s"
-
-#~ msgid "Do you really want to disconnect?"
-#~ msgstr "Rostdan ham uzilishni istaysizmi?"
-
-#~ msgid "Disconnect"
-#~ msgstr "Uzilish"
-
-#~ msgid "Disconnecting..."
-#~ msgstr "Uzilmoqda..."
-
-#~ msgid "We are offline."
-#~ msgstr "Biz oflaynmiz."
-
-#, fuzzy
-#~ msgid "Id"
-#~ msgstr "Id"
-
-#~ msgid "Mixed"
-#~ msgstr "Aralash"
-
-#~ msgid "Separated"
-#~ msgstr "Ajratilgan"
-
-#~ msgid "Add new transfers as:"
-#~ msgstr "Yangi vazifalarni qoʻshish:"
-
-#, fuzzy
-#~ msgid "Advanced individual windows"
-#~ msgstr "Har bir vazifa uchun alohida oyna"
-
-#~ msgid "Remove files from a list after success"
-#~ msgstr ""
-#~ "Yozib olish muvaffaqiyatli tugagach vazifani roʻyxatdan olib tashlash"
-
-#~ msgid "Get file sizes"
-#~ msgstr "Fayl hajmini aniqlash"
-
-#~ msgid "Show individual windows"
-#~ msgstr "Alohida oynalarni koʻrsatish"
-
-#~ msgid " min"
-#~ msgstr " daqiqa"
-
-#~ msgid "Auto disconnect after completing downloads"
-#~ msgstr "Vazifalar tugagach tarmoqdan avto-uzilish"
-
-#~ msgid "Autosave file list every:"
-#~ msgstr "Fayllar roʻyxatini avto-saqlash vaqti:"
-
-#, fuzzy
-#~ msgid "Timed disconnect"
-#~ msgstr "Belgilangan uzilish vaqti"
-
-#~ msgid "Disconnect command:"
-#~ msgstr "Uzilishi buyrugʻi:"
-
-#~ msgid "Auto paste from clipboard"
-#~ msgstr "Xotiradan avto-qoʻyish"
-
-#~ msgid "Reconnect Options"
-#~ msgstr "Qayta ulanish moslamalari"
-
-#~ msgid "Timeout Options"
-#~ msgstr "Taymaut moslamalari"
-
-#~ msgid "If no data arrives in:"
-#~ msgstr "Maʼlumotlar olinmasa:"
-
-#~ msgid "If server cannot resume:"
-#~ msgstr "Agar server davom etmasa:"
-
-#~ msgid "Permanent"
-#~ msgstr "Doimiy"
-
-#~ msgid "PLIP"
-#~ msgstr "PLIP"
-
-#~ msgid "SLIP"
-#~ msgstr "SLIP"
-
-#~ msgid "PPP"
-#~ msgstr "PPP"
-
-#~ msgid "ISDN"
-#~ msgstr "ISDN"
-
-#~ msgid "Extension (* for all files):"
-#~ msgstr "Kengaytma (* hamma fayllar uchun):"
-
-#~ msgid "Limits Options"
-#~ msgstr "Cheklovlar moslamasi"
-
-#~ msgid " bytes/sec"
-#~ msgstr " bayt/soniya"
-
-#~ msgid "Window style:"
-#~ msgstr "Oyna uslubi:"
-
-#~ msgid "Attempt number %1"
-#~ msgstr "Urinish soni %1"
-
-#~ msgid "Stopping"
-#~ msgstr "Toʻxtalmoqda"
-
-#~ msgid "Pausing"
-#~ msgstr "Vaqtincha toʻxtatilmoqda"
-
-#~ msgid "The file size does not match."
-#~ msgstr "Fayl hajmi mos kelmaydi."
-
-#~ msgid "File Size checked"
-#~ msgstr "Fayl hajmi tekshirildi"
-
-#~ msgid "%"
-#~ msgstr "%"
+msgstr "Yopiş"
