@@ -596,7 +596,10 @@ void KGet::save(QString filename, bool plain) // krazy:exclude=passbyvalue
         QTextStream stream(&file);
         doc.save(stream, 2);
     }
-    file.commit();
+    if (!file.commit()) {
+        qCWarning(KGET_DEBUG) << "Unable to save transfer list:" << filename << file.errorString();
+        KGet::showNotification("error", i18n("Unable to save to: %1", filename));
+    }
 }
 
 QList<TransferFactory *> KGet::factories()
