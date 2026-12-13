@@ -403,6 +403,7 @@ void MainWindow::init()
 {
     // Here we import the user's transfers.
     KGet::load(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/transfers.kgt"));
+    KGet::initializeObserver();
 
     if (Settings::enableSystemTray()) {
         m_dock = new Tray(this);

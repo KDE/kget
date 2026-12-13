@@ -542,7 +542,10 @@ void KGet::load(QString filename) // krazy:exclude=passbyvalue
 
     if (m_transferTreeModel->transferGroups().isEmpty()) // Create the default group
         addGroup(i18n("My Downloads"));
+}
 
+void KGet::initializeObserver()
+{
     new GenericObserver(m_mainWindow);
 }
 

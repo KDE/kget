@@ -217,6 +217,15 @@ public:
     static void load(QString filename = QString());
 
     /**
+     * Initializes the transfer observer.
+     *
+     * Must be called once after the initial attempt to load the transfer list.
+     * Kept separate from load() to avoid creating additional observers
+     * when importing transfer lists.
+     */
+    static void initializeObserver();
+
+    /**
      * Exports all the transfers and groups to the given file
      *
      * @param filename the file name
