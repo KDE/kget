@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdenetwork/kget.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:57+0000\n"
+"POT-Creation-Date: 2026-12-14 01:07+0000\n"
 "PO-Revision-Date: 2004-12-03 14:52-0500\n"
 "Last-Translator: Kevin Scannell <kscanne@gmail.com>\n"
 "Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
@@ -503,7 +503,7 @@ msgid "Keyservers:"
 msgstr ""
 
 #: core/datasourcefactory.cpp:269 core/datasourcefactory.cpp:580
-#: core/kget.cpp:1336 transfer-plugins/metalink/metalink.cpp:193
+#: core/kget.cpp:1339 transfer-plugins/metalink/metalink.cpp:193
 #: transfer-plugins/metalink/metalinkhttp.cpp:240
 #: transfer-plugins/metalink/metalinkxml.cpp:190
 #: ui/metalinkcreator/metalinkcreator.cpp:144
@@ -632,12 +632,13 @@ msgstr ""
 msgid "Overwrite existing file?"
 msgstr "Forscríobh comhad atá ann?"
 
-#: core/kget.cpp:575 ui/metalinkcreator/metalinkcreator.cpp:159
+#: core/kget.cpp:575 core/kget.cpp:601
+#: ui/metalinkcreator/metalinkcreator.cpp:159
 #, kde-format
 msgid "Unable to save to: %1"
 msgstr "Ní féidir sábháil i: %1"
 
-#: core/kget.cpp:870
+#: core/kget.cpp:873
 #, kde-format
 msgid ""
 "<p>The following URL cannot be downloaded, its protocol is not supported by "
@@ -648,34 +649,34 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/kget.cpp:880
+#: core/kget.cpp:883
 #, kde-format
 msgid "Protocol unsupported"
 msgstr ""
 
-#: core/kget.cpp:933 ui/newtransferdialog.cpp:52
+#: core/kget.cpp:936 ui/newtransferdialog.cpp:52
 #, kde-format
 msgid "New Download"
 msgstr "Íosluchtú Nua"
 
-#: core/kget.cpp:933
+#: core/kget.cpp:936
 #, kde-format
 msgid "Enter URL:"
 msgstr "Iontráil URL:"
 
-#: core/kget.cpp:953
+#: core/kget.cpp:956
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Directory"
 msgstr ""
 
-#: core/kget.cpp:974
+#: core/kget.cpp:977
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
 msgstr ""
 
-#: core/kget.cpp:986 core/urlchecker.cpp:366
+#: core/kget.cpp:989 core/urlchecker.cpp:366
 #, kde-format
 msgid ""
 "Malformed URL:\n"
@@ -684,7 +685,7 @@ msgstr ""
 "URL Míchumtha:\n"
 "%1"
 
-#: core/kget.cpp:992 core/urlchecker.cpp:368
+#: core/kget.cpp:995 core/urlchecker.cpp:368
 #, kde-format
 msgid ""
 "Malformed URL, protocol missing:\n"
@@ -693,7 +694,7 @@ msgstr ""
 "URL Míchumtha, prótacal ar iarraidh:\n"
 "%1"
 
-#: core/kget.cpp:1003 core/urlchecker.cpp:424
+#: core/kget.cpp:1006 core/urlchecker.cpp:424
 #, kde-format
 msgid ""
 "You have already completed a download from the location: \n"
@@ -703,12 +704,12 @@ msgid ""
 "Download it again?"
 msgstr ""
 
-#: core/kget.cpp:1004 core/urlchecker.cpp:639
+#: core/kget.cpp:1007 core/urlchecker.cpp:639
 #, kde-format
 msgid "Download it again?"
 msgstr "Íosluchtaigh arís?"
 
-#: core/kget.cpp:1005 core/kget.cpp:1018 core/kget.cpp:1073
+#: core/kget.cpp:1008 core/kget.cpp:1021 core/kget.cpp:1076
 #: transfer-plugins/kio/transferKio.cpp:277
 #: transfer-plugins/metalink/metalink.cpp:116
 #: transfer-plugins/metalink/metalinkxml.cpp:113
@@ -718,13 +719,13 @@ msgctxt "@action:button"
 msgid "Download Again"
 msgstr ""
 
-#: core/kget.cpp:1006 core/kget.cpp:1019 core/kget.cpp:1074
+#: core/kget.cpp:1009 core/kget.cpp:1022 core/kget.cpp:1077
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip"
 msgstr ""
 
-#: core/kget.cpp:1016 core/urlchecker.cpp:426
+#: core/kget.cpp:1019 core/urlchecker.cpp:426
 #, kde-format
 msgid ""
 "You have a download in progress from the location: \n"
@@ -734,17 +735,17 @@ msgid ""
 "Delete it and download again?"
 msgstr ""
 
-#: core/kget.cpp:1017 core/urlchecker.cpp:636
+#: core/kget.cpp:1020 core/urlchecker.cpp:636
 #, kde-format
 msgid "Delete it and download again?"
 msgstr ""
 
-#: core/kget.cpp:1039 core/kget.cpp:1044
+#: core/kget.cpp:1042 core/kget.cpp:1047
 #, kde-format
 msgid "Directory is not writable"
 msgstr "Níl an chomhadlann inscríofa"
 
-#: core/kget.cpp:1071
+#: core/kget.cpp:1074
 #, kde-format
 msgid ""
 "You have already downloaded that file from another location.\n"
@@ -752,39 +753,39 @@ msgid ""
 "Download and delete the previous one?"
 msgstr ""
 
-#: core/kget.cpp:1072 core/urlchecker.cpp:648
+#: core/kget.cpp:1075 core/urlchecker.cpp:648
 #, kde-format
 msgid "File already downloaded. Download anyway?"
 msgstr ""
 
-#: core/kget.cpp:1083
+#: core/kget.cpp:1086
 #, kde-format
 msgid "You are already downloading the same file"
 msgstr "Tá an comhad céanna á íosluchtú cheana"
 
-#: core/kget.cpp:1089 core/kget.cpp:1091 core/urlchecker.cpp:651
+#: core/kget.cpp:1092 core/kget.cpp:1094 core/urlchecker.cpp:651
 #: core/urlchecker.cpp:733 transfer-plugins/metalink/abstractmetalink.cpp:477
 #: transfer-plugins/metalink/metalink.cpp:662
 #, kde-format
 msgid "File already exists"
 msgstr "Tá an comhad ann cheana"
 
-#: core/kget.cpp:1177
+#: core/kget.cpp:1180
 #, kde-format
 msgid "Internet connection established, resuming transfers."
 msgstr ""
 
-#: core/kget.cpp:1180
+#: core/kget.cpp:1183
 #, kde-format
 msgid "No internet connection, stopping transfers."
 msgstr ""
 
-#: core/kget.cpp:1192
+#: core/kget.cpp:1195
 #, kde-format
 msgid "Plugin loader could not load the plugin %1: %2."
 msgstr ""
 
-#: core/kget.cpp:1203
+#: core/kget.cpp:1206
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -795,7 +796,7 @@ msgstr ""
 "%1\n"
 "mar is comhadlann é."
 
-#: core/kget.cpp:1212
+#: core/kget.cpp:1215
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -806,31 +807,31 @@ msgstr ""
 "%1\n"
 "mar nach comhad logánta é."
 
-#: core/kget.cpp:1324
+#: core/kget.cpp:1327
 #, kde-format
 msgid ""
 "<p>The following file has finished downloading:</p><p style=\"font-size: "
 "small;\">%1</p>"
 msgstr ""
 
-#: core/kget.cpp:1326
+#: core/kget.cpp:1329
 #, kde-format
 msgid "Download completed"
 msgstr "Íosluchtú curtha i gcrích"
 
-#: core/kget.cpp:1330
+#: core/kget.cpp:1333
 #, kde-format
 msgid ""
 "<p>The following transfer has been started:</p><p style=\"font-size: small;"
 "\">%1</p>"
 msgstr ""
 
-#: core/kget.cpp:1332
+#: core/kget.cpp:1335
 #, kde-format
 msgid "Download started"
 msgstr "Tosaíodh an t-íosluchtú"
 
-#: core/kget.cpp:1337
+#: core/kget.cpp:1340
 #, kde-format
 msgid ""
 "<p>There has been an error in the following transfer:</p><p style=\"font-"
@@ -838,67 +839,67 @@ msgid ""
 "\">%2</p>"
 msgstr ""
 
-#: core/kget.cpp:1345
+#: core/kget.cpp:1348
 #, kde-format
 msgctxt "@action:button"
 msgid "Resolve"
 msgstr ""
 
-#: core/kget.cpp:1395
+#: core/kget.cpp:1398
 #, kde-format
 msgid "KGet is now closing, as all downloads have completed."
 msgstr "Tá KGet á dhúnadh anois toisc go bhfuil gach íosluchtú críochnaithe."
 
-#: core/kget.cpp:1402
+#: core/kget.cpp:1405
 #, kde-format
 msgid "The computer will now turn off, as all downloads have completed."
 msgstr ""
 "Múchfaidh an ríomhaire anois toisc go bhfuil gach íosluchtú críochnaithe."
 
-#: core/kget.cpp:1404
+#: core/kget.cpp:1407
 #, kde-format
 msgctxt "Shutting down computer"
 msgid "Shutdown"
 msgstr "Múchadh"
 
-#: core/kget.cpp:1409
+#: core/kget.cpp:1412
 #, kde-format
 msgid "The computer will now suspend to disk, as all downloads have completed."
 msgstr ""
 "Cuirfear an ríomhaire ar fionraí ar an diosca anois toisc go bhfuil gach "
 "íosluchtú críochnaithe."
 
-#: core/kget.cpp:1411
+#: core/kget.cpp:1414
 #, kde-format
 msgctxt "Hibernating computer"
 msgid "Hibernating"
 msgstr ""
 
-#: core/kget.cpp:1416
+#: core/kget.cpp:1419
 #, kde-format
 msgid "The computer will now suspend to RAM, as all downloads have completed."
 msgstr ""
 "Cuirfear an ríomhaire ar fionraí i RAM anois toisc go bhfuil gach íosluchtú "
 "críochnaithe."
 
-#: core/kget.cpp:1418
+#: core/kget.cpp:1421
 #, kde-format
 msgctxt "Suspending computer"
 msgid "Suspending"
 msgstr ""
 
-#: core/kget.cpp:1426
+#: core/kget.cpp:1429
 #, kde-format
 msgctxt "abort the proposed action"
 msgid "Abort"
 msgstr "Tobscoir"
 
-#: core/kget.cpp:1435
+#: core/kget.cpp:1438
 #, kde-format
 msgid "<p>All transfers have been finished.</p>"
 msgstr ""
 
-#: core/kget.cpp:1435
+#: core/kget.cpp:1438
 #, kde-format
 msgid "Downloads completed"
 msgstr "Íosluchtuithe curtha i gcrích"
