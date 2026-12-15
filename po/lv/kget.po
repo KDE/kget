@@ -6,13 +6,14 @@
 # Viesturs Zariņš <viesturs.zarins@algorego.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kget\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:07+0000\n"
-"PO-Revision-Date: 2025-01-08 16:57+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -25,7 +26,7 @@ msgstr ""
 #: conf/autopastemodel.cpp:174
 #, kde-format
 msgid "Pattern"
-msgstr "Modelis"
+msgstr "Šablons"
 
 #: conf/autopastemodel.cpp:176
 #, kde-format
@@ -35,12 +36,12 @@ msgstr "Sintakse"
 #: conf/autopastemodel.cpp:209 conf/integrationpreferences.cpp:38
 #, kde-format
 msgid "Escape sequences"
-msgstr "Atsoļa rakstzīmes"
+msgstr "Atsoļa secības"
 
 #: conf/autopastemodel.cpp:209 conf/integrationpreferences.cpp:39
 #, kde-format
 msgid "Regular expression"
-msgstr "Regulāra izteiksme"
+msgstr "Regulārā izteiksme"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutomaticDeletionEnabled)
 #: conf/dlgadvanced.ui:19
@@ -100,13 +101,13 @@ msgstr "Vēstures aizmugursistēma:"
 #: conf/dlgadvanced.ui:99
 #, kde-format
 msgid "Enable KDE Global Progress Tracking"
-msgstr "Ieslēgt KDE globālo procesu izsekošanu"
+msgstr "Ieslēgt KDE globālo progresa izsekošanu"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_ExportSingleTransfer)
 #: conf/dlgadvanced.ui:111
 #, kde-format
 msgid "Show every single download "
-msgstr "Rādīt katru ielādi atsevišķi "
+msgstr "Rādīt katru lejupielādi atsevišķi "
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_ExportGlobalJob)
 #: conf/dlgadvanced.ui:118
@@ -154,7 +155,7 @@ msgstr "Ieslēgt animācijas"
 #: conf/dlggroups.ui:17
 #, kde-format
 msgid "Use default folders for groups as suggestion"
-msgstr "Lietot noklusētās mapes grupu mapju ieteikšanai"
+msgstr "Lietot grupu noklusējuma mapes kā ieteikumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AskForDestination)
 #: conf/dlggroups.ui:24
@@ -184,7 +185,7 @@ msgstr "Izmantot par „Konqueror“ lejupielāžu pārvaldnieku"
 #: conf/dlgintegration.ui:24
 #, kde-format
 msgid "Monitor Clipboard for Files to Download"
-msgstr "Pārraudzīt starpliktuvi, meklējot lejupielādējamas mapes"
+msgstr "Pārraudzīt starpliktuvi, meklējot lejupielādējamas datnes"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: conf/dlgintegration.ui:36
@@ -253,7 +254,7 @@ msgstr "Globāls a&ugšupielādes ierobežojums:"
 #: conf/dlgnetwork.ui:96
 #, kde-format
 msgid "Per transfer:"
-msgstr "Katrai lejupielādei:"
+msgstr "Katrai pārsūtīšanai:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_ReconnectOnBroken)
 #: conf/dlgnetwork.ui:119
@@ -265,7 +266,7 @@ msgstr "Atkal pieslēgties pārtraukta savienojuma gadījumā"
 #: conf/dlgnetwork.ui:128
 #, kde-format
 msgid "Number of retries:"
-msgstr "Reižu skaits:"
+msgstr "Mēģinājumu skaits:"
 
 #. i18n: ectx: property (text), widget (QLabel, lb_after_2)
 #: conf/dlgnetwork.ui:142
@@ -415,7 +416,7 @@ msgstr "Tīmekļa saskarne"
 #: conf/preferencesdialog.cpp:88
 #, kde-format
 msgid "Control KGet over a Network or the Internet"
-msgstr "Kontrolē „KGet“ caur tīklu vai internetu"
+msgstr "Vadīt „KGet“ tīklā vai internetā"
 
 #: conf/preferencesdialog.cpp:89
 #, kde-format
@@ -432,12 +433,12 @@ msgstr "Integrācija"
 #, kde-format
 msgctxt "Advanced Options"
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: conf/preferencesdialog.cpp:94
 #, kde-format
 msgid "Advanced Options"
-msgstr "Paplašinātas opcijas"
+msgstr "Papildu opcijas"
 
 #: conf/preferencesdialog.cpp:95
 #, kde-format
@@ -465,19 +466,19 @@ msgstr "Lietojamā kontrolsumma:"
 #: conf/verificationpreferences.ui:51
 #, kde-format
 msgid "Weak (fastest)"
-msgstr "Vāja (ātrākais)"
+msgstr "Vāja (ātrākā)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_5)
 #: conf/verificationpreferences.ui:61
 #, kde-format
 msgid "Strong (recommended)"
-msgstr "Stipra (ieteicams)"
+msgstr "Stipra (ieteicamā)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButton_6)
 #: conf/verificationpreferences.ui:71
 #, kde-format
 msgid "Strongest (slowest)"
-msgstr "Stiprākā (lēnākais)"
+msgstr "Stiprākā (lēnākā)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, signatureGroup)
 #. i18n: ectx: property (title), widget (QGroupBox, sigGroup)
@@ -577,8 +578,8 @@ msgid ""
 "settings or restart KGet and retry downloading."
 msgstr ""
 "Nav atrasts derīgs atslēgu serveris, tāpēc atslēga nav ielādēta. "
-"Iestatījumiem pievienojiet citus serverus, pārstartējiet „KGet“ un mēģiniet "
-"ielādēt vēlreiz."
+"Iestatījumiem pievienojiet citus serverus, vai pārstartējiet „KGet“ un "
+"mēģiniet lejupielādēt vēlreiz."
 
 #: core/kget.cpp:114
 #, kde-format
@@ -606,7 +607,7 @@ msgid ""
 "<p>The following transfer has been added to the download list:</p><p style="
 "\"font-size: small;\">%1</p>"
 msgstr ""
-"<p>Šī pārsūtīšana ir pievienota lejupielādes sarakstam:</p><p style=\"font-"
+"<p>Šī pārsūtīšana ir pievienota lejupielāžu sarakstam:</p><p style=\"font-"
 "size: small;\">%1</p>"
 
 #: core/kget.cpp:250 core/kget.cpp:343
@@ -657,11 +658,12 @@ msgid ""
 msgid_plural ""
 "<p>The following URLs cannot be downloaded, their protocols are not "
 "supported by KGet:</p>"
-msgstr[0] "<p>Šīs URL nevar lejupielādēt, jo „KGet“ neatbalsta protokolu:</p>"
+msgstr[0] ""
+"<p>Šo URL nevar lejupielādēt, jo „KGet“ neatbalsta tā protokolu:</p>"
 msgstr[1] ""
-"<p>Šīs URL nevar lejupielādēt, jo „KGet“ neatbalsta to protokolus:</p>"
+"<p>Šos URL nevar lejupielādēt, jo „KGet“ neatbalsta to protokolus:</p>"
 msgstr[2] ""
-"<p>Šīs URL nevar lejupielādēt, jo „KGet“ neatbalsta to protokolus:</p>"
+"<p>Šos URL nevar lejupielādēt, jo „KGet“ neatbalsta to protokolus:</p>"
 
 #: core/kget.cpp:883
 #, kde-format
@@ -682,7 +684,7 @@ msgstr "Ievadiet URL:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Directory"
-msgstr "Mapes izvēle"
+msgstr "Izvēlēties mapi"
 
 #: core/kget.cpp:977
 #, kde-format
@@ -776,9 +778,9 @@ msgid ""
 "\n"
 "Download and delete the previous one?"
 msgstr ""
-"Jūs jau esat ielādējis šo datni no citas vietas.\n"
+"Šī datne jau ir lejupielādēta no citas vietas.\n"
 "\n"
-"Vai izdzēst iepriekšējo un ielādēt no jauna?"
+"Vai izdzēst iepriekšējo un lejupielādēt no jauna?"
 
 #: core/kget.cpp:1075 core/urlchecker.cpp:648
 #, kde-format
@@ -788,7 +790,7 @@ msgstr "Datne jau ir lejupielādēta. Vai to lejupielādēt vēlreiz?"
 #: core/kget.cpp:1086
 #, kde-format
 msgid "You are already downloading the same file"
-msgstr "Jūs jau ielādējat šo datni"
+msgstr "Jūs jau lejupielādējat šo datni"
 
 #: core/kget.cpp:1092 core/kget.cpp:1094 core/urlchecker.cpp:651
 #: core/urlchecker.cpp:733 transfer-plugins/metalink/abstractmetalink.cpp:477
@@ -800,7 +802,7 @@ msgstr "Datne jau pastāv"
 #: core/kget.cpp:1180
 #, kde-format
 msgid "Internet connection established, resuming transfers."
-msgstr "Interneta savienojums ir izveidots, turpina pārsūtīšanas"
+msgstr "Interneta savienojums ir izveidots, turpina pārsūtīšanas."
 
 #: core/kget.cpp:1183
 #, kde-format
@@ -948,17 +950,17 @@ msgstr[2] "„KGet“ lejupielādē %1 datņu"
 #: core/kgetkjobadapter.cpp:48
 #, kde-format
 msgid "KGet Transfer"
-msgstr "„KGet“ pārsūtīt"
+msgstr "„KGet“ pārsūtīšana"
 
 #: core/linkimporter.cpp:93
 #, kde-format
 msgid "Error trying to get %1"
-msgstr "Kļūda mēģinot ielādēt „%1“"
+msgstr "Kļūda, mēģinot iegūt „%1“"
 
 #: core/signature.cpp:230
 #, kde-format
 msgid "The key to verify the signature is missing, do you want to download it?"
-msgstr "Trūkst atslēgas paraksta pārbaudīšanai, vai vēlaties to lejupielādēt?"
+msgstr "Trūkst paraksta pārbaudes atslēgas. Vai vēlaties to lejupielādēt?"
 
 #: core/signature.cpp:232
 #, kde-format
@@ -978,8 +980,8 @@ msgid ""
 "The signature could not be verified for %1. See transfer settings for more "
 "information."
 msgstr ""
-"„%1“ paraksta pārbaude ir neveiksmīga. Vairāk informācijas skatiet ielādes "
-"iestatījumos."
+"„%1“ paraksta pārbaude ir neveiksmīga. Vairāk informācijas skatiet "
+"pārsūtīšanas iestatījumos."
 
 #: core/signature.cpp:257
 #, kde-format
@@ -1019,7 +1021,7 @@ msgstr "Pabeigts"
 #, kde-format
 msgctxt "changing the destination of the file"
 msgid "Changing destination"
-msgstr "Mainīt galamērķa vietu"
+msgstr "Maina galamērķi"
 
 #: core/transfergrouphandler.cpp:94
 #, kde-format
@@ -1033,7 +1035,7 @@ msgstr[2] "%1 vienumu"
 #: ui/transferdetails.cpp:93
 #, kde-format
 msgid "%1/s"
-msgstr "%1/sek."
+msgstr "%1/s"
 
 #: core/transfergrouphandler.cpp:163
 #, kde-format
@@ -1124,7 +1126,7 @@ msgstr "&Pielietot visiem"
 #: core/urlchecker.cpp:300 core/urlchecker.cpp:340
 #, kde-format
 msgid "No download directory specified."
-msgstr "Nav precizēta lejupielādes mape."
+msgstr "Nav norādīta lejupielādes mape."
 
 #: core/urlchecker.cpp:302
 #, kde-format
@@ -1139,23 +1141,23 @@ msgstr "Lejupielādes mape nav rakstāma."
 #: core/urlchecker.cpp:312 core/urlchecker.cpp:352
 #, kde-format
 msgid "No download destination specified."
-msgstr "Lejupielādes mape nav norādīta."
+msgstr "Nav norādīts lejupielādes galamērķis."
 
 #: core/urlchecker.cpp:314
 #, kde-format
 msgid "Invalid download destination specified."
-msgstr "Norādīta nederīga lejupielādes mape."
+msgstr "Norādīts nederīgs lejupielādes galamērķis."
 
 #: core/urlchecker.cpp:316
 #, kde-format
 msgid "Download destination is not writeable."
-msgstr "Lejupielādes mape nav rakstāma."
+msgstr "Lejupielādes galamērķī nevar rakstīt."
 
 #: core/urlchecker.cpp:324 core/urlchecker.cpp:364 core/urlchecker.cpp:454
 #: core/urlchecker.cpp:468
 #, kde-format
 msgid "No URL specified."
-msgstr "Nav norādīta URL."
+msgstr "Nav norādīts URL."
 
 #: core/urlchecker.cpp:326
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.cpp:91
@@ -1198,7 +1200,7 @@ msgid ""
 "Invalid download destination specified:\n"
 "%1"
 msgstr ""
-"Norādīta nederīga lejupielādes mape:\n"
+"Norādīts nederīgs lejupielādes galamērķis:\n"
 "%1"
 
 #: core/urlchecker.cpp:356
@@ -1207,7 +1209,7 @@ msgid ""
 "Download destination is not writeable:\n"
 "%1"
 msgstr ""
-"Lejupielādes mape nav rakstāma:\n"
+"Lejupielādes galamērķī nevar rakstīt:\n"
 "%1"
 
 #: core/urlchecker.cpp:370
@@ -1239,8 +1241,8 @@ msgid ""
 "You are already downloading that file from another location.\n"
 "Download and delete the previous one?"
 msgstr ""
-"Jums jau ir lejupielādēta šī datne, bet no citas vietas.\n"
-"Vai lejupielādēt jauno datni un dzēst veco?"
+"Jūs jau lejupielādējat šo datni no citas vietas.\n"
+"Vai lejupielādēt un dzēst iepriekšējo?"
 
 #: core/urlchecker.cpp:400
 #, kde-format
@@ -1248,7 +1250,7 @@ msgid ""
 "You have already completed a download from that location. Download it again?"
 msgstr ""
 "Jums jau ir lejupielādēta šī datne no šīs pašas vietas. Vai to lejupielādēt "
-"vēlreiz"
+"vēlreiz?"
 
 #: core/urlchecker.cpp:402
 #, kde-format
@@ -1318,13 +1320,13 @@ msgid ""
 "Destinations are not writable:\n"
 "%1"
 msgstr ""
-"Galamērķa vieta nav rakstāma:\n"
+"Galamērķos nevar rakstīt:\n"
 "%1"
 
 #: core/urlchecker.cpp:500
 #, kde-format
 msgid "Files exist already. Overwrite them?"
-msgstr "Datne jau pastāv. Vai to pārrakstīt?"
+msgstr "Datnes jau pastāv. Vai tās pārrakstīt?"
 
 #: core/urlchecker.cpp:502
 #, kde-format
@@ -1332,7 +1334,7 @@ msgid ""
 "You have already completed downloads at those destinations. Download them "
 "again?"
 msgstr ""
-"Jums jau ir pabeigtas lejupielādēs šajos galamērķos. Vai tās lejupielādēt "
+"Jums jau ir pabeigtas lejupielādes šajos galamērķos. Vai tās lejupielādēt "
 "atkal?"
 
 #: core/urlchecker.cpp:504
@@ -1382,7 +1384,7 @@ msgid ""
 "\n"
 " Download them again?"
 msgstr ""
-"Jums ir ir pabeigtas lejupielādes šajos galamērķos:\n"
+"Jums jau ir pabeigtas lejupielādes šajos galamērķos:\n"
 "\n"
 "%1\n"
 "\n"
@@ -1443,7 +1445,7 @@ msgstr "Tips"
 #, kde-format
 msgctxt "the used hash for verification"
 msgid "Hash"
-msgstr "Jaucējkods"
+msgstr "Jaucējvērtība"
 
 #: core/verificationmodel.cpp:152
 #, kde-format
@@ -1454,7 +1456,7 @@ msgstr "Verificēts"
 #: main.cpp:99
 #, kde-format
 msgid "An advanced download manager by KDE"
-msgstr "Moderns KDE lejupielāžu pārvaldnieks"
+msgstr "Jaudīgs KDE lejupielāžu pārvaldnieks"
 
 #: main.cpp:101
 #, kde-format
@@ -1464,10 +1466,10 @@ msgid ""
 "(C) 2002, Carsten Pfeiffer\n"
 "(C) 1998 - 2000, Matej Koss"
 msgstr ""
-"(C) 2005—2014, „KGet“ izstrādātāji\n"
-"(C) 2001—2002, Patrick Charbonnier\n"
+"(C) 2005–2014, „KGet“ izstrādātāji\n"
+"(C) 2001–2002, Patrick Charbonnier\n"
 "(C) 2002, Carsten Pfeiffer\n"
-"(C) 1998—2000, Matej Koss"
+"(C) 1998–2000, Matej Koss"
 
 #: main.cpp:105
 #, kde-format
@@ -1629,7 +1631,7 @@ msgstr "&Jauna lejupielāde..."
 #: mainwindow.cpp:153
 #, kde-format
 msgid "&Import Transfers..."
-msgstr "&Importēt pārsūtīšanu..."
+msgstr "&Importēt pārsūtīšanas..."
 
 #: mainwindow.cpp:160
 #, kde-format
@@ -1676,7 +1678,7 @@ msgstr "Pārdēvēt grupu..."
 #: mainwindow.cpp:213
 #, kde-format
 msgid "Set Icon..."
-msgstr "Pievienot ikonu..."
+msgstr "Iestatīt ikonu..."
 
 #: mainwindow.cpp:218
 #, kde-format
@@ -1716,7 +1718,7 @@ msgstr "Noņemt visas pabeigtās"
 #, kde-format
 msgctxt "delete selected transfer item and files"
 msgid "Remove Selected and Delete Files"
-msgstr "Noņemt atlasītās un dzēstās datnes"
+msgstr "Noņemt atlasītās un dzēst datnes"
 
 #: mainwindow.cpp:264
 #, kde-format
@@ -1811,8 +1813,8 @@ msgid ""
 "This is the first time you have run KGet.\n"
 "Would you like to enable KGet as the download manager for Konqueror?"
 msgstr ""
-"Šī ir pirmā „KGet“ ieslēgšanas reize.\n"
-"Vai vēlaties, lai „GKet“ pārvalda visas „Konqueror“ lejupielādes?"
+"Šī ir pirmā „KGet“ palaišanas reize.\n"
+"Vai vēlaties, lai „KGet“ pārvalda visas „Konqueror“ lejupielādes?"
 
 #: mainwindow.cpp:424
 #, kde-format
@@ -1879,7 +1881,7 @@ msgstr "Teksta datne"
 #: mainwindow.cpp:613
 #, kde-format
 msgid "Enter Group Name"
-msgstr "Ierakstiet grupas nosaukumu"
+msgstr "Ievadiet grupas nosaukumu"
 
 #: mainwindow.cpp:613
 #, kde-format
@@ -1891,8 +1893,8 @@ msgstr "Grupas nosaukums:"
 msgid "Are you sure you want to delete the selected transfer?"
 msgid_plural "Are you sure you want to delete the selected transfers?"
 msgstr[0] "Vai tiešām vēlaties dzēst atlasīto pārsūtīšanu?"
-msgstr[1] "Vai tiešām vēlaties dzēst atlasītās pārsūtīšanu?"
-msgstr[2] "Vai tiešām vēlaties dzēst atlasītās pārsūtīšanu?"
+msgstr[1] "Vai tiešām vēlaties dzēst atlasītās pārsūtīšanas?"
+msgstr[2] "Vai tiešām vēlaties dzēst atlasītās pārsūtīšanas?"
 
 #: mainwindow.cpp:700 mainwindow.cpp:731
 #, kde-format
@@ -1907,9 +1909,9 @@ msgid_plural ""
 msgstr[0] ""
 "Vai tiešām vēlaties dzēst atlasīto pārsūtīšanu kopā ar visām tās datnēm?"
 msgstr[1] ""
-"Vai tiešām vēlaties dzēst atlasītās pārsūtīšanas kopā ar visām tās datnēm?"
+"Vai tiešām vēlaties dzēst atlasītās pārsūtīšanas kopā ar visām to datnēm?"
 msgstr[2] ""
-"Vai tiešām vēlaties dzēst atlasītās pārsūtīšanas kopā ar visām tās datnēm?"
+"Vai tiešām vēlaties dzēst atlasītās pārsūtīšanas kopā ar visām to datnēm?"
 
 #: mainwindow.cpp:1062
 #, kde-format
@@ -1919,13 +1921,13 @@ msgid ""
 "download manager for Konqueror\"."
 msgstr ""
 "„KGet“ ir uz brīdi izslēgts kā „Konqueror“ lejupielāžu pārvaldnieks. Ja "
-"vēlaties to izslēgt pavisam, dodieties uz „Iestatījumi —> Paplašināti“ un "
-"atslēdziet „Pārvaldīt „Konqueror“ lejupielādes“."
+"vēlaties to izslēgt pavisam, dodieties uz „Iestatījumi —> Papildu“ un "
+"izslēdziet „Izmantot par „Konqueror“ lejupielāžu pārvaldnieku“."
 
 #: mainwindow.cpp:1178 ui/droptarget.cpp:214
 #, kde-format
 msgid "The dropped file is a KGet Transfer List"
-msgstr "Nomestā datne ir „KGet“ lejupielāžu saraksts"
+msgstr "Nomestā datne ir „KGet“ pārsūtīšanas saraksts"
 
 #: mainwindow.cpp:1180 ui/droptarget.cpp:216
 #, kde-format
@@ -1941,7 +1943,7 @@ msgstr "Ielā&dēt pārsūtīšanas sarakstu"
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:57
 #, kde-format
 msgid "Advanced Details for %1"
-msgstr "„%1“ paplašināta informācija"
+msgstr "„%1“ papildu informācija"
 
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:65
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:226
@@ -2062,7 +2064,7 @@ msgstr "Atvērt"
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:70
 #, kde-format
 msgid "Download first"
-msgstr "Lejupielādēt pirmo"
+msgstr "Lejupielādēt vispirms"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:71
 #, kde-format
@@ -2072,7 +2074,7 @@ msgstr "Lejupielādēt normāli"
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:72
 #, kde-format
 msgid "Download last"
-msgstr "Lejupielādēt pēdējo"
+msgstr "Lejupielādēt pēdējā kārtā"
 
 #: transfer-plugins/bittorrent/advanceddetails/fileview.cpp:74
 #, kde-format
@@ -2139,20 +2141,20 @@ msgstr "% pabeigts"
 #, kde-format
 msgctxt "Download first"
 msgid "First"
-msgstr "Pirmais"
+msgstr "Pirmā"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:85
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:87
 #, kde-format
 msgctxt "Download last"
 msgid "Last"
-msgstr "Pēdējais"
+msgstr "Pēdējā"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:91
 #, kde-format
 msgctxt "Download Normal (not as first or last)"
 msgid "Normal"
-msgstr "Normāla"
+msgstr "Parasta"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:124
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:143
@@ -2178,7 +2180,7 @@ msgstr "Gaida"
 #, kde-format
 msgctxt "No preview available"
 msgid "No"
-msgstr "Nr."
+msgstr "Nē"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:131
 #: transfer-plugins/bittorrent/advanceddetails/iwfilelistmodel.cpp:150
@@ -2193,7 +2195,7 @@ msgstr "%1 %"
 #, kde-format
 msgctxt "Download normally(not as first or last)"
 msgid "Normal"
-msgstr "Normāli"
+msgstr "Parasti"
 
 #: transfer-plugins/bittorrent/advanceddetails/iwfiletreemodel.cpp:127
 #, kde-format
@@ -2361,7 +2363,7 @@ msgstr "Vai dalībnieks ir aizņemts. Aizņemts dalībnieks nesūta nekādus dat
 #, kde-format
 msgid "Snubbed means the peer has not sent us any data in the last 2 minutes"
 msgstr ""
-"„Noraida“ nozīmē ka dalībnieks pēdējās divas minūtes nav nosūtījis nekādus "
+"„Noraida“ nozīmē, ka dalībnieks pēdējās divas minūtes nav nosūtījis nekādus "
 "datus"
 
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:371
@@ -2409,7 +2411,7 @@ msgstr "Vai šis dalībnieks ir ieinteresēts lejupielādēt no jums"
 #: transfer-plugins/bittorrent/advanceddetails/peerviewmodel.cpp:387
 #, kde-format
 msgid "Whether we are interested in downloading from this peer"
-msgstr "Vai ir jums interese lejupielādēt no šī dalībnieka"
+msgstr "Vai mūs interesē lejupielāde no šī dalībnieka"
 
 #: transfer-plugins/bittorrent/advanceddetails/torrentfilelistmodel.cpp:71
 #: transfer-plugins/bittorrent/advanceddetails/torrentfiletreemodel.cpp:338
@@ -2455,7 +2457,7 @@ msgstr "Reizes lejupielādēts"
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:144
 #, kde-format
 msgid "Next Update"
-msgstr "Nākamā atjaunošana"
+msgstr "Nākamā atjaunināšana"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_add_tracker)
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.cpp:84
@@ -2490,13 +2492,13 @@ msgstr "Mainīt sekotāju"
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.ui:42
 #, kde-format
 msgid "Update Trackers"
-msgstr "Atjaunot sekotājus"
+msgstr "Atjaunināt sekotājus"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_restore_defaults)
 #: transfer-plugins/bittorrent/advanceddetails/trackerview.ui:62
 #, kde-format
 msgid "Restore Defaults"
-msgstr "Atjaunot noklusēto"
+msgstr "Atjaunot noklusējumus"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, enginesTreeWidget)
 #: transfer-plugins/bittorrent/advanceddetails/webseedsmodel.cpp:120
@@ -2520,7 +2522,7 @@ msgstr ""
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.cpp:109
 #, kde-format
 msgid "Cannot remove webseed %1, it is part of the torrent."
-msgstr "Nevar aizvākt tīmekļa devēju „%1“, tas ir daļa no torenta."
+msgstr "Nevar noņemt tīmekļa devēju „%1“, jo tas ir daļa no torenta."
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, m_webseed)
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.ui:21
@@ -2721,7 +2723,7 @@ msgstr "Iepriekš rezervēt vietu diskā"
 #, kde-format
 msgctxt "@title"
 msgid "Select a New Torrent File"
-msgstr "Jauna torenta datnes atlase"
+msgstr "Atlasīt jaunu torenta datni"
 
 #: transfer-plugins/bittorrent/bttransfer.cpp:158
 #, kde-format
@@ -2769,7 +2771,7 @@ msgstr "Nevar inicializēt „libktorrent“. Torentu atbalsts var nestrādāt."
 #: transfer-plugins/bittorrent/bttransferfactory.cpp:75
 #, kde-format
 msgid "&Advanced Details"
-msgstr "&Paplašināta informācija"
+msgstr "&Papildu informācija"
 
 #: transfer-plugins/bittorrent/bttransferfactory.cpp:81
 #, kde-format
@@ -2809,7 +2811,7 @@ msgstr "Nelejupielādēti gabali:"
 #: transfer-plugins/bittorrent/scandlg.ui:58
 #, kde-format
 msgid "Number of chunks downloaded:"
-msgstr "Lejupielādēt gabali:"
+msgstr "Lejupielādēti gabali:"
 
 #. i18n: ectx: property (text), widget (QLabel, chunks_found)
 #. i18n: ectx: property (text), widget (QLabel, chunks_failed)
@@ -2837,12 +2839,12 @@ msgstr "Pievienot"
 #: transfer-plugins/checksumsearch/checksumsearch.cpp:31
 #, kde-format
 msgid "Replace file"
-msgstr "Aizvietot datni"
+msgstr "Aizstāt datni"
 
 #: transfer-plugins/checksumsearch/checksumsearch.cpp:31
 #, kde-format
 msgid "Replace file-ending"
-msgstr "Aizvietot datnes nobeigumu"
+msgstr "Aizstāt datnes nobeigumu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_1)
 #: transfer-plugins/checksumsearch/checksumsearchadddlg.ui:19
@@ -2953,7 +2955,7 @@ msgstr ""
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:266
 #, kde-format
 msgid "Verification failed."
-msgstr "Verifikācija neizdevās"
+msgstr "Verifikācija neizdevās."
 
 #: transfer-plugins/kio/transferKio.cpp:279
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:266
@@ -2968,8 +2970,8 @@ msgid ""
 "The download could not be verified, do you want to repair (if repairing does "
 "not work the download would be restarted) it?"
 msgstr ""
-"Lejupielādi neizdevās verificēt, vai vēlaties to labot (ja labošana "
-"nepalīdz, lejupielādi vajadzētu sākt no jauna)?"
+"Lejupielādi neizdevās verificēt. Vai vēlaties to labot (ja labošana "
+"nepalīdz, lejupielāde tiks sākta no jauna)?"
 
 #: transfer-plugins/metalink/abstractmetalink.cpp:219
 #: transfer-plugins/metalink/metalink.cpp:117
@@ -2985,7 +2987,7 @@ msgstr "Ignorēt"
 #: transfer-plugins/metalink/dlgmetalink.ui:22
 #, kde-format
 msgid "Number of simultaneous file downloads:"
-msgstr "Paralēlo lejupielādes savienojumu šai datnei:"
+msgstr "Vienlaicīgi lejupielādējamo datņu skaits:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: transfer-plugins/metalink/dlgmetalink.ui:39
@@ -3000,7 +3002,7 @@ msgstr "Spoguļu skaits vienai datnei:"
 #: transfer-plugins/multisegmentkio/dlgmultisegkio.ui:22
 #, kde-format
 msgid "Number of connections per URL:"
-msgstr "Savienojumu skaits uz URL:"
+msgstr "Savienojumu skaits vienam URL:"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget)
 #: transfer-plugins/metalink/fileselection.ui:17
@@ -3153,7 +3155,7 @@ msgstr[2] "Pārdēvēt grupas..."
 #, kde-format
 msgctxt "fix position for droptarget"
 msgid "Sticky"
-msgstr "Lipīgs"
+msgstr "Piesprausts"
 
 #: ui/droptarget.cpp:261
 #, kde-format
@@ -3173,7 +3175,7 @@ msgstr "Nomešanas mērķis"
 #: ui/droptarget.cpp:342
 #, kde-format
 msgid "You can drag download links into the drop target."
-msgstr "Varat uzvilkt lejupielādes saites uz nomešanas ērķa."
+msgstr "Varat ievilkt lejupielādes saites nomešanas mērķī."
 
 #: ui/droptarget.cpp:387
 #, kde-format
@@ -3185,7 +3187,7 @@ msgstr "%1(%2) %3"
 #, kde-format
 msgctxt "%1 filename, %2 percent complete, %3 downloaded out of %4 total size"
 msgid "%1(%2% %3/%4) Speed:%5/s"
-msgstr "%1(%2% %3/%4) Ātrums:%5/sek."
+msgstr "%1(%2% %3/%4) Ātrums:%5/s"
 
 #: ui/droptarget.cpp:403
 #, kde-format
@@ -3198,7 +3200,7 @@ msgstr "%1(%2% %3/%4) %5"
 #: ui/droptarget.cpp:417
 #, kde-format
 msgid "Ready"
-msgstr "Pabeigts"
+msgstr "Gatavs"
 
 #: ui/groupsettingsdialog.cpp:19
 #, kde-format
@@ -3221,13 +3223,14 @@ msgstr "&Noklusējuma mape:"
 #: ui/groupsettingsdialog.ui:61
 #, kde-format
 msgid "Moves all transfers with the regular expression to this group"
-msgstr "Pārvieto uz šo grupu visas datnes, kas atbilst regulārai izteiksmei"
+msgstr ""
+"Pārvieto uz šo grupu visas pārsūtīšanas, kas atbilst regulārajai izteiksmei"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/groupsettingsdialog.ui:64
 #, kde-format
 msgid "Re&gular expression:"
-msgstr "Re&gulārā izteiksme"
+msgstr "Re&gulārā izteiksme:"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, regExpEdit)
 #: ui/groupsettingsdialog.ui:74
@@ -3263,7 +3266,7 @@ msgstr "Maksimālais &augšupielādes ātrums:"
 #: ui/history/transferhistory.cpp:51
 #, kde-format
 msgid "Transfer History"
-msgstr "Lejupielāžu vēsture"
+msgstr "Pārsūtīšanas vēsture"
 
 #: ui/history/transferhistory.cpp:72
 #, kde-format
@@ -3431,7 +3434,7 @@ msgstr "Pēdējā mēnesī"
 #: ui/history/transferhistorycategorizeddelegate.cpp:78
 #, kde-format
 msgid "Under 10MiB"
-msgstr "Mazāk par 10Mib"
+msgstr "Mazāk par 10 MiB"
 
 #: ui/history/transferhistorycategorizeddelegate.cpp:80
 #, kde-format
@@ -3446,7 +3449,7 @@ msgstr "No 50 līdz 100 MiB"
 #: ui/history/transferhistorycategorizeddelegate.cpp:87
 #, kde-format
 msgid "More than 100MiB"
-msgstr "Vairāk par 100MiB"
+msgstr "Vairāk par 100 MiB"
 
 #: ui/history/transferhistoryitemdelegate.cpp:41
 #, kde-format
@@ -3498,7 +3501,7 @@ msgstr "Galvenā rīkjosla"
 #: ui/linkview/importlinkdialog.ui:34
 #, kde-format
 msgid "File with &links to import:"
-msgstr "Importējamais saišu &datne:"
+msgstr "Importējamā saišu &datne:"
 
 #. i18n: ectx: property (text), widget (QPushButton, importLinks)
 #: ui/linkview/importlinkdialog.ui:50
@@ -3534,7 +3537,7 @@ msgstr "Ievadiet datņu filtru..."
 #: ui/linkview/importlinkdialog.ui:192 ui/linkview/kget_linkview.cpp:321
 #, kde-format
 msgid "&Select All"
-msgstr "&Atlasīt visus"
+msgstr "&Atlasīt visas"
 
 #. i18n: ectx: property (text), widget (QPushButton, deselectAll)
 #: ui/linkview/importlinkdialog.ui:208 ui/linkview/kget_linkview.cpp:322
@@ -3586,18 +3589,18 @@ msgstr "Audio"
 #: ui/linkview/kget_linkview.cpp:68
 #, kde-format
 msgid "Archives"
-msgstr "Ahīvi"
+msgstr "Arhīvi"
 
 #: ui/linkview/kget_linkview.cpp:74
 #, kde-format
 msgctxt "of a filter, e.g. RegExp or Wildcard"
 msgid "Pattern Syntax"
-msgstr "Modeļa sintakse"
+msgstr "Šablona sintakse"
 
 #: ui/linkview/kget_linkview.cpp:75
 #, kde-format
 msgid "Escape Sequences"
-msgstr "Atsoļa rakstzīmes"
+msgstr "Atsoļa secības"
 
 #: ui/linkview/kget_linkview.cpp:78
 #, kde-format
@@ -3650,12 +3653,12 @@ msgstr "Saites: %1 — KGet"
 #: ui/linkview/kget_linkview.cpp:321
 #, kde-format
 msgid "&Select All Filtered"
-msgstr "&Atlasīt visus filtrētos"
+msgstr "&Atlasīt visas filtrētās"
 
 #: ui/linkview/kget_linkview.cpp:322
 #, kde-format
 msgid "D&eselect All Filtered"
-msgstr "Noņ&emt atlasi filtrētajiem"
+msgstr "Noņ&emt atlasi filtrētajām"
 
 #: ui/linkview/kget_linkview.cpp:432
 #, kde-format
@@ -3770,7 +3773,7 @@ msgstr ","
 #, kde-format
 msgctxt "General options."
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, partialChecksums)
 #: ui/metalinkcreator/dragdlg.ui:27
@@ -3791,8 +3794,8 @@ msgid ""
 "Automatically create checksums for the selected types. Keep in mind that "
 "this might take a while."
 msgstr ""
-"Automātiski izveidot kontrolsummas izvēlētajiem datņu tipiem. Atcerieties, "
-"ka kontrolsummu veidošana aizņem kādu brīdi."
+"Automātiski izveidot atlasīto tipu kontrolsummas. Ņemiet vērā, ka tas var "
+"aizņemt kādu laiku."
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/metalinkcreator/dragdlg.ui:92
@@ -3803,7 +3806,7 @@ msgid ""
 "and the filename."
 msgstr ""
 "Ja visas nomestās datnes atrodas šajā serverī un vienā mapē, šeit ierakstiet "
-"URL adreses. Katrai nomestajai datnei URL jāsastāv no ievadītās daļas un "
+"URL adreses. Katrai nomestajai datnei URL sastāvēs no ievadītās daļas un "
 "datnes nosaukuma."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
@@ -3823,7 +3826,7 @@ msgstr "Izveidot kontrolsummas:"
 #, kde-format
 msgctxt "These entries are optional."
 msgid "Optional"
-msgstr "Papildu"
+msgstr "Neobligāti"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: ui/metalinkcreator/dragdlg.ui:135
@@ -3835,7 +3838,7 @@ msgstr "Papildu dati:"
 #: ui/metalinkcreator/dragdlg.ui:160
 #, kde-format
 msgid "Enter information that all chosen files share."
-msgstr "Ievadiet atlasītajai datnei kopīgo informāciju."
+msgstr "Ievadiet informāciju, kas ir kopīga visām atlasītajām datnēm."
 
 #: ui/metalinkcreator/filedlg.cpp:122
 #, kde-format
@@ -3861,7 +3864,7 @@ msgstr "Ievadiet vismaz vienu URL."
 #: ui/metalinkcreator/filedlg.ui:24
 #, kde-format
 msgid "Required"
-msgstr "Nepieciešams"
+msgstr "Obligāti"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: ui/metalinkcreator/filedlg.ui:54
@@ -3898,7 +3901,7 @@ msgstr "Pārbaude:"
 #: ui/metalinkcreator/filedlg.ui:196
 #, kde-format
 msgid "Optional"
-msgstr "Pēc izvēles"
+msgstr "Neobligāti"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, add_local_file)
 #: ui/metalinkcreator/files.ui:26
@@ -3928,7 +3931,8 @@ msgstr "Pamata informācija:"
 #: ui/metalinkcreator/generalwidget.ui:30
 #, kde-format
 msgid "Here you can enter optional general information on the metalink."
-msgstr "Šeit varat ievadīt papildu vispārēju informāciju par „Metalink“ saiti:"
+msgstr ""
+"Šeit varat ievadīt neobligātu vispārīgu informāciju par „Metalink“ saiti."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/metalinkcreator/generalwidget.ui:61
@@ -3947,7 +3951,7 @@ msgstr "„Metalink“ tīmekļa URL"
 #, kde-format
 msgid "Dynamic means that updated metalinks can be found at \"Origin\"."
 msgstr ""
-"Dinamisks nozīmē, ka augšupielādētās „Metalink“ saites ir atrodamas „Avotā“."
+"Dinamisks nozīmē, ka atjauninātās „Metalink“ saites ir atrodamas „Avotā“."
 
 #. i18n: ectx: property (text), widget (QLabel, labelDynamic)
 #: ui/metalinkcreator/generalwidget.ui:78
@@ -4001,15 +4005,15 @@ msgid ""
 "one URL."
 msgstr ""
 "Šis palīgs ļauj jums izveidot jaunas „Metalink“ saites vai pielāgot esošās "
-"saites. Vairums lauku ir papildinoši vai tikai ieteicami, tāpēc aizpildiet "
+"saites. Daudzi lauki ir neobligāti vai tikai ieteicami, tāpēc aizpildiet "
 "tikai to, ko vēlaties. Obligāti lauki ir tikai saglabāšanas vieta un vismaz "
-"viena datne un viena URL."
+"viena datne un viens URL."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/metalinkcreator/introduction.ui:48
 #, kde-format
 msgid "Save created Metalink at:"
-msgstr "Saglabāt izvēlēto „Metalink“ uz:"
+msgstr "Saglabāt izveidoto „Metalink“ šeit:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, createButton)
 #: ui/metalinkcreator/introduction.ui:78
@@ -4102,7 +4106,7 @@ msgstr "Prioritāte:"
 #: ui/mirror/mirroradddlg.ui:60
 #, kde-format
 msgid "Optional: The priority of the mirror, 1 highest 999999 lowest."
-msgstr "Papildu: Spoguļa prioritāte: 1 zemākā, 100 augstākā."
+msgstr "Neobligāti: spoguļa prioritāte — 1 augstākā, 999999 zemākā."
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, priority)
 #: ui/mirror/mirroradddlg.ui:72 ui/mirror/mirrormodel.cpp:179
@@ -4160,7 +4164,7 @@ msgstr "Poga"
 #: ui/newtransferdialog.cpp:315
 #, kde-format
 msgid "Select at least one source url."
-msgstr "Atlasiet vismaz vienu avota URL"
+msgstr "Atlasiet vismaz vienu avota URL."
 
 #: ui/newtransferdialog.cpp:333
 #, kde-format
@@ -4232,8 +4236,8 @@ msgid ""
 "No fingerprint could be found, check if the signature is correct or verify "
 "the download."
 msgstr ""
-"Neizdevās atrast digitālo nosaukumu. Pārbaudiet, vai paraksts ir korekts vai "
-"pārbaudiet lejupielādi."
+"Neizdevās atrast digitālo nospiedumu. Pārbaudiet, vai paraksts ir pareizs, "
+"vai arī pārbaudiet lejupielādi."
 
 #: ui/signaturedlg.cpp:196
 #, kde-format
@@ -4321,7 +4325,7 @@ msgstr "Pārbaudīts"
 #, kde-format
 msgctxt "pgp signature is not verified"
 msgid "Failed"
-msgstr "Neveiksmīga"
+msgstr "Neizdevās"
 
 #: ui/signaturedlg.cpp:298
 #, kde-format
@@ -4344,7 +4348,7 @@ msgstr ""
 #: ui/signaturedlg.cpp:322
 #, kde-format
 msgid "Feature is not supported, as KGet is not compiled with QPGME support."
-msgstr "Ieslēja nav atbalstīta, jo „KGet“ nav kompilēts ar QPGME atbalstu."
+msgstr "Iespēja nav atbalstīta, jo „KGet“ nav kompilēts ar QPGME atbalstu."
 
 #. i18n: ectx: property (text), widget (QLabel, binaryLabel)
 #: ui/signaturedlg.ui:80
@@ -4421,7 +4425,7 @@ msgstr "Digitālais nospiedums:"
 #: ui/transferdetails.cpp:72
 #, kde-format
 msgid "Average speed: %1/s"
-msgstr "Vidējais ātrums: %1/sek."
+msgstr "Vidējais ātrums: %1/s"
 
 #: ui/transferdetails.cpp:77
 #, kde-format
@@ -4456,7 +4460,7 @@ msgstr "„%1“ pārsūtīšanas iestatījumi"
 #, kde-format
 msgid ""
 "Changing the destination did not work, the destination stays unmodified."
-msgstr "Galamērķa mainīšana nenostrādāja, tas paliek nemainīts."
+msgstr "Neizdevās mainīt galamērķi, tas paliek nemainīts."
 
 #: ui/transfersettingsdialog.cpp:164
 #, kde-format
@@ -4539,20 +4543,20 @@ msgstr "Lejupielāžu pārvaldnieks"
 #, kde-format
 msgctxt "hash type as in md5t, sha1 etc."
 msgid "Hash type:"
-msgstr "Jaucējkoda tips:"
+msgstr "Jaucējvērtības tips:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/verificationadddlg.ui:26
 #, kde-format
 msgctxt "hash as a hash of type md5, sha1 etc."
 msgid "Hash:"
-msgstr "Jaucējkods:"
+msgstr "Jaucējvērtība:"
 
 #. i18n: ectx: property (placeholderText), widget (KLineEdit, newHash)
 #: ui/verificationadddlg.ui:33
 #, kde-format
 msgid "Enter a hash key"
-msgstr "Ievadiet jaucējkoda atslēgu"
+msgstr "Ievadiet jaucējvērtību"
 
 #: ui/verificationdialog.cpp:38
 #, kde-format
@@ -4567,7 +4571,7 @@ msgstr "„%1“ pārsūtīšanas verifikācija"
 #: ui/verificationdialog.cpp:205
 #, kde-format
 msgid "%1 was successfully verified."
-msgstr "„%1“ ir verificēts."
+msgstr "„%1“ ir veiksmīgi verificēts."
 
 #: ui/verificationdialog.cpp:205
 #, kde-format
@@ -4584,7 +4588,7 @@ msgstr "Verificē:"
 #: ui/verificationdialog.ui:121
 #, kde-format
 msgid "Verify the finished download with the selected checksum."
-msgstr "Verificē pabeigto lejupielādi, izmantojot atlasīto kontrolsummu"
+msgstr "Verificē pabeigto lejupielādi, izmantojot atlasīto kontrolsummu."
 
 #. i18n: ectx: property (text), widget (QPushButton, verify)
 #: ui/verificationdialog.ui:124
