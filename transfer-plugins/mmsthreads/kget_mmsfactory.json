@@ -37,6 +37,7 @@
                 "Name[sv]": "Ernesto Rodriguez Ortiz",
                 "Name[tr]": "Ernesto Rodriguez Ortiz",
                 "Name[uk]": "Ernesto Rodriguez Ortiz",
+                "Name[uz]": "Ernesto Rodriguez Ortiz",
                 "Name[zh_CN]": "Ernesto Rodriguez Ortiz",
                 "Name[zh_TW]": "Ernesto Rodriguez Ortiz"
             }
@@ -77,6 +78,7 @@
         "Description[sv]": "MMS-överföringsinsticksprogram för Kget",
         "Description[tr]": "K İndir için MMS-Transfer eklentisi",
         "Description[uk]": "Додаток перенесення MMS для KGet",
+        "Description[uz]": "KGet uçun MMS-uzatiş plagini",
         "Description[zh_CN]": "KGet 的 MMS 传输插件",
         "Description[zh_TW]": "KGet 的 MMS 傳輸外掛程式",
         "EnabledByDefault": true,
@@ -142,6 +144,7 @@
         "Name[sv]": "MMS",
         "Name[tr]": "MMS",
         "Name[uk]": "MMS",
+        "Name[uz]": "MMS",
         "Name[wa]": "MMS",
         "Name[zh_CN]": "MMS",
         "Name[zh_TW]": "MMS"

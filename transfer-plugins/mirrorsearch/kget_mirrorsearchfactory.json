@@ -37,6 +37,7 @@
                 "Name[sv]": "Manolo Valdes",
                 "Name[tr]": "Manolo Valdes",
                 "Name[uk]": "Manolo Valdes",
+                "Name[uz]": "Manolo Valdes",
                 "Name[zh_CN]": "Manolo Valdes",
                 "Name[zh_TW]": "Manolo Valdes"
             }
@@ -77,6 +78,7 @@
         "Description[sv]": "Gör det möjligt för Kget att söka efter filer via spegelsöktjänster",
         "Description[tr]": "K İndir uygulamasının dosyalar için yansı arama motorlarında arayabilmesini sağlar",
         "Description[uk]": "Вмикає у KGet можливість пошуку за допомогою рушіїв пошуку дзеркал",
+        "Description[uz]": "KGet ga közgu qidiruv tizimlari orqali fayllarni qidiriş imkonini beradi",
         "Description[zh_CN]": "允许 KGet 通过镜像搜索引擎查找文件",
         "Description[zh_TW]": "允許 KGet 透過映射搜尋引擎來搜尋檔案",
         "EnabledByDefault": true,
@@ -140,6 +142,7 @@
         "Name[tr]": "Yansı Arama",
         "Name[ug]": "تەسۋىر ئىزدەش",
         "Name[uk]": "Пошук дзеркал",
+        "Name[uz]": "Közgularni qidiriş",
         "Name[wa]": "Cweraedje e muroe",
         "Name[zh_CN]": "镜像搜索",
         "Name[zh_TW]": "映射搜尋"
