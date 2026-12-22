@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:07+0000\n"
+"POT-Creation-Date: 2026-12-22 01:01+0000\n"
 "PO-Revision-Date: 2011-11-11 19:00+0530\n"
 "Last-Translator: Danishka Navin <danishka@gmail.com> \n"
 "Language-Team: Sinhala <info@hanthana.org> \n"
@@ -506,7 +506,7 @@ msgid "Keyservers:"
 msgstr "යතුරු සේවාදායක:"
 
 #: core/datasourcefactory.cpp:269 core/datasourcefactory.cpp:580
-#: core/kget.cpp:1339 transfer-plugins/metalink/metalink.cpp:193
+#: core/kget.cpp:1342 transfer-plugins/metalink/metalink.cpp:193
 #: transfer-plugins/metalink/metalinkhttp.cpp:240
 #: transfer-plugins/metalink/metalinkxml.cpp:190
 #: ui/metalinkcreator/metalinkcreator.cpp:144
@@ -628,7 +628,7 @@ msgstr "<p>පහත හුවමාරු බාගැනීම් ලැයි
 msgid "My Downloads"
 msgstr "මගේ බාගැනීම්"
 
-#: core/kget.cpp:553
+#: core/kget.cpp:556
 #, kde-format
 msgid ""
 "The file %1 already exists.\n"
@@ -637,18 +637,18 @@ msgstr ""
 "%1 ගොනුව දැනටමත් පවතී.\n"
 "මත ලියන්නද?"
 
-#: core/kget.cpp:554
+#: core/kget.cpp:557
 #, kde-format
 msgid "Overwrite existing file?"
 msgstr "දැනට තිබෙන ගොනුව මත ලියන්න ද?"
 
-#: core/kget.cpp:575 core/kget.cpp:601
+#: core/kget.cpp:578 core/kget.cpp:604
 #: ui/metalinkcreator/metalinkcreator.cpp:159
 #, kde-format
 msgid "Unable to save to: %1"
 msgstr "සුරකිය නොහැක: %1"
 
-#: core/kget.cpp:873
+#: core/kget.cpp:876
 #, kde-format
 msgid ""
 "<p>The following URL cannot be downloaded, its protocol is not supported by "
@@ -659,35 +659,35 @@ msgid_plural ""
 msgstr[0] "<p>පහත URL බාගත නොහැක, එහි නීතිමාලාව KGet මගින් සහාය නොදක්වයි:</p>"
 msgstr[1] ""
 
-#: core/kget.cpp:883
+#: core/kget.cpp:886
 #, kde-format
 msgid "Protocol unsupported"
 msgstr "නීතිමාලාව සහාය නොදක්වයි"
 
-#: core/kget.cpp:936 ui/newtransferdialog.cpp:52
+#: core/kget.cpp:939 ui/newtransferdialog.cpp:52
 #, kde-format
 msgid "New Download"
 msgstr "නව බාගැනීමක්"
 
-#: core/kget.cpp:936
+#: core/kget.cpp:939
 #, kde-format
 msgid "Enter URL:"
 msgstr "URL ඇතුළත් කරන්න:"
 
-#: core/kget.cpp:956
+#: core/kget.cpp:959
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Directory"
 msgstr ""
 
-#: core/kget.cpp:977
+#: core/kget.cpp:980
 #, fuzzy, kde-format
 #| msgid "Save As"
 msgctxt "@title:window"
 msgid "Save As"
 msgstr "ලෙස සුරකින්න"
 
-#: core/kget.cpp:989 core/urlchecker.cpp:366
+#: core/kget.cpp:992 core/urlchecker.cpp:366
 #, kde-format
 msgid ""
 "Malformed URL:\n"
@@ -696,7 +696,7 @@ msgstr ""
 "URL දෝශ සහගතයි:\n"
 "%1"
 
-#: core/kget.cpp:995 core/urlchecker.cpp:368
+#: core/kget.cpp:998 core/urlchecker.cpp:368
 #, kde-format
 msgid ""
 "Malformed URL, protocol missing:\n"
@@ -705,7 +705,7 @@ msgstr ""
 "URL දෝශයක්, නීතිමාලාව නොමැත:\n"
 "%1"
 
-#: core/kget.cpp:1006 core/urlchecker.cpp:424
+#: core/kget.cpp:1009 core/urlchecker.cpp:424
 #, kde-format
 msgid ""
 "You have already completed a download from the location: \n"
@@ -720,12 +720,12 @@ msgstr ""
 "\n"
 "නැවත බාගන්නද?"
 
-#: core/kget.cpp:1007 core/urlchecker.cpp:639
+#: core/kget.cpp:1010 core/urlchecker.cpp:639
 #, kde-format
 msgid "Download it again?"
 msgstr "එය නැවත බාගන්නද?"
 
-#: core/kget.cpp:1008 core/kget.cpp:1021 core/kget.cpp:1076
+#: core/kget.cpp:1011 core/kget.cpp:1024 core/kget.cpp:1079
 #: transfer-plugins/kio/transferKio.cpp:277
 #: transfer-plugins/metalink/metalink.cpp:116
 #: transfer-plugins/metalink/metalinkxml.cpp:113
@@ -736,13 +736,13 @@ msgctxt "@action:button"
 msgid "Download Again"
 msgstr "නැවත බාගන්න"
 
-#: core/kget.cpp:1009 core/kget.cpp:1022 core/kget.cpp:1077
+#: core/kget.cpp:1012 core/kget.cpp:1025 core/kget.cpp:1080
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip"
 msgstr ""
 
-#: core/kget.cpp:1019 core/urlchecker.cpp:426
+#: core/kget.cpp:1022 core/urlchecker.cpp:426
 #, kde-format
 msgid ""
 "You have a download in progress from the location: \n"
@@ -757,17 +757,17 @@ msgstr ""
 "\n"
 "එය මකාදමා නැවත බාගන්නද?"
 
-#: core/kget.cpp:1020 core/urlchecker.cpp:636
+#: core/kget.cpp:1023 core/urlchecker.cpp:636
 #, kde-format
 msgid "Delete it and download again?"
 msgstr "එය මකාදමා නැවත බාගන්නද?"
 
-#: core/kget.cpp:1042 core/kget.cpp:1047
+#: core/kget.cpp:1045 core/kget.cpp:1050
 #, kde-format
 msgid "Directory is not writable"
 msgstr "නාමාවලියට ලිවිය නොහැක"
 
-#: core/kget.cpp:1074
+#: core/kget.cpp:1077
 #, kde-format
 msgid ""
 "You have already downloaded that file from another location.\n"
@@ -778,40 +778,40 @@ msgstr ""
 "\n"
 "එය මකාදමා බාගන්නද?"
 
-#: core/kget.cpp:1075 core/urlchecker.cpp:648
+#: core/kget.cpp:1078 core/urlchecker.cpp:648
 #, kde-format
 msgid "File already downloaded. Download anyway?"
 msgstr "ගොනුව දැනටමත් බාගෙන ඇත. කෙසේ හෝ බාගන්නද?"
 
-#: core/kget.cpp:1086
+#: core/kget.cpp:1089
 #, kde-format
 msgid "You are already downloading the same file"
 msgstr "ඔබ මෙම ගොනුවම බාගනිමින් පවතී"
 
-#: core/kget.cpp:1092 core/kget.cpp:1094 core/urlchecker.cpp:651
+#: core/kget.cpp:1095 core/kget.cpp:1097 core/urlchecker.cpp:651
 #: core/urlchecker.cpp:733 transfer-plugins/metalink/abstractmetalink.cpp:477
 #: transfer-plugins/metalink/metalink.cpp:662
 #, kde-format
 msgid "File already exists"
 msgstr "ගොනුව දැනටමත් පවතී"
 
-#: core/kget.cpp:1180
+#: core/kget.cpp:1183
 #, kde-format
 msgid "Internet connection established, resuming transfers."
 msgstr "අන්තර්ජාල සබඳතාව ඇතිවිය, හුවමාරු අරඹමින්"
 
-#: core/kget.cpp:1183
+#: core/kget.cpp:1186
 #, kde-format
 msgid "No internet connection, stopping transfers."
 msgstr "අන්තර්ජාල සබඳතාවක් නැත, හුවමාරු නවතමින්."
 
-#: core/kget.cpp:1195
+#: core/kget.cpp:1198
 #, fuzzy, kde-format
 #| msgid "Plugin loader could not load the plugin: %1."
 msgid "Plugin loader could not load the plugin %1: %2."
 msgstr "ප්ලගින පූරකයට ප්ලගිනය පූරණය කල නොහැකි විය: %1"
 
-#: core/kget.cpp:1206
+#: core/kget.cpp:1209
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -822,7 +822,7 @@ msgstr ""
 "\n"
 "එය බහලුමකි."
 
-#: core/kget.cpp:1215
+#: core/kget.cpp:1218
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -833,7 +833,7 @@ msgstr ""
 "\n"
 "එය දේශීය ගොනුවක් නොවේ."
 
-#: core/kget.cpp:1327
+#: core/kget.cpp:1330
 #, fuzzy, kde-format
 #| msgid ""
 #| "<p>The following file has finished downloading:</p><p style=\"font-size: "
@@ -843,12 +843,12 @@ msgid ""
 "small;\">%1</p>"
 msgstr "<p>පහත ගොනුව බාගැනීම අවසන්:</p><p style=\"font-size: small;\">\\%1</p>"
 
-#: core/kget.cpp:1329
+#: core/kget.cpp:1332
 #, kde-format
 msgid "Download completed"
 msgstr "බාගැනීම සම්පූර්ණයි"
 
-#: core/kget.cpp:1333
+#: core/kget.cpp:1336
 #, fuzzy, kde-format
 #| msgid ""
 #| "<p>The following transfer has been started:</p><p style=\"font-size: "
@@ -858,12 +858,12 @@ msgid ""
 "\">%1</p>"
 msgstr "<p>පහත හුවමාරු ඇරඹිනි:</p><p style=\"font-size: small;\">\\%1</p>"
 
-#: core/kget.cpp:1335
+#: core/kget.cpp:1338
 #, kde-format
 msgid "Download started"
 msgstr "බාගැනීම ඇරඹිනි"
 
-#: core/kget.cpp:1340
+#: core/kget.cpp:1343
 #, fuzzy, kde-format
 #| msgid ""
 #| "<p>There has been an error in the following transfer:</p><p style=\"font-"
@@ -877,68 +877,68 @@ msgstr ""
 "<p>පහත හුවමාරු වල දෝශයක් පැවතිනි:</p><p style=\"font-size: small;\">\\%1</"
 "p><p>දෝශ පණිවුඩය වනුයේ:</p><p style=\"font-size: small;\">\\%2</p>"
 
-#: core/kget.cpp:1348
+#: core/kget.cpp:1351
 #, fuzzy, kde-format
 #| msgid "Resolve"
 msgctxt "@action:button"
 msgid "Resolve"
 msgstr "විසඳන්න"
 
-#: core/kget.cpp:1398
+#: core/kget.cpp:1401
 #, kde-format
 msgid "KGet is now closing, as all downloads have completed."
 msgstr "සියළු බාගැනීම් සම්පූර්ණ බැවින් KGet දැන් වසාදැමේ."
 
-#: core/kget.cpp:1405
+#: core/kget.cpp:1408
 #, kde-format
 msgid "The computer will now turn off, as all downloads have completed."
 msgstr "සියළු බාගැනීම් සම්පූර්ණ බැවින් පරිගණකය දැන් වසාදැමේ."
 
-#: core/kget.cpp:1407
+#: core/kget.cpp:1410
 #, kde-format
 msgctxt "Shutting down computer"
 msgid "Shutdown"
 msgstr "වසාදමන්න"
 
-#: core/kget.cpp:1412
+#: core/kget.cpp:1415
 #, kde-format
 msgid "The computer will now suspend to disk, as all downloads have completed."
 msgstr "සියළු බාගැනීම් සම්පූර්ණ බැවින් පරිගණකය තැටිය වෙත නවතාදමේ."
 
-#: core/kget.cpp:1414
+#: core/kget.cpp:1417
 #, kde-format
 msgctxt "Hibernating computer"
 msgid "Hibernating"
 msgstr "ශිශිරතරණය කරමින්"
 
-#: core/kget.cpp:1419
+#: core/kget.cpp:1422
 #, kde-format
 msgid "The computer will now suspend to RAM, as all downloads have completed."
 msgstr "සියළු බාගැනීම් සම්පූර්ණ බැවින් පරිගණකය මතකය වෙත නවතාදමේ."
 
-#: core/kget.cpp:1421
+#: core/kget.cpp:1424
 #, kde-format
 msgctxt "Suspending computer"
 msgid "Suspending"
 msgstr "නවතමින්"
 
-#: core/kget.cpp:1429
+#: core/kget.cpp:1432
 #, kde-format
 msgctxt "abort the proposed action"
 msgid "Abort"
 msgstr "පිටවෙන්න"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "<p>All transfers have been finished.</p>"
 msgstr "<p>සියළු හුවමාරු අවසන් විය.</p>"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "Downloads completed"
 msgstr "බාගැනීම සම්පූර්ණයි"
 
-#: core/kget.h:361 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:506
+#: core/kget.h:370 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:507
 #: ui/tray.cpp:44
 #, kde-format
 msgid "KGet"
@@ -1809,7 +1809,7 @@ msgstr "බාගැනීම අවසානයේ ක්‍රියාව"
 msgid "No Action"
 msgstr "ක්‍රියාවක් නොමැත"
 
-#: mainwindow.cpp:422
+#: mainwindow.cpp:423
 #, kde-format
 msgid ""
 "This is the first time you have run KGet.\n"
@@ -1818,40 +1818,40 @@ msgstr ""
 "මෙය ඔබ KGet ක්‍රියාත්මක කරන පලමු අවස්ථාවයි.\n"
 "ඔබ KGet Konqueror හි බාගැනීම් පාලක ලෙස සක්‍රීය කිරීමට කැමතිද?"
 
-#: mainwindow.cpp:424
+#: mainwindow.cpp:425
 #, kde-format
 msgid "Konqueror Integration"
 msgstr "Konqueror තිළැලීම"
 
-#: mainwindow.cpp:425
+#: mainwindow.cpp:426
 #, kde-format
 msgid "Enable"
 msgstr "සක්‍රීය කරන්න"
 
-#: mainwindow.cpp:426
+#: mainwindow.cpp:427
 #, kde-format
 msgid "Do Not Enable"
 msgstr "සක්‍රීය නොකරන්න"
 
-#: mainwindow.cpp:487
+#: mainwindow.cpp:488
 #, fuzzy, kde-format
 #| msgid "Open File"
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "ගොනුව විවෘත"
 
-#: mainwindow.cpp:489
+#: mainwindow.cpp:490
 #, kde-format
 msgid "All Openable Files"
 msgstr "විවෘත කල හැකි සියළු ගොනු"
 
-#: mainwindow.cpp:504
+#: mainwindow.cpp:505
 #, kde-format
 msgctxt "window title including overall download progress in percent"
 msgid "KGet - %1%"
 msgstr "KGet - %1%"
 
-#: mainwindow.cpp:552
+#: mainwindow.cpp:553
 #, kde-format
 msgid ""
 "Some transfers are still running.\n"
@@ -1860,51 +1860,51 @@ msgstr ""
 "ඇතැම් හුවමාරු දැනටමත් ක්‍රියාත්මකව පවතී.\n"
 "ඔබට KGet වසාදැමීමට ඇවැසි බව විශ්වාසද?"
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:555
 #, kde-format
 msgid "Confirm Quit"
 msgstr "පිටවීම තහවුරු කරන්න"
 
-#: mainwindow.cpp:582
+#: mainwindow.cpp:583
 #, fuzzy, kde-format
 #| msgid "Export Transfers"
 msgctxt "@title:window"
 msgid "Export Transfers"
 msgstr "හුවමාරු නිර්යාත කරන්න"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "KGet Transfer List"
 msgstr "KGet හුවමාරු ලැයිස්තුව"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "Text File"
 msgstr "පෙළ ගොනුව"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Enter Group Name"
 msgstr "කණ්ඩායම් නම ඇතුළත් කරන්න"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Group name:"
 msgstr "කණ්ඩායම් නම:"
 
-#: mainwindow.cpp:697
+#: mainwindow.cpp:698
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer?"
 msgid_plural "Are you sure you want to delete the selected transfers?"
 msgstr[0] "ඔබට තෝරාගත් හුවමාරුව මකාදැමීමට ඇවැසි බව විශ්වාසද?"
 msgstr[1] "ඔබට තෝරාගත් හුවමාරු මකාදැමීමට අවශ්‍යද?"
 
-#: mainwindow.cpp:700 mainwindow.cpp:731
+#: mainwindow.cpp:701 mainwindow.cpp:732
 #, kde-format
 msgid "Confirm transfer delete"
 msgstr "හුවමාරු මැකීම තහවුරු කරන්න"
 
-#: mainwindow.cpp:728
+#: mainwindow.cpp:729
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer including files?"
 msgid_plural ""
@@ -1912,7 +1912,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: mainwindow.cpp:1062
+#: mainwindow.cpp:1063
 #, kde-format
 msgid ""
 "KGet has been temporarily disabled as download manager for Konqueror. If you "
@@ -1920,17 +1920,17 @@ msgid ""
 "download manager for Konqueror\"."
 msgstr ""
 
-#: mainwindow.cpp:1178 ui/droptarget.cpp:214
+#: mainwindow.cpp:1179 ui/droptarget.cpp:214
 #, kde-format
 msgid "The dropped file is a KGet Transfer List"
 msgstr "මඟහැරුනු ගොනුව KGet හුවමාරු ලැයිස්තුවකි"
 
-#: mainwindow.cpp:1180 ui/droptarget.cpp:216
+#: mainwindow.cpp:1181 ui/droptarget.cpp:216
 #, kde-format
 msgid "&Download"
 msgstr "බාගන්න (&D)"
 
-#: mainwindow.cpp:1181 ui/droptarget.cpp:217
+#: mainwindow.cpp:1182 ui/droptarget.cpp:217
 #, kde-format
 msgid "&Load transfer list"
 msgstr "හුවමාරු ලැයිස්තුව පූර්ණය කරන්න (&L)"

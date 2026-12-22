@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kget\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:07+0000\n"
+"POT-Creation-Date: 2026-12-22 01:01+0000\n"
 "PO-Revision-Date: 2025-08-02 20:58+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -516,7 +516,7 @@ msgid "Keyservers:"
 msgstr "שרתי מפתחות:"
 
 #: core/datasourcefactory.cpp:269 core/datasourcefactory.cpp:580
-#: core/kget.cpp:1339 transfer-plugins/metalink/metalink.cpp:193
+#: core/kget.cpp:1342 transfer-plugins/metalink/metalink.cpp:193
 #: transfer-plugins/metalink/metalinkhttp.cpp:240
 #: transfer-plugins/metalink/metalinkxml.cpp:190
 #: ui/metalinkcreator/metalinkcreator.cpp:144
@@ -634,7 +634,7 @@ msgstr "<p>ההעברות הבאות נוספו לרשימת ההורדות:</p>
 msgid "My Downloads"
 msgstr "ההורדות שלי"
 
-#: core/kget.cpp:553
+#: core/kget.cpp:556
 #, kde-format
 msgid ""
 "The file %1 already exists.\n"
@@ -643,18 +643,18 @@ msgstr ""
 "הקובץ %1 כבר קיים.\n"
 "לכתוב עליו?"
 
-#: core/kget.cpp:554
+#: core/kget.cpp:557
 #, kde-format
 msgid "Overwrite existing file?"
 msgstr "לדרוס את הקובץ הקיים?"
 
-#: core/kget.cpp:575 core/kget.cpp:601
+#: core/kget.cpp:578 core/kget.cpp:604
 #: ui/metalinkcreator/metalinkcreator.cpp:159
 #, kde-format
 msgid "Unable to save to: %1"
 msgstr "לא ניתן לשמור אל: %1"
 
-#: core/kget.cpp:873
+#: core/kget.cpp:876
 #, kde-format
 msgid ""
 "<p>The following URL cannot be downloaded, its protocol is not supported by "
@@ -671,34 +671,34 @@ msgstr[2] ""
 msgstr[3] ""
 "<p>אי אפשר להוריד מהכתובות הבאות, הפרוטוקולים שלהן לא נתמכים על ידי KGet:</p>"
 
-#: core/kget.cpp:883
+#: core/kget.cpp:886
 #, kde-format
 msgid "Protocol unsupported"
 msgstr "אין תמיכה בפרוטוקול"
 
-#: core/kget.cpp:936 ui/newtransferdialog.cpp:52
+#: core/kget.cpp:939 ui/newtransferdialog.cpp:52
 #, kde-format
 msgid "New Download"
 msgstr "הורדה חדשה"
 
-#: core/kget.cpp:936
+#: core/kget.cpp:939
 #, kde-format
 msgid "Enter URL:"
 msgstr "נא למלא כתובת:"
 
-#: core/kget.cpp:956
+#: core/kget.cpp:959
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Directory"
 msgstr "בחירת תיקייה"
 
-#: core/kget.cpp:977
+#: core/kget.cpp:980
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
 msgstr "שמירה בשם"
 
-#: core/kget.cpp:989 core/urlchecker.cpp:366
+#: core/kget.cpp:992 core/urlchecker.cpp:366
 #, kde-format
 msgid ""
 "Malformed URL:\n"
@@ -707,7 +707,7 @@ msgstr ""
 "כתובת שגויה:\n"
 "%1"
 
-#: core/kget.cpp:995 core/urlchecker.cpp:368
+#: core/kget.cpp:998 core/urlchecker.cpp:368
 #, kde-format
 msgid ""
 "Malformed URL, protocol missing:\n"
@@ -716,7 +716,7 @@ msgstr ""
 "כתובת פגומה, חסר פרוטוקול:\n"
 "%1"
 
-#: core/kget.cpp:1006 core/urlchecker.cpp:424
+#: core/kget.cpp:1009 core/urlchecker.cpp:424
 #, kde-format
 msgid ""
 "You have already completed a download from the location: \n"
@@ -731,12 +731,12 @@ msgstr ""
 "\n"
 "להוריד שוב?"
 
-#: core/kget.cpp:1007 core/urlchecker.cpp:639
+#: core/kget.cpp:1010 core/urlchecker.cpp:639
 #, kde-format
 msgid "Download it again?"
 msgstr "להוריד שוב?"
 
-#: core/kget.cpp:1008 core/kget.cpp:1021 core/kget.cpp:1076
+#: core/kget.cpp:1011 core/kget.cpp:1024 core/kget.cpp:1079
 #: transfer-plugins/kio/transferKio.cpp:277
 #: transfer-plugins/metalink/metalink.cpp:116
 #: transfer-plugins/metalink/metalinkxml.cpp:113
@@ -746,13 +746,13 @@ msgctxt "@action:button"
 msgid "Download Again"
 msgstr "להוריד שוב"
 
-#: core/kget.cpp:1009 core/kget.cpp:1022 core/kget.cpp:1077
+#: core/kget.cpp:1012 core/kget.cpp:1025 core/kget.cpp:1080
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip"
 msgstr "דילוג"
 
-#: core/kget.cpp:1019 core/urlchecker.cpp:426
+#: core/kget.cpp:1022 core/urlchecker.cpp:426
 #, kde-format
 msgid ""
 "You have a download in progress from the location: \n"
@@ -767,17 +767,17 @@ msgstr ""
 "\n"
 "למחוק אותה ולהוריד שוב?"
 
-#: core/kget.cpp:1020 core/urlchecker.cpp:636
+#: core/kget.cpp:1023 core/urlchecker.cpp:636
 #, kde-format
 msgid "Delete it and download again?"
 msgstr "למחוק אותו ולהוריד שוב?"
 
-#: core/kget.cpp:1042 core/kget.cpp:1047
+#: core/kget.cpp:1045 core/kget.cpp:1050
 #, kde-format
 msgid "Directory is not writable"
 msgstr "התיקייה לא זמינה לכתיבה"
 
-#: core/kget.cpp:1074
+#: core/kget.cpp:1077
 #, kde-format
 msgid ""
 "You have already downloaded that file from another location.\n"
@@ -788,39 +788,39 @@ msgstr ""
 "\n"
 "להוריד ולמחוק את הקודם?"
 
-#: core/kget.cpp:1075 core/urlchecker.cpp:648
+#: core/kget.cpp:1078 core/urlchecker.cpp:648
 #, kde-format
 msgid "File already downloaded. Download anyway?"
 msgstr "הקובץ כבר ירד. להוריד בכל מקרה?"
 
-#: core/kget.cpp:1086
+#: core/kget.cpp:1089
 #, kde-format
 msgid "You are already downloading the same file"
 msgstr "הקובץ הזה כבר יורד"
 
-#: core/kget.cpp:1092 core/kget.cpp:1094 core/urlchecker.cpp:651
+#: core/kget.cpp:1095 core/kget.cpp:1097 core/urlchecker.cpp:651
 #: core/urlchecker.cpp:733 transfer-plugins/metalink/abstractmetalink.cpp:477
 #: transfer-plugins/metalink/metalink.cpp:662
 #, kde-format
 msgid "File already exists"
 msgstr "הקובץ כבר קיים"
 
-#: core/kget.cpp:1180
+#: core/kget.cpp:1183
 #, kde-format
 msgid "Internet connection established, resuming transfers."
 msgstr "יש חיבור לאינטרנט, ההעברות מתחדשות."
 
-#: core/kget.cpp:1183
+#: core/kget.cpp:1186
 #, kde-format
 msgid "No internet connection, stopping transfers."
 msgstr "אין חיבור לאינטרנט, ההעברות נעצרות."
 
-#: core/kget.cpp:1195
+#: core/kget.cpp:1198
 #, kde-format
 msgid "Plugin loader could not load the plugin %1: %2."
 msgstr "טוען התוספים לא מצליח לטעון את התוסף %1: %2"
 
-#: core/kget.cpp:1206
+#: core/kget.cpp:1209
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -831,7 +831,7 @@ msgstr ""
 "%1\n"
 "כיוון שזו תיקייה."
 
-#: core/kget.cpp:1215
+#: core/kget.cpp:1218
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -842,31 +842,31 @@ msgstr ""
 "%1\n"
 "כיוון שזה לא קובץ מקומי."
 
-#: core/kget.cpp:1327
+#: core/kget.cpp:1330
 #, kde-format
 msgid ""
 "<p>The following file has finished downloading:</p><p style=\"font-size: "
 "small;\">%1</p>"
 msgstr "<p>הורדת הקובץ הבא הסתיימה:</p><p style=\"font-size: small;\">%1</p>"
 
-#: core/kget.cpp:1329
+#: core/kget.cpp:1332
 #, kde-format
 msgid "Download completed"
 msgstr "ההורדה הושלמה"
 
-#: core/kget.cpp:1333
+#: core/kget.cpp:1336
 #, kde-format
 msgid ""
 "<p>The following transfer has been started:</p><p style=\"font-size: small;"
 "\">%1</p>"
 msgstr "<p>ההעברה הבאה החלה:</p><p style=\"font-size: small;\">%1</p>"
 
-#: core/kget.cpp:1335
+#: core/kget.cpp:1338
 #, kde-format
 msgid "Download started"
 msgstr "ההורדה התחילה"
 
-#: core/kget.cpp:1340
+#: core/kget.cpp:1343
 #, kde-format
 msgid ""
 "<p>There has been an error in the following transfer:</p><p style=\"font-"
@@ -876,67 +876,67 @@ msgstr ""
 "<p>היתה שגיאה בהעברה הבאה:</p><p style=\"font-size: small;\">%1</p><p>הודעת "
 "השגיאה היא:</p><p style=\"font-size: small;\">%2</p>"
 
-#: core/kget.cpp:1348
+#: core/kget.cpp:1351
 #, kde-format
 msgctxt "@action:button"
 msgid "Resolve"
 msgstr "פתרון"
 
-#: core/kget.cpp:1398
+#: core/kget.cpp:1401
 #, kde-format
 msgid "KGet is now closing, as all downloads have completed."
 msgstr "KGet ייסגר כעת כיוון שכל ההורדות הושלמו."
 
-#: core/kget.cpp:1405
+#: core/kget.cpp:1408
 #, kde-format
 msgid "The computer will now turn off, as all downloads have completed."
 msgstr "המחשב יכבה כעת, כל ההורדות הושלמו"
 
-#: core/kget.cpp:1407
+#: core/kget.cpp:1410
 #, kde-format
 msgctxt "Shutting down computer"
 msgid "Shutdown"
 msgstr "כיבוי"
 
-#: core/kget.cpp:1412
+#: core/kget.cpp:1415
 #, kde-format
 msgid "The computer will now suspend to disk, as all downloads have completed."
 msgstr "המחשב יושהה לכונן כיוון שכל ההורדות הושלמו."
 
-#: core/kget.cpp:1414
+#: core/kget.cpp:1417
 #, kde-format
 msgctxt "Hibernating computer"
 msgid "Hibernating"
 msgstr "נרדם"
 
-#: core/kget.cpp:1419
+#: core/kget.cpp:1422
 #, kde-format
 msgid "The computer will now suspend to RAM, as all downloads have completed."
 msgstr "המחשב יושהה לזיכרון (RAM) כיוון שכל ההורדות הושלמו."
 
-#: core/kget.cpp:1421
+#: core/kget.cpp:1424
 #, kde-format
 msgctxt "Suspending computer"
 msgid "Suspending"
 msgstr "במעבר להשהייה"
 
-#: core/kget.cpp:1429
+#: core/kget.cpp:1432
 #, kde-format
 msgctxt "abort the proposed action"
 msgid "Abort"
 msgstr "ביטול"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "<p>All transfers have been finished.</p>"
 msgstr "<p>כל ההעברות הסתיימו.</p>"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "Downloads completed"
 msgstr "הורדות הושלמו"
 
-#: core/kget.h:361 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:506
+#: core/kget.h:370 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:507
 #: ui/tray.cpp:44
 #, kde-format
 msgid "KGet"
@@ -1806,7 +1806,7 @@ msgstr "פעולה לאחר סיום הורדות"
 msgid "No Action"
 msgstr "ללא פעולה"
 
-#: mainwindow.cpp:422
+#: mainwindow.cpp:423
 #, kde-format
 msgid ""
 "This is the first time you have run KGet.\n"
@@ -1815,39 +1815,39 @@ msgstr ""
 "זאת ההפעלה הראשונה של KGet.\n"
 "להגדיר את KGet כמנהל ההורדות של Konqueror?"
 
-#: mainwindow.cpp:424
+#: mainwindow.cpp:425
 #, kde-format
 msgid "Konqueror Integration"
 msgstr "שילוב מול Konqueror"
 
-#: mainwindow.cpp:425
+#: mainwindow.cpp:426
 #, kde-format
 msgid "Enable"
 msgstr "להפעיל"
 
-#: mainwindow.cpp:426
+#: mainwindow.cpp:427
 #, kde-format
 msgid "Do Not Enable"
 msgstr "לא להפעיל"
 
-#: mainwindow.cpp:487
+#: mainwindow.cpp:488
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "פתיחת קובץ"
 
-#: mainwindow.cpp:489
+#: mainwindow.cpp:490
 #, kde-format
 msgid "All Openable Files"
 msgstr "כל הקבצים שניתן לפתוח"
 
-#: mainwindow.cpp:504
+#: mainwindow.cpp:505
 #, kde-format
 msgctxt "window title including overall download progress in percent"
 msgid "KGet - %1%"
 msgstr "KGet - %1%"
 
-#: mainwindow.cpp:552
+#: mainwindow.cpp:553
 #, kde-format
 msgid ""
 "Some transfers are still running.\n"
@@ -1856,38 +1856,38 @@ msgstr ""
 "חלק מההעברות עדיין פעילות.\n"
 "לסגור את KGet?"
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:555
 #, kde-format
 msgid "Confirm Quit"
 msgstr "אישור יציאה"
 
-#: mainwindow.cpp:582
+#: mainwindow.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Transfers"
 msgstr "ייצוא העברות"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "KGet Transfer List"
 msgstr "רשימת העברות KGet"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "Text File"
 msgstr "קובץ טקסט"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Enter Group Name"
 msgstr "נא למלא שם קבוצה"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Group name:"
 msgstr "שם הקבוצה:"
 
-#: mainwindow.cpp:697
+#: mainwindow.cpp:698
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer?"
 msgid_plural "Are you sure you want to delete the selected transfers?"
@@ -1896,12 +1896,12 @@ msgstr[1] "למחוק את ההעברות הנבחרות?"
 msgstr[2] "למחוק את ההעברות הנבחרות?"
 msgstr[3] "למחוק את ההעברות הנבחרות?"
 
-#: mainwindow.cpp:700 mainwindow.cpp:731
+#: mainwindow.cpp:701 mainwindow.cpp:732
 #, kde-format
 msgid "Confirm transfer delete"
 msgstr "אישור מחיקת העברה"
 
-#: mainwindow.cpp:728
+#: mainwindow.cpp:729
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer including files?"
 msgid_plural ""
@@ -1911,7 +1911,7 @@ msgstr[1] "למחוק את ההעברות הנבחרות על קבציהן?"
 msgstr[2] "למחוק את ההעברות הנבחרות על קבציהן?"
 msgstr[3] "למחוק את ההעברות הנבחרות על קבציהן?"
 
-#: mainwindow.cpp:1062
+#: mainwindow.cpp:1063
 #, kde-format
 msgid ""
 "KGet has been temporarily disabled as download manager for Konqueror. If you "
@@ -1921,17 +1921,17 @@ msgstr ""
 "KGet הושבת זמנית כמנהל ההורדה של Konqueror. כדי להשבית אותו לצמיתות, יש לגשת "
 "אל הגדרות -> מתקדם ולהשבית את „להשתמש כמנהל ההורדות של Konqueror”."
 
-#: mainwindow.cpp:1178 ui/droptarget.cpp:214
+#: mainwindow.cpp:1179 ui/droptarget.cpp:214
 #, kde-format
 msgid "The dropped file is a KGet Transfer List"
 msgstr "הקובץ שנגרר הוא רשימת העברות של KGet"
 
-#: mainwindow.cpp:1180 ui/droptarget.cpp:216
+#: mainwindow.cpp:1181 ui/droptarget.cpp:216
 #, kde-format
 msgid "&Download"
 msgstr "הו&רדה"
 
-#: mainwindow.cpp:1181 ui/droptarget.cpp:217
+#: mainwindow.cpp:1182 ui/droptarget.cpp:217
 #, kde-format
 msgid "&Load transfer list"
 msgstr "&טעינת רשימת העברות"

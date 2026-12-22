@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kget\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:07+0000\n"
+"POT-Creation-Date: 2026-12-22 01:01+0000\n"
 "PO-Revision-Date: 2024-08-21 00:34+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -503,7 +503,7 @@ msgid "Keyservers:"
 msgstr "키 서버:"
 
 #: core/datasourcefactory.cpp:269 core/datasourcefactory.cpp:580
-#: core/kget.cpp:1339 transfer-plugins/metalink/metalink.cpp:193
+#: core/kget.cpp:1342 transfer-plugins/metalink/metalink.cpp:193
 #: transfer-plugins/metalink/metalinkhttp.cpp:240
 #: transfer-plugins/metalink/metalinkxml.cpp:190
 #: ui/metalinkcreator/metalinkcreator.cpp:144
@@ -622,7 +622,7 @@ msgstr "<p>다운로드 목록에 다음 전송 항목을 추가했습니다:</p
 msgid "My Downloads"
 msgstr "내 다운로드"
 
-#: core/kget.cpp:553
+#: core/kget.cpp:556
 #, kde-format
 msgid ""
 "The file %1 already exists.\n"
@@ -631,18 +631,18 @@ msgstr ""
 "%1 파일이 이미 존재합니다.\n"
 "덮어쓰시겠습니까?"
 
-#: core/kget.cpp:554
+#: core/kget.cpp:557
 #, kde-format
 msgid "Overwrite existing file?"
 msgstr "존재하는 파일을 덮어쓰시겠습니까?"
 
-#: core/kget.cpp:575 core/kget.cpp:601
+#: core/kget.cpp:578 core/kget.cpp:604
 #: ui/metalinkcreator/metalinkcreator.cpp:159
 #, kde-format
 msgid "Unable to save to: %1"
 msgstr "다음에 저장할 수 없음: %1"
 
-#: core/kget.cpp:873
+#: core/kget.cpp:876
 #, kde-format
 msgid ""
 "<p>The following URL cannot be downloaded, its protocol is not supported by "
@@ -653,34 +653,34 @@ msgid_plural ""
 msgstr[0] ""
 "<p>KGet에서 프로토콜을 지원하지 않아서 다음 URL을 다운로드할 수 없습니다:</p>"
 
-#: core/kget.cpp:883
+#: core/kget.cpp:886
 #, kde-format
 msgid "Protocol unsupported"
 msgstr "프로토콜 지원하지 않음"
 
-#: core/kget.cpp:936 ui/newtransferdialog.cpp:52
+#: core/kget.cpp:939 ui/newtransferdialog.cpp:52
 #, kde-format
 msgid "New Download"
 msgstr "새 다운로드"
 
-#: core/kget.cpp:936
+#: core/kget.cpp:939
 #, kde-format
 msgid "Enter URL:"
 msgstr "URL 입력:"
 
-#: core/kget.cpp:956
+#: core/kget.cpp:959
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Directory"
 msgstr "디렉터리 선택"
 
-#: core/kget.cpp:977
+#: core/kget.cpp:980
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
 msgstr "다른 이름으로 저장"
 
-#: core/kget.cpp:989 core/urlchecker.cpp:366
+#: core/kget.cpp:992 core/urlchecker.cpp:366
 #, kde-format
 msgid ""
 "Malformed URL:\n"
@@ -689,7 +689,7 @@ msgstr ""
 "잘못된 URL:\n"
 "%1"
 
-#: core/kget.cpp:995 core/urlchecker.cpp:368
+#: core/kget.cpp:998 core/urlchecker.cpp:368
 #, kde-format
 msgid ""
 "Malformed URL, protocol missing:\n"
@@ -698,7 +698,7 @@ msgstr ""
 "잘못된 URL, 프로토콜 없음:\n"
 "%1"
 
-#: core/kget.cpp:1006 core/urlchecker.cpp:424
+#: core/kget.cpp:1009 core/urlchecker.cpp:424
 #, kde-format
 msgid ""
 "You have already completed a download from the location: \n"
@@ -713,12 +713,12 @@ msgstr ""
 "\n"
 "다시 다운로드하시겠습니까?"
 
-#: core/kget.cpp:1007 core/urlchecker.cpp:639
+#: core/kget.cpp:1010 core/urlchecker.cpp:639
 #, kde-format
 msgid "Download it again?"
 msgstr "다시 다운로드하시겠습니까?"
 
-#: core/kget.cpp:1008 core/kget.cpp:1021 core/kget.cpp:1076
+#: core/kget.cpp:1011 core/kget.cpp:1024 core/kget.cpp:1079
 #: transfer-plugins/kio/transferKio.cpp:277
 #: transfer-plugins/metalink/metalink.cpp:116
 #: transfer-plugins/metalink/metalinkxml.cpp:113
@@ -728,13 +728,13 @@ msgctxt "@action:button"
 msgid "Download Again"
 msgstr "다시 다운로드"
 
-#: core/kget.cpp:1009 core/kget.cpp:1022 core/kget.cpp:1077
+#: core/kget.cpp:1012 core/kget.cpp:1025 core/kget.cpp:1080
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip"
 msgstr "건너뛰기"
 
-#: core/kget.cpp:1019 core/urlchecker.cpp:426
+#: core/kget.cpp:1022 core/urlchecker.cpp:426
 #, kde-format
 msgid ""
 "You have a download in progress from the location: \n"
@@ -749,17 +749,17 @@ msgstr ""
 "\n"
 "삭제한 후 다시 다운로드하시겠습니까?"
 
-#: core/kget.cpp:1020 core/urlchecker.cpp:636
+#: core/kget.cpp:1023 core/urlchecker.cpp:636
 #, kde-format
 msgid "Delete it and download again?"
 msgstr "삭제한 후 다시 다운로드하시겠습니까?"
 
-#: core/kget.cpp:1042 core/kget.cpp:1047
+#: core/kget.cpp:1045 core/kget.cpp:1050
 #, kde-format
 msgid "Directory is not writable"
 msgstr "디렉터리에 쓸 수 없습니다"
 
-#: core/kget.cpp:1074
+#: core/kget.cpp:1077
 #, kde-format
 msgid ""
 "You have already downloaded that file from another location.\n"
@@ -770,39 +770,39 @@ msgstr ""
 "\n"
 "이전 파일을 삭제하고 다운로드하시겠습니까?"
 
-#: core/kget.cpp:1075 core/urlchecker.cpp:648
+#: core/kget.cpp:1078 core/urlchecker.cpp:648
 #, kde-format
 msgid "File already downloaded. Download anyway?"
 msgstr "파일이 이미 다운로드되었습니다. 그래도 다운로드하시겠습니까?"
 
-#: core/kget.cpp:1086
+#: core/kget.cpp:1089
 #, kde-format
 msgid "You are already downloading the same file"
 msgstr "같은 파일을 이미 다운로드하고 있음"
 
-#: core/kget.cpp:1092 core/kget.cpp:1094 core/urlchecker.cpp:651
+#: core/kget.cpp:1095 core/kget.cpp:1097 core/urlchecker.cpp:651
 #: core/urlchecker.cpp:733 transfer-plugins/metalink/abstractmetalink.cpp:477
 #: transfer-plugins/metalink/metalink.cpp:662
 #, kde-format
 msgid "File already exists"
 msgstr "파일이 이미 존재함"
 
-#: core/kget.cpp:1180
+#: core/kget.cpp:1183
 #, kde-format
 msgid "Internet connection established, resuming transfers."
 msgstr "인터넷에 연결되어 전송을 다시 시작합니다."
 
-#: core/kget.cpp:1183
+#: core/kget.cpp:1186
 #, kde-format
 msgid "No internet connection, stopping transfers."
 msgstr "인터넷 연결이 끊겨서 전송을 중단합니다."
 
-#: core/kget.cpp:1195
+#: core/kget.cpp:1198
 #, kde-format
 msgid "Plugin loader could not load the plugin %1: %2."
 msgstr "플러그인 로더에서 %1 플러그인을 불러올 수 없음: %2."
 
-#: core/kget.cpp:1206
+#: core/kget.cpp:1209
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -813,7 +813,7 @@ msgstr ""
 "이(가) 디렉터리이기 때문에\n"
 "삭제하지 않습니다."
 
-#: core/kget.cpp:1215
+#: core/kget.cpp:1218
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -824,7 +824,7 @@ msgstr ""
 "이(가) 로컬 파일이 아니기 때문에\n"
 "삭제하지 않습니다."
 
-#: core/kget.cpp:1327
+#: core/kget.cpp:1330
 #, kde-format
 msgid ""
 "<p>The following file has finished downloading:</p><p style=\"font-size: "
@@ -832,24 +832,24 @@ msgid ""
 msgstr ""
 "<p>다음 파일을 다운로드했습니다:</p><p style=\"font-size: small;\">%1</p>"
 
-#: core/kget.cpp:1329
+#: core/kget.cpp:1332
 #, kde-format
 msgid "Download completed"
 msgstr "다운로드 완료됨"
 
-#: core/kget.cpp:1333
+#: core/kget.cpp:1336
 #, kde-format
 msgid ""
 "<p>The following transfer has been started:</p><p style=\"font-size: small;"
 "\">%1</p>"
 msgstr "<p>다음 전송을 시작했습니다:</p><p style=\"font-size: small;\">%1</p>"
 
-#: core/kget.cpp:1335
+#: core/kget.cpp:1338
 #, kde-format
 msgid "Download started"
 msgstr "다운로드 시작됨"
 
-#: core/kget.cpp:1340
+#: core/kget.cpp:1343
 #, kde-format
 msgid ""
 "<p>There has been an error in the following transfer:</p><p style=\"font-"
@@ -859,68 +859,68 @@ msgstr ""
 "<p>다음 전송에서 오류가 발생했습니다:</p><p style=\"font-size: small;\">%1</"
 "p><p>오류 메시지:</p><p style=\"font-size: small;\">%2</p>"
 
-#: core/kget.cpp:1348
+#: core/kget.cpp:1351
 #, kde-format
 msgctxt "@action:button"
 msgid "Resolve"
 msgstr "해결"
 
-#: core/kget.cpp:1398
+#: core/kget.cpp:1401
 #, kde-format
 msgid "KGet is now closing, as all downloads have completed."
 msgstr "모든 다운로드가 완료되었기 때문에 KGet을 종료합니다."
 
-#: core/kget.cpp:1405
+#: core/kget.cpp:1408
 #, kde-format
 msgid "The computer will now turn off, as all downloads have completed."
 msgstr "모든 다운로드가 완료되었기 때문에 컴퓨터를 끕니다."
 
-#: core/kget.cpp:1407
+#: core/kget.cpp:1410
 #, kde-format
 msgctxt "Shutting down computer"
 msgid "Shutdown"
 msgstr "컴퓨터 끄기"
 
-#: core/kget.cpp:1412
+#: core/kget.cpp:1415
 #, kde-format
 msgid "The computer will now suspend to disk, as all downloads have completed."
 msgstr ""
 "모든 다운로드가 완료되었기 때문에 컴퓨터를 최대 절전 모드로 전환합니다."
 
-#: core/kget.cpp:1414
+#: core/kget.cpp:1417
 #, kde-format
 msgctxt "Hibernating computer"
 msgid "Hibernating"
 msgstr "최대 절전 모드로 전환"
 
-#: core/kget.cpp:1419
+#: core/kget.cpp:1422
 #, kde-format
 msgid "The computer will now suspend to RAM, as all downloads have completed."
 msgstr "모든 다운로드가 완료되었기 때문에 컴퓨터를 대기 모드로 전환합니다."
 
-#: core/kget.cpp:1421
+#: core/kget.cpp:1424
 #, kde-format
 msgctxt "Suspending computer"
 msgid "Suspending"
 msgstr "대기 모드로 전환"
 
-#: core/kget.cpp:1429
+#: core/kget.cpp:1432
 #, kde-format
 msgctxt "abort the proposed action"
 msgid "Abort"
 msgstr "중지"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "<p>All transfers have been finished.</p>"
 msgstr "<p>모든 전송이 완료되었습니다.</p>"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "Downloads completed"
 msgstr "다운로드 완료됨"
 
-#: core/kget.h:361 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:506
+#: core/kget.h:370 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:507
 #: ui/tray.cpp:44
 #, kde-format
 msgid "KGet"
@@ -1782,7 +1782,7 @@ msgstr "다운로드가 끝난 후 동작"
 msgid "No Action"
 msgstr "동작 없음"
 
-#: mainwindow.cpp:422
+#: mainwindow.cpp:423
 #, kde-format
 msgid ""
 "This is the first time you have run KGet.\n"
@@ -1791,39 +1791,39 @@ msgstr ""
 "KGet을 처음으로 실행했습니다.\n"
 "Konqueror의 다운로드 관리자로 KGet을 사용하시겠습니까?"
 
-#: mainwindow.cpp:424
+#: mainwindow.cpp:425
 #, kde-format
 msgid "Konqueror Integration"
 msgstr "Konqueror 통합"
 
-#: mainwindow.cpp:425
+#: mainwindow.cpp:426
 #, kde-format
 msgid "Enable"
 msgstr "사용함"
 
-#: mainwindow.cpp:426
+#: mainwindow.cpp:427
 #, kde-format
 msgid "Do Not Enable"
 msgstr "사용하지 않음"
 
-#: mainwindow.cpp:487
+#: mainwindow.cpp:488
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "파일 열기"
 
-#: mainwindow.cpp:489
+#: mainwindow.cpp:490
 #, kde-format
 msgid "All Openable Files"
 msgstr "모든 열 수 있는 파일"
 
-#: mainwindow.cpp:504
+#: mainwindow.cpp:505
 #, kde-format
 msgctxt "window title including overall download progress in percent"
 msgid "KGet - %1%"
 msgstr "KGet - %1%"
 
-#: mainwindow.cpp:552
+#: mainwindow.cpp:553
 #, kde-format
 msgid ""
 "Some transfers are still running.\n"
@@ -1832,56 +1832,56 @@ msgstr ""
 "일부 파일이 전송 중입니다.\n"
 "KGet을 닫으시겠습니까?"
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:555
 #, kde-format
 msgid "Confirm Quit"
 msgstr "종료 확인"
 
-#: mainwindow.cpp:582
+#: mainwindow.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Transfers"
 msgstr "전송 목록 내보내기"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "KGet Transfer List"
 msgstr "KGet 전송 목록"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "Text File"
 msgstr "텍스트 파일"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Enter Group Name"
 msgstr "그룹 이름 입력"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Group name:"
 msgstr "그룹 이름:"
 
-#: mainwindow.cpp:697
+#: mainwindow.cpp:698
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer?"
 msgid_plural "Are you sure you want to delete the selected transfers?"
 msgstr[0] "선택한 전송 항목을 삭제하시겠습니까?"
 
-#: mainwindow.cpp:700 mainwindow.cpp:731
+#: mainwindow.cpp:701 mainwindow.cpp:732
 #, kde-format
 msgid "Confirm transfer delete"
 msgstr "전송 항목 삭제 확인"
 
-#: mainwindow.cpp:728
+#: mainwindow.cpp:729
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer including files?"
 msgid_plural ""
 "Are you sure you want to delete the selected transfers including files?"
 msgstr[0] "선택한 전송 항목과 파일을 같이 삭제하시겠습니까?"
 
-#: mainwindow.cpp:1062
+#: mainwindow.cpp:1063
 #, kde-format
 msgid ""
 "KGet has been temporarily disabled as download manager for Konqueror. If you "
@@ -1892,17 +1892,17 @@ msgstr ""
 "영원히 비활성화시키시려면 설정->고급에서 \"Konqueror 다운로드 관리자로 사용"
 "\"을 비활성화시키십시오."
 
-#: mainwindow.cpp:1178 ui/droptarget.cpp:214
+#: mainwindow.cpp:1179 ui/droptarget.cpp:214
 #, kde-format
 msgid "The dropped file is a KGet Transfer List"
 msgstr "떨어트린 파일이 KGet 전송 목록입니다"
 
-#: mainwindow.cpp:1180 ui/droptarget.cpp:216
+#: mainwindow.cpp:1181 ui/droptarget.cpp:216
 #, kde-format
 msgid "&Download"
 msgstr "다운로드(&D)"
 
-#: mainwindow.cpp:1181 ui/droptarget.cpp:217
+#: mainwindow.cpp:1182 ui/droptarget.cpp:217
 #, kde-format
 msgid "&Load transfer list"
 msgstr "전송 목록 불러오기(&L)"

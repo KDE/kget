@@ -1,7 +1,7 @@
 # translation of kget.po to
 # Translation of kget.po to Slovenian
 # Copyright (C) 2003, 2004, 2005, 2006, 2007 Free Software Foundation, Inc.
-# $Id: kget.po 1755653 2026-12-14 01:52:16Z scripty $
+# $Id: kget.po 1756141 2026-12-22 01:45:43Z scripty $
 # $Source$
 #
 # Andrej Vernekar <andrej.vernekar@moj.net>, 2002,2003, 2005, 2007.
@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kget\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:07+0000\n"
+"POT-Creation-Date: 2026-12-22 01:01+0000\n"
 "PO-Revision-Date: 2024-04-03 09:34+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -512,7 +512,7 @@ msgid "Keyservers:"
 msgstr "Strežniki ključev:"
 
 #: core/datasourcefactory.cpp:269 core/datasourcefactory.cpp:580
-#: core/kget.cpp:1339 transfer-plugins/metalink/metalink.cpp:193
+#: core/kget.cpp:1342 transfer-plugins/metalink/metalink.cpp:193
 #: transfer-plugins/metalink/metalinkhttp.cpp:240
 #: transfer-plugins/metalink/metalinkxml.cpp:190
 #: ui/metalinkcreator/metalinkcreator.cpp:144
@@ -634,7 +634,7 @@ msgstr "<p>Naslednji prenosi so bili dodani na seznam prejemov:</p>"
 msgid "My Downloads"
 msgstr "Moji prejemi"
 
-#: core/kget.cpp:553
+#: core/kget.cpp:556
 #, kde-format
 msgid ""
 "The file %1 already exists.\n"
@@ -643,18 +643,18 @@ msgstr ""
 "Datoteka %1 že obstaja.\n"
 "Jo želite prepisati?"
 
-#: core/kget.cpp:554
+#: core/kget.cpp:557
 #, kde-format
 msgid "Overwrite existing file?"
 msgstr "Prepišem obstoječo datoteko?"
 
-#: core/kget.cpp:575 core/kget.cpp:601
+#: core/kget.cpp:578 core/kget.cpp:604
 #: ui/metalinkcreator/metalinkcreator.cpp:159
 #, kde-format
 msgid "Unable to save to: %1"
 msgstr "Ni bilo mogoče shraniti v: %1"
 
-#: core/kget.cpp:873
+#: core/kget.cpp:876
 #, kde-format
 msgid ""
 "<p>The following URL cannot be downloaded, its protocol is not supported by "
@@ -675,34 +675,34 @@ msgstr[3] ""
 "<p>Naslednjih naslovov URL ni bilo mogoče prejeti, KGet ne podpira njihovih "
 "protokolov:</p>"
 
-#: core/kget.cpp:883
+#: core/kget.cpp:886
 #, kde-format
 msgid "Protocol unsupported"
 msgstr "Protokol ni podprt"
 
-#: core/kget.cpp:936 ui/newtransferdialog.cpp:52
+#: core/kget.cpp:939 ui/newtransferdialog.cpp:52
 #, kde-format
 msgid "New Download"
 msgstr "Nov prejem"
 
-#: core/kget.cpp:936
+#: core/kget.cpp:939
 #, kde-format
 msgid "Enter URL:"
 msgstr "Vnesite URL:"
 
-#: core/kget.cpp:956
+#: core/kget.cpp:959
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Directory"
 msgstr "Izberi imenik"
 
-#: core/kget.cpp:977
+#: core/kget.cpp:980
 #, kde-format
 msgctxt "@title:window"
 msgid "Save As"
 msgstr "Shrani kot"
 
-#: core/kget.cpp:989 core/urlchecker.cpp:366
+#: core/kget.cpp:992 core/urlchecker.cpp:366
 #, kde-format
 msgid ""
 "Malformed URL:\n"
@@ -711,7 +711,7 @@ msgstr ""
 "Napačno oblikovan URL:\n"
 "%1"
 
-#: core/kget.cpp:995 core/urlchecker.cpp:368
+#: core/kget.cpp:998 core/urlchecker.cpp:368
 #, kde-format
 msgid ""
 "Malformed URL, protocol missing:\n"
@@ -720,7 +720,7 @@ msgstr ""
 "Napačno oblikovan URL, manjka protokol:\n"
 "%1"
 
-#: core/kget.cpp:1006 core/urlchecker.cpp:424
+#: core/kget.cpp:1009 core/urlchecker.cpp:424
 #, kde-format
 msgid ""
 "You have already completed a download from the location: \n"
@@ -735,12 +735,12 @@ msgstr ""
 "\n"
 "Ali želite prejem opraviti znova?"
 
-#: core/kget.cpp:1007 core/urlchecker.cpp:639
+#: core/kget.cpp:1010 core/urlchecker.cpp:639
 #, kde-format
 msgid "Download it again?"
 msgstr "Želite prejem opraviti znova?"
 
-#: core/kget.cpp:1008 core/kget.cpp:1021 core/kget.cpp:1076
+#: core/kget.cpp:1011 core/kget.cpp:1024 core/kget.cpp:1079
 #: transfer-plugins/kio/transferKio.cpp:277
 #: transfer-plugins/metalink/metalink.cpp:116
 #: transfer-plugins/metalink/metalinkxml.cpp:113
@@ -750,13 +750,13 @@ msgctxt "@action:button"
 msgid "Download Again"
 msgstr "Prejmi ponovno"
 
-#: core/kget.cpp:1009 core/kget.cpp:1022 core/kget.cpp:1077
+#: core/kget.cpp:1012 core/kget.cpp:1025 core/kget.cpp:1080
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip"
 msgstr "Preskoči"
 
-#: core/kget.cpp:1019 core/urlchecker.cpp:426
+#: core/kget.cpp:1022 core/urlchecker.cpp:426
 #, kde-format
 msgid ""
 "You have a download in progress from the location: \n"
@@ -771,17 +771,17 @@ msgstr ""
 "\n"
 "Ali želite izbrisati datoteko in prejem opraviti znova?"
 
-#: core/kget.cpp:1020 core/urlchecker.cpp:636
+#: core/kget.cpp:1023 core/urlchecker.cpp:636
 #, kde-format
 msgid "Delete it and download again?"
 msgstr "Izbris in ponovni prejem?"
 
-#: core/kget.cpp:1042 core/kget.cpp:1047
+#: core/kget.cpp:1045 core/kget.cpp:1050
 #, kde-format
 msgid "Directory is not writable"
 msgstr "Mapa ni zapisljiva"
 
-#: core/kget.cpp:1074
+#: core/kget.cpp:1077
 #, kde-format
 msgid ""
 "You have already downloaded that file from another location.\n"
@@ -792,39 +792,39 @@ msgstr ""
 "\n"
 "Ali želite izbrisati obstoječo in jo prejeti znova?"
 
-#: core/kget.cpp:1075 core/urlchecker.cpp:648
+#: core/kget.cpp:1078 core/urlchecker.cpp:648
 #, kde-format
 msgid "File already downloaded. Download anyway?"
 msgstr "Datoteka že prejeta. Ali jo vseeno prejmem?"
 
-#: core/kget.cpp:1086
+#: core/kget.cpp:1089
 #, kde-format
 msgid "You are already downloading the same file"
 msgstr "Enako datoteko že prejemate"
 
-#: core/kget.cpp:1092 core/kget.cpp:1094 core/urlchecker.cpp:651
+#: core/kget.cpp:1095 core/kget.cpp:1097 core/urlchecker.cpp:651
 #: core/urlchecker.cpp:733 transfer-plugins/metalink/abstractmetalink.cpp:477
 #: transfer-plugins/metalink/metalink.cpp:662
 #, kde-format
 msgid "File already exists"
 msgstr "Datoteka že obstaja"
 
-#: core/kget.cpp:1180
+#: core/kget.cpp:1183
 #, kde-format
 msgid "Internet connection established, resuming transfers."
 msgstr "Internetna povezava je vzpostavljena, nadaljevanje prejemanja datotek."
 
-#: core/kget.cpp:1183
+#: core/kget.cpp:1186
 #, kde-format
 msgid "No internet connection, stopping transfers."
 msgstr "Ni internetne povezave, preklic prejemanja datotek."
 
-#: core/kget.cpp:1195
+#: core/kget.cpp:1198
 #, kde-format
 msgid "Plugin loader could not load the plugin %1: %2."
 msgstr "Nalagalnik vtičnika ni mogel naložiti vtičnika %1: %2."
 
-#: core/kget.cpp:1206
+#: core/kget.cpp:1209
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -835,7 +835,7 @@ msgstr ""
 "%1, \n"
 "ker je mapa."
 
-#: core/kget.cpp:1215
+#: core/kget.cpp:1218
 #, kde-format
 msgid ""
 "Not deleting\n"
@@ -846,7 +846,7 @@ msgstr ""
 "%1, \n"
 "ker ni krajevna datoteka."
 
-#: core/kget.cpp:1327
+#: core/kget.cpp:1330
 #, kde-format
 msgid ""
 "<p>The following file has finished downloading:</p><p style=\"font-size: "
@@ -855,12 +855,12 @@ msgstr ""
 "<p>Prejemanje naslednje datoteke se je zaključilo:</p><p style=\"font-size:"
 "small;\">%1</p>"
 
-#: core/kget.cpp:1329
+#: core/kget.cpp:1332
 #, kde-format
 msgid "Download completed"
 msgstr "Prejem je zaključen"
 
-#: core/kget.cpp:1333
+#: core/kget.cpp:1336
 #, kde-format
 msgid ""
 "<p>The following transfer has been started:</p><p style=\"font-size: small;"
@@ -868,12 +868,12 @@ msgid ""
 msgstr ""
 "<p>Naslednji prenos se je začel:</p><p style=\"font-size: small;\">%1</p>"
 
-#: core/kget.cpp:1335
+#: core/kget.cpp:1338
 #, kde-format
 msgid "Download started"
 msgstr "Prejem se je začel"
 
-#: core/kget.cpp:1340
+#: core/kget.cpp:1343
 #, kde-format
 msgid ""
 "<p>There has been an error in the following transfer:</p><p style=\"font-"
@@ -884,71 +884,71 @@ msgstr ""
 "small;\">%1</p><p>Sporočilo napake je:</p><p style=\"font-size: small;\">%2</"
 "p>"
 
-#: core/kget.cpp:1348
+#: core/kget.cpp:1351
 #, kde-format
 msgctxt "@action:button"
 msgid "Resolve"
 msgstr "Razreši"
 
-#: core/kget.cpp:1398
+#: core/kget.cpp:1401
 #, kde-format
 msgid "KGet is now closing, as all downloads have completed."
 msgstr "KGet se bo sedaj zaprl, saj so bili vsi prejemi zaključeni."
 
-#: core/kget.cpp:1405
+#: core/kget.cpp:1408
 #, kde-format
 msgid "The computer will now turn off, as all downloads have completed."
 msgstr "Računalnik se bo sedaj izklopil, saj so bili vsi prejemi zaključeni."
 
-#: core/kget.cpp:1407
+#: core/kget.cpp:1410
 #, kde-format
 msgctxt "Shutting down computer"
 msgid "Shutdown"
 msgstr "Izklopi"
 
-#: core/kget.cpp:1412
+#: core/kget.cpp:1415
 #, kde-format
 msgid "The computer will now suspend to disk, as all downloads have completed."
 msgstr ""
 "Računalnik bo zdaj postavljen v pripravljenost na disk, saj so bili vsi "
 "prejemi zaključeni."
 
-#: core/kget.cpp:1414
+#: core/kget.cpp:1417
 #, kde-format
 msgctxt "Hibernating computer"
 msgid "Hibernating"
 msgstr "Postavljanje v mirovanje"
 
-#: core/kget.cpp:1419
+#: core/kget.cpp:1422
 #, kde-format
 msgid "The computer will now suspend to RAM, as all downloads have completed."
 msgstr ""
 "Računalnik se bo sedaj postavil v pripravljenost v RAM, saj so bili vsi "
 "prejemi zaključeni."
 
-#: core/kget.cpp:1421
+#: core/kget.cpp:1424
 #, kde-format
 msgctxt "Suspending computer"
 msgid "Suspending"
 msgstr "Postavljanje v pripravljenost"
 
-#: core/kget.cpp:1429
+#: core/kget.cpp:1432
 #, kde-format
 msgctxt "abort the proposed action"
 msgid "Abort"
 msgstr "Prekini"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "<p>All transfers have been finished.</p>"
 msgstr "<p>Vsi prenosi so bili zaključeni.</p>"
 
-#: core/kget.cpp:1438
+#: core/kget.cpp:1441
 #, kde-format
 msgid "Downloads completed"
 msgstr "Prejemi so zaključeni"
 
-#: core/kget.h:361 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:506
+#: core/kget.h:370 main.cpp:97 mainwindow.cpp:95 mainwindow.cpp:507
 #: ui/tray.cpp:44
 #, kde-format
 msgid "KGet"
@@ -1827,7 +1827,7 @@ msgstr "Dejanje po zaključenem prejemu"
 msgid "No Action"
 msgstr "Brez dejanja"
 
-#: mainwindow.cpp:422
+#: mainwindow.cpp:423
 #, kde-format
 msgid ""
 "This is the first time you have run KGet.\n"
@@ -1836,39 +1836,39 @@ msgstr ""
 "To je prvi zagon programa Kget\n"
 "Ali želite omogočiti Kget kot privzeti upravljalnik prejemov za Konqueror?"
 
-#: mainwindow.cpp:424
+#: mainwindow.cpp:425
 #, kde-format
 msgid "Konqueror Integration"
 msgstr "Vključitev v Konqueror"
 
-#: mainwindow.cpp:425
+#: mainwindow.cpp:426
 #, kde-format
 msgid "Enable"
 msgstr "Uporabi"
 
-#: mainwindow.cpp:426
+#: mainwindow.cpp:427
 #, kde-format
 msgid "Do Not Enable"
 msgstr "Ne uporabi"
 
-#: mainwindow.cpp:487
+#: mainwindow.cpp:488
 #, kde-format
 msgctxt "@title:window"
 msgid "Open File"
 msgstr "Odpri datoteko"
 
-#: mainwindow.cpp:489
+#: mainwindow.cpp:490
 #, kde-format
 msgid "All Openable Files"
 msgstr "Vse datoteke, ki jih je mogoče odpreti"
 
-#: mainwindow.cpp:504
+#: mainwindow.cpp:505
 #, kde-format
 msgctxt "window title including overall download progress in percent"
 msgid "KGet - %1%"
 msgstr "KGet — %1 %"
 
-#: mainwindow.cpp:552
+#: mainwindow.cpp:553
 #, kde-format
 msgid ""
 "Some transfers are still running.\n"
@@ -1877,38 +1877,38 @@ msgstr ""
 "Nekaj prenosov še vedno teče.\n"
 "Ste prepričani da želite zapreti Kget?"
 
-#: mainwindow.cpp:554
+#: mainwindow.cpp:555
 #, kde-format
 msgid "Confirm Quit"
 msgstr "Potrditev izhoda"
 
-#: mainwindow.cpp:582
+#: mainwindow.cpp:583
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Transfers"
 msgstr "Izvozi prenose"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "KGet Transfer List"
 msgstr "Seznam prenosov KGet"
 
-#: mainwindow.cpp:584
+#: mainwindow.cpp:585
 #, kde-format
 msgid "Text File"
 msgstr "Besedilna datoteka"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Enter Group Name"
 msgstr "Vpišite ime skupine"
 
-#: mainwindow.cpp:613
+#: mainwindow.cpp:614
 #, kde-format
 msgid "Group name:"
 msgstr "Ime skupine:"
 
-#: mainwindow.cpp:697
+#: mainwindow.cpp:698
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer?"
 msgid_plural "Are you sure you want to delete the selected transfers?"
@@ -1917,12 +1917,12 @@ msgstr[1] "Ali ste prepričani, da želite izbrisati izbrani prenos?"
 msgstr[2] "Ali ste prepričani, da želite izbrisati izbrana prenosa?"
 msgstr[3] "Ali ste prepričani, da želite izbrisati izbrane prenose?"
 
-#: mainwindow.cpp:700 mainwindow.cpp:731
+#: mainwindow.cpp:701 mainwindow.cpp:732
 #, kde-format
 msgid "Confirm transfer delete"
 msgstr "Potrdi izbris prenosov"
 
-#: mainwindow.cpp:728
+#: mainwindow.cpp:729
 #, kde-format
 msgid "Are you sure you want to delete the selected transfer including files?"
 msgid_plural ""
@@ -1939,7 +1939,7 @@ msgstr[3] ""
 "Ali ste prepričani, da želite izbrisati izbrane prenose, vključno z "
 "datotekami?"
 
-#: mainwindow.cpp:1062
+#: mainwindow.cpp:1063
 #, kde-format
 msgid ""
 "KGet has been temporarily disabled as download manager for Konqueror. If you "
@@ -1950,17 +1950,17 @@ msgstr ""
 "želite za vedno onemogočiti, pojdite v Nastavitve→Napredno in onemogočite "
 "»Uporabi kot upravljalnik prejemov za Konqueror«."
 
-#: mainwindow.cpp:1178 ui/droptarget.cpp:214
+#: mainwindow.cpp:1179 ui/droptarget.cpp:214
 #, kde-format
 msgid "The dropped file is a KGet Transfer List"
 msgstr "Spuščena datoteka je KGetov seznam prenosov"
 
-#: mainwindow.cpp:1180 ui/droptarget.cpp:216
+#: mainwindow.cpp:1181 ui/droptarget.cpp:216
 #, kde-format
 msgid "&Download"
 msgstr "&Prejmi"
 
-#: mainwindow.cpp:1181 ui/droptarget.cpp:217
+#: mainwindow.cpp:1182 ui/droptarget.cpp:217
 #, kde-format
 msgid "&Load transfer list"
 msgstr "Na&loži seznam prenosov"
