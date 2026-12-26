@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kget\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:01+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -526,7 +526,7 @@ msgstr "Datnes izmērs pārsniedz maksimālo datnes izmēru, ko atbalsta VFAT."
 #, kde-format
 msgctxt "A mirror is removed when the file has the wrong download size"
 msgid "%1 removed as it did report a wrong file size."
-msgstr "„%1“ ir izņemts, jo tas ziņoja nepareizu datnes izmēru."
+msgstr "„%1“ ir noņemts, jo tas ziņoja nepareizu datnes izmēru."
 
 #: core/filemodel.cpp:248
 #, kde-format
@@ -4704,8 +4704,6 @@ msgstr "Aizvērt"
 #~ msgstr "Lietotāja .netrc fails"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Unable to start the server: %1."
 #~ msgctxt "@info"
 #~ msgid "Unable to start WebInterface: %1"
 #~ msgstr "Neizdevās palaist serveri: %1"
@@ -4808,43 +4806,34 @@ msgstr "Aizvērt"
 #~ msgstr "Nepomuk"
 
 #, fuzzy
-#~| msgid "Upload limit per transfer:"
 #~ msgid "Imports a list of transfers"
 #~ msgstr "Augšupielādes ierobežojums vienai ielādei:"
 
 #, fuzzy
-#~| msgid "Download limit per transfer:"
 #~ msgid "Download selected transfer first"
 #~ msgstr "Lejupielādes ierobežojums vienai ielādei:"
 
 #, fuzzy
-#~| msgid "Download limit per transfer:"
 #~ msgid "Download selected transfer last"
 #~ msgstr "Lejupielādes ierobežojums vienai ielādei:"
 
 #, fuzzy
-#~| msgctxt "Delete selected history-item"
-#~| msgid "Delete selected"
 #~ msgid "Delete selected group"
 #~ msgstr "Dzēst izvēlētos"
 
 #, fuzzy
-#~| msgid "Start / Resume All"
 #~ msgid "Starts / resumes all transfers"
 #~ msgstr "Sākt / Turpināt visus"
 
 #, fuzzy
-#~| msgid "Start / Resume Selected"
 #~ msgid "Starts / resumes selected transfer"
 #~ msgstr "Sākt / Turpināt izvēlētos"
 
 #, fuzzy
-#~| msgid "Per transfer:"
 #~ msgid "Pauses all transfers"
 #~ msgstr "Katrai lejupielādei:"
 
 #, fuzzy
-#~| msgid "Execute action after all downloads have been finished:"
 #~ msgid ""
 #~ "Choose an action that is executed after all downloads have been finished."
 #~ msgstr "Izpildīt darbību pēc visu lejupielāžu pabeigšanas:"
@@ -4856,8 +4845,6 @@ msgstr "Aizvērt"
 #~ msgstr "Semantiskā darbvirsma"
 
 #, fuzzy
-#~| msgctxt "Download normally(not as first or last)"
-#~| msgid "Normal"
 #~ msgctxt "on a question"
 #~ msgid "No all"
 #~ msgstr "Normāli"
@@ -4977,7 +4964,6 @@ msgstr "Aizvērt"
 #~ "Obligātie dati ievadīti; varbūt pievienojiet arī papildus informāciju."
 
 #, fuzzy
-#~| msgid "Error:"
 #~ msgctxt "an error happened in connection with the user input"
 #~ msgid "Error:"
 #~ msgstr "Kļūda:"
@@ -5009,7 +4995,6 @@ msgstr "Aizvērt"
 #~ msgstr "Rādīt izvēlētās saites"
 
 #, fuzzy
-#~| msgid "Download failed, no working URLs were found."
 #~ msgid "No downloadable links were found."
 #~ msgstr "Lejupielāde neveiksmīga, netika atrasts neviens strādājošs URLs."
 
@@ -5017,7 +5002,6 @@ msgstr "Aizvērt"
 #~ msgstr "Nav saišu"
 
 #, fuzzy
-#~| msgid "Unable to continue: KGet cannot download using this protocol."
 #~ msgid "Unable to communicate with the KGet download manager."
 #~ msgstr "Nevar turpināt: KGet nespēj lejupielādēt no šī protokola."
 
@@ -5391,7 +5375,6 @@ msgstr "Aizvērt"
 #~ msgstr "Licence:"
 
 #, fuzzy
-#~| msgid "Number of the chunk"
 #~ msgid "Name of the license"
 #~ msgstr "Gabala numurs"
 
@@ -5497,9 +5480,6 @@ msgstr "Aizvērt"
 #~ msgid "Torrent has no announce or nodes field"
 #~ msgstr "Torrents nesatur ne paziņošanas, ne mezglu ierakstus"
 
-#~| msgid ""
-#~| "An error occurred while loading the torrent.<br/>The torrent is probably "
-#~| "corrupt or is not a torrent file."
 #~ msgid ""
 #~ "An error occurred while loading the torrent.\n"
 #~ "The torrent is probably corrupt or is not a torrent file."
@@ -5602,13 +5582,10 @@ msgstr "Aizvērt"
 #~ msgstr "Nav izdzēsts"
 
 #, fuzzy
-#~| msgctxt "transfer state: delayed"
-#~| msgid "Delayed"
 #~ msgid "Delayed"
 #~ msgstr "Novēlots"
 
 #, fuzzy
-#~| msgid "Import Links"
 #~ msgid "Import &Links"
 #~ msgstr "Importēt saites"
 
