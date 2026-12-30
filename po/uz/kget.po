@@ -59,7 +59,7 @@ msgstr "Barça yuklab olişlar tugagandan söng amalni bajariş:"
 #: conf/dlgadvanced.ui:53 mainwindow.cpp:360 ui/droptarget.cpp:95
 #, kde-format
 msgid "Quit KGet"
-msgstr "KGet’dan çiqiş"
+msgstr "KGetdan çiqiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: conf/dlgadvanced.ui:61
@@ -277,7 +277,7 @@ msgstr " soniya"
 #: conf/dlgwebinterface.cpp:44 conf/dlgwebinterface.cpp:56
 #, kde-format
 msgid "Could not open KWallet"
-msgstr "KWallet’ni oçib bölmadi"
+msgstr "KWalletni oçib bölmadi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_WebinterfaceEnabled)
 #: conf/dlgwebinterface.ui:29
@@ -410,7 +410,7 @@ msgstr "Veb-interfeys"
 #: conf/preferencesdialog.cpp:88
 #, kde-format
 msgid "Control KGet over a Network or the Internet"
-msgstr "KGet’ni tarmoq yoki Internet orqali boşqariş"
+msgstr "KGetni tarmoq yoki Internet orqali boşqariş"
 
 #: conf/preferencesdialog.cpp:89
 #, kde-format
@@ -574,7 +574,7 @@ msgid ""
 "settings or restart KGet and retry downloading."
 msgstr ""
 "Foydali kalit serveri topilmadi, kalit yuklab olinmadi. Sozlamalarga köproq "
-"server qöşing yoki KGet’ni qayta işga tuşirib yuklab olişni qayta urinib "
+"server qöşing yoki KGetni qayta işga tuşirib yuklab olişni qayta urinib "
 "köring."
 
 #: core/kget.cpp:114
@@ -1599,17 +1599,17 @@ msgstr "mavnur@gmail.com, kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 #: main.cpp:130
 #, kde-format
 msgid "Start KGet with drop target"
-msgstr "KGet’ni taşlaş nişoni (drop target) bilan işga tuşiriş"
+msgstr "KGetni taşlaş nişoni (drop target) bilan işga tuşiriş"
 
 #: main.cpp:131
 #, kde-format
 msgid "Start KGet with hidden main window"
-msgstr "KGet’ni yaşirin asosiy oyna bilan işga tuşiriş"
+msgstr "KGetni yaşirin asosiy oyna bilan işga tuşiriş"
 
 #: main.cpp:132
 #, kde-format
 msgid "Start KGet without drop target animation"
-msgstr "KGet’ni taşlaş nişoni animatsiyasisiz işga tuşiriş"
+msgstr "KGetni taşlaş nişoni animatsiyasisiz işga tuşiriş"
 
 #: main.cpp:134
 #, kde-format
@@ -1697,7 +1697,7 @@ msgstr ""
 #: mainwindow.cpp:227
 #, kde-format
 msgid "Use KGet as Konqueror Download Manager"
-msgstr "KGet’ni Konqueror yuklab oliş menejeri sifatida işlatiş"
+msgstr "KGetni Konqueror yuklab oliş menejeri sifatida işlatiş"
 
 #: mainwindow.cpp:245
 #, kde-format
@@ -1771,7 +1771,7 @@ msgstr "Tafsilotlarni körsatiş"
 #: mainwindow.cpp:323
 #, kde-format
 msgid "Copy URL to Clipboard"
-msgstr "URL’ni almaşuv buferiga nusxalaş"
+msgstr "URLni almaşuv buferiga nusxalaş"
 
 #: mainwindow.cpp:328
 #, kde-format
@@ -1796,7 +1796,7 @@ msgstr "&Havolalarni import qiliş..."
 #: mainwindow.cpp:352
 #, kde-format
 msgid "After downloads finished action"
-msgstr "Yuklab olişlar yakunlangandan söngi amal"
+msgstr "Yuklab olişlar yakunlangandan sönggi amal"
 
 #. i18n("Choose an action that is executed after all downloads have been finished."));
 #: mainwindow.cpp:356
@@ -1810,8 +1810,8 @@ msgid ""
 "This is the first time you have run KGet.\n"
 "Would you like to enable KGet as the download manager for Konqueror?"
 msgstr ""
-"Siz KGet’ni birinçi marta işga tuşiryapsiz.\n"
-"KGet’ni Konqueror uçun yuklab oliş menejeri sifatida yoqişni xohlaysizmi?"
+"Siz KGetni birinçi marta işga tuşiryapsiz.\n"
+"KGetni Konqueror uçun yuklab oliş menejeri sifatida yoqişni xohlaysizmi?"
 
 #: mainwindow.cpp:425
 #, kde-format
@@ -1852,7 +1852,7 @@ msgid ""
 "Are you sure you want to close KGet?"
 msgstr ""
 "Baʼzi ötkazmalar hali ham işlamoqda.\n"
-"KGet’ni yopişga işonçingiz komilmi?"
+"KGetni yopişga işonçingiz komilmi?"
 
 #: mainwindow.cpp:555
 #, kde-format
@@ -1953,7 +1953,7 @@ msgstr "Trekerlar"
 #: transfer-plugins/bittorrent/advanceddetails/btadvanceddetailswidget.cpp:76
 #, kde-format
 msgid "Webseeds"
-msgstr "Veb-tarqatuçilar (Webseeds)"
+msgstr "Veb-tarqatuvçilar (Webseeds)"
 
 #: transfer-plugins/bittorrent/advanceddetails/chunkdownloadmodel.cpp:218
 #, kde-format
@@ -2438,7 +2438,7 @@ msgstr "Holati"
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:138
 #, kde-format
 msgid "Seeders"
-msgstr "Tarqatuçilar (Seeders)"
+msgstr "Tarqatuvçilar (Seeders)"
 
 #: transfer-plugins/bittorrent/advanceddetails/trackermodel.cpp:140
 #, kde-format
@@ -2561,13 +2561,13 @@ msgstr ""
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.ui:28
 #, kde-format
 msgid "Add Webseed"
-msgstr "Veb-tarqatuçi qöşiş"
+msgstr "Veb-tarqatuvçi qöşiş"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_remove)
 #: transfer-plugins/bittorrent/advanceddetails/webseedstab.ui:50
 #, kde-format
 msgid "Remove Webseed"
-msgstr "Veb-tarqatuçini olib taşlaş"
+msgstr "Veb-tarqatuvçini olib taşlaş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:30
@@ -2579,7 +2579,7 @@ msgstr "Statistika"
 #: transfer-plugins/bittorrent/btdetailswidgetfrm.ui:49
 #, kde-format
 msgid "Seeders:"
-msgstr "Tarqatuçilar:"
+msgstr "Tarqatuvçilar:"
 
 #. i18n: ectx: property (text), widget (QLabel, seederLabel)
 #. i18n: ectx: property (text), widget (QLabel, dlSpeedLabel)
@@ -2764,7 +2764,7 @@ msgstr "Tarqatilmoqda...."
 #, kde-format
 msgid "Cannot initialize libktorrent. Torrent support might not work."
 msgstr ""
-"libktorrent’ni işga tuşirib bölmadi. Torrent qöllab-quvvatlovi işlamasligi "
+"libktorrentni işga tuşirib bölmadi. Torrent qöllab-quvvatlovi işlamasligi "
 "mumkin."
 
 #: transfer-plugins/bittorrent/bttransferfactory.cpp:75
@@ -2925,7 +2925,7 @@ msgstr "Mavjud qidiruv tizimi URL manzillari röyxati"
 #, kde-format
 msgctxt "transfer state: connecting"
 msgid "Connecting...."
-msgstr "Ulaniş...."
+msgstr "Ulanmoqda...."
 
 #: transfer-plugins/kio/transferKio.cpp:273
 #: transfer-plugins/multisegmentkio/transfermultisegkio.cpp:260
@@ -3026,14 +3026,14 @@ msgstr "Metalink fayli yuklab olinmoqda...."
 msgid ""
 "A newer version of this Metalink might exist, do you want to download it?"
 msgstr ""
-"Uşbu Metalink’ning yangiroq versiyasi mavjud bölişi mumkin, uni yuklab "
-"olişni xohlaysizmi?"
+"Uşbu Metalinkning yangiroq versiyasi mavjud bölişi mumkin, uni yuklab olişni "
+"xohlaysizmi?"
 
 #: transfer-plugins/metalink/metalink.cpp:115
 #: transfer-plugins/metalink/metalinkxml.cpp:112
 #, kde-format
 msgid "Redownload Metalink"
-msgstr "Metalink’ni qayta yuklab oliş"
+msgstr "Metalinkni qayta yuklab oliş"
 
 #: transfer-plugins/metalink/metalink.cpp:193
 #: transfer-plugins/metalink/metalinkhttp.cpp:240
@@ -3943,7 +3943,7 @@ msgstr "Manba (Origin):"
 #: ui/metalinkcreator/generalwidget.ui:68
 #, kde-format
 msgid "Web URL to the metalink"
-msgstr "Metalink’ka veb URL"
+msgstr "Metalinkka veb URL"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelDynamic)
 #: ui/metalinkcreator/generalwidget.ui:75
@@ -4013,7 +4013,7 @@ msgstr ""
 #: ui/metalinkcreator/introduction.ui:48
 #, kde-format
 msgid "Save created Metalink at:"
-msgstr "Yaratilgan Metalink’ni şu yerga saqlaş:"
+msgstr "Yaratilgan Metalinkni şu yerga saqlaş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, createButton)
 #: ui/metalinkcreator/introduction.ui:78
@@ -4025,7 +4025,7 @@ msgstr "Yangi Metalink yaratiş"
 #: ui/metalinkcreator/introduction.ui:88
 #, kde-format
 msgid "Load existing Metalink:"
-msgstr "Mavjud Metalink’ni yuklaş:"
+msgstr "Mavjud Metalinkni yuklaş:"
 
 #: ui/metalinkcreator/metalinkcreator.cpp:82
 #, kde-format
