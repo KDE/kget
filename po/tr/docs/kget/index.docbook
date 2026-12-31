@@ -1,0 +1,991 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!-- Define an entity for your application if it is not part of KDE CVS -->
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE"
+> 
+]>
+
+<book id="kget" lang="&language;">
+<bookinfo>
+<title
+>&kget; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Gaurav</firstname
+> <surname
+>Chaturvedi</surname
+> </personname
+> <email
+>gaurav.p.chaturvedi@gmail.com</email
+> </author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2009</year>
+<holder
+>Gaurav Chaturvedi</holder>
+</copyright>
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2017‒11‒21</date>
+<releaseinfo
+>2.95.0 (Uygulamalar 17.12)</releaseinfo>
+
+<!-- Abstract about this handbook -->
+
+<abstract>
+<para
+>&kget;, &kde; tarafından geliştirilen gelişmiş bir indirme yöneticisidir </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>kdenetwork</keyword>
+<keyword
+>kget</keyword>
+<keyword
+>kppp</keyword>
+<keyword
+>indirme</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="Introduction">
+<title
+>Giriş</title>
+
+<para>
+  <orderedlist>
+    <listitem
+><para
+>&kget; uygulamasını başlatın (bir Bırakma Hedefi görmelisiniz)</para
+></listitem>
+    <listitem
+><para
+>İstediğiniz &URL;’yi sürükleyip &kget; penceresine/Bırakma Hedefine bırakın.</para
+></listitem>
+  </orderedlist>
+<screenshot>
+  <screeninfo
+>&kget; ekran görüntüsü</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_group.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; ekran görüntüsü</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+</para>
+</chapter>
+
+<chapter id="KGet_Drop_Target">
+<title
+>&kget; Bırakma Hedefi </title>
+
+<para
+>&kget; Bırakma Hedefinin dört seçeneği vardır. </para>
+
+<screenshot>
+<screeninfo
+>&kget; bırakma hedefinin ekran görüntüsü</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_drop_target.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; bırakma hedefinin ekran görüntüsü</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<sect1 id="kget-features">
+<title
+>&kget; Bırakma Hedefi seçenekleri</title>
+<para
+>Seçenekleri görmek için bırakma hedefine sağ tıklayın. </para>
+
+  <variablelist>
+    <varlistentry>
+      <term>
+	<menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>R</keycap
+></keycombo
+> </shortcut
+> <guimenuitem
+>Tümünü Başlat/Sürdür</guimenuitem
+> </menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Bir indirmeyi başlatmak veya bekleyen tüm indirmeleri sürdürmek içindir. Bunun kısayolu <keycombo action="simul"
+>&Ctrl;<keycap
+>R</keycap
+></keycombo
+> birleşimidir</action>
+	</para>
+      </listitem>
+    </varlistentry>
+    
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Ana Pencereyi Göster/Gizle</guimenuitem>
+	</menuchoice>
+      </term>
+    <listitem>
+      <para>
+	<action
+>Bu seçenek, ana pencereyi gösterir veya sistem tepsisine küçültür.</action>
+      </para>
+     </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Yapışkan</guimenuitem>
+	</menuchoice>
+      </term>
+    <listitem>
+      <para>
+	<action
+>&kget; bırakma hedefini sürüklenemez yapar.</action>
+      </para>
+     </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>&kget; Oyunundan Çık</guimenuitem>
+	</menuchoice>
+      </term>
+    <listitem>
+      <para>
+	<action
+>&kget; uygulamasından çıkar</action>
+      </para>
+     </listitem>
+    </varlistentry>
+  </variablelist>
+</sect1>
+</chapter>
+
+<chapter id="Configuration">
+<title
+>&kget; Yapılandırma Penceresi </title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>&kget; Uygulamasını Yapılandır</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>&kget; yapılandırma penceresini açar</action
+></para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<sect1 id="Appearance">
+<title
+>Görünüş</title>
+<para>
+ <screenshot>
+  <screeninfo
+>Görünüş</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="kget_Appearance.png" format="PNG"/>
+      </imageobject>
+      <textobject>
+	<phrase
+>Görünüş</phrase>
+      </textobject>
+  </mediaobject>
+ </screenshot>
+</para>
+<para>
+  <variablelist>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Görünüş</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Görünüşle ilgili çeşitli şeyleri buradan değiştirebilirsiniz.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Üzerine bırakma hedefini kullan</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>&kget; Bırakma Hedefini istemiyorsanız bunun işaretini kaldırın.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Canlandırmaları etkinleştir</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Birkaç süslü canlandırmayı etkinleştirir.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+</para>
+</sect1>
+
+<sect1 id="Groups">
+<title
+>Gruplar</title>
+  <para
+>İndirmeleri gruplayabilirsiniz.</para>
+  <screenshot>
+  <screeninfo
+>&kget; Grupları</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_groups.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; Grupları</phrase>
+	  </textobject>
+	</mediaobject>
+  </screenshot>
+<para>
+  <variablelist>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Gruplar için öneri olarak varsayılan klasörleri kullan</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>&kget; uygulamasının indirmeleriniz için varsayılan klasörleri kullanmasını istiyorsanız bu kutuyu işaretleyin.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+ </variablelist>
+</para>
+</sect1>
+
+<sect1 id="Network">
+<title
+>Ağ</title>
+  <para
+>Ağla ilgili ayarlarınızı buradan değiştirebilirsiniz.</para>
+  <screenshot>
+  <screeninfo
+>&kget; Ağı</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_Network.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; Ağı</phrase>
+	  </textobject>
+	</mediaobject>
+  </screenshot>
+<para>
+  <variablelist>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Grup Başına En Çok İndirmeyi Sınırla</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>İndirme sınırlarının uygulanmasını istiyorsanız bu kutuyu işaretleyin.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Hız sınırı</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Genel hız sınırlarının kullanılmasını istiyorsanız bu kutuyu işaretleyin.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Genel indirme sınırı</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>En yüksek genel indirme sınırını ayarlayın.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Genel karşıya yükleme sınırı</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>En yüksek karşıya yükleme sınırını ayarlayın.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Bağlantı kesilirse yeniden bağlan</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>&kget; uygulamasının bir hatadan veya kesilen bir bağlantıdan sonra yeniden bağlanmasını istiyorsanız bu kutuyu işaretleyin.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Deneme sayısı</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>&kget; uygulamasının yeniden bağlanmayı en çok kaç kez deneyeceğini ayarlayın.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Bu süre sonunda yeniden dene</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Yeniden deneme aralığını buradan ayarlayın (saniye türünden)</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+  </variablelist>
+  </para>
+</sect1>
+
+<sect1 id='Web_Interface'>
+<title
+>Web Arayüzü</title>
+<para
+>Web arayüzünü etkinleştirmek için <guilabel
+>Web arayüzünü etkinleştir</guilabel
+> seçeneğini işaretleyin; varsayılan kapı 8080’dir ve 1024’ten büyük herhangi bir kapıyı yapılandırabilirsiniz. Ardından <guilabel
+>Kullanıcı</guilabel
+> ve <guilabel
+>Parola</guilabel
+> alanlarını ayarlayın. Web arayüzünüze http://127.0.0.1:&lt;kapı&gt; adresinden erişebilirsiniz. Erişim için kullanıcı adını ve parolayı girmeniz gerekir. </para>
+  <screenshot>
+    <screeninfo
+>&kget; Web Arayüzü</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_Web_Interface.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; Web Arayüzü</phrase>
+	  </textobject>
+	</mediaobject>
+  </screenshot>
+</sect1>
+
+<sect1 id='Verification'>
+
+<title
+>Doğrulama</title>
+  <para
+>İndirmelerinizi doğrulayın.</para>
+  <screenshot>
+    <screeninfo
+>&kget; Doğrulaması</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_verification.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; Doğrulaması</phrase>
+	  </textobject>
+	</mediaobject>
+  </screenshot>
+
+<para
+>İndirmelerinizi <guilabel
+>Otomatik sağlama doğrulaması</guilabel
+> ve <guilabel
+>İmza</guilabel
+> yöntemlerini kullanarak doğrulayabilirsiniz. Yalnızca <guilabel
+>Otomatik doğrulama</guilabel
+> onay kutusunu işaretlemeniz yeterlidir.</para>
+</sect1>
+
+<sect1 id="Integration">
+<title
+>Tümleşim</title>
+  <variablelist>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Konqueror’un indirme yöneticisi olarak kullan</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>&kget; uygulamasını &konqueror; için indirme yöneticiniz olarak ayarlayabilirsiniz.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>İndirilecek dosyalar için panoyu izle</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para
+>Panoya kopyalanan &URL;’leri indirmek isteyip istemediğinizi soran bu özelliği açabilirsiniz. </para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+</sect1>
+
+<sect1 id="Advanced">
+<title
+>Gelişmiş</title>
+  <para
+>Gelişmiş Seçenekleri değiştirin.</para>
+  <screenshot>
+    <screeninfo
+>&kget; Gelişmiş Seçenekleri</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_Advanced.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; Gelişmiş Seçenekleri</phrase>
+	  </textobject>
+	</mediaobject>
+  </screenshot>
+
+  <variablelist>
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Sistem tepsisi simgesini etkinleştir</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Bu onay kutusu, &kget; sistem tepsisi simgesini etkinleştirir.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Aktarımlar tamamlanınca yürütülecek eylem</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Tüm indirmeler bittikten sonra &kget; uygulamasından çıkılmasını etkinleştirmek için bu kutuyu işaretleyin. Başlangıçta indirme durumunun geri yüklenmesini seçebilirsiniz; örneğin, Tüm İndirmeleri Durdur/Tüm İndirmeleri Başlat.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>Geçmiş arka ucu</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>Geçmiş arka ucunuzu Sqlite veya Xml olarak seçebilirsiniz.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term>
+	<menuchoice>
+	  <guimenuitem
+>&kde; global ilerleme izlemesini etkinleştir</guimenuitem>
+	</menuchoice>
+      </term>
+      <listitem>
+	<para>
+	  <action
+>&kget; uygulamasını her indirmeyi tek tek veya genel ilerlemeyi gösterecek biçimde ayarlayabilirsiniz.</action>
+	</para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+</sect1>
+
+<sect1 id="Plugins">
+<title
+>Eklentiler</title>
+  <screenshot>
+    <screeninfo
+>&kget; Eklenti Seçenekleri</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_plugins.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; Eklenti Seçenekleri</phrase>
+	  </textobject>
+	</mediaobject>
+  </screenshot>
+  <para
+>Bu sayfada, kullanılacak aktarım eklentilerini seçebilirsiniz. Bir eklentinin varsayılan ayarlarını değiştirmek için <inlinemediaobject
+><imageobject
+><imagedata fileref="pluginsettings.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> düğmesini kullanın.</para>
+
+ </sect1>
+
+</chapter>
+
+<chapter id="Main_Window">
+<title
+>Ana Pencere</title>
+<para
+>&kget; Ana Penceresine Genel Bakış</para>
+<screenshot>
+  <screeninfo
+>&kget; ekran görüntüsü</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="file.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kget; ekran görüntüsü</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+
+<sect1 id='File_Options'>
+<title
+>Dosya Menüsü</title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Yeni Aktarım…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>İndirilecek yeni bir dosya ekler</action
+></para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>L</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Bağlantılar İçe Aktar…</guimenuitem
+> </menuchoice
+></term>
+<listitem>
+<screenshot>
+  <screeninfo
+>Bağlantılar İçe Aktar</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="import_link.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>Bağlantılar İçe Aktar</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+><action
+>Bu eylem, hangi dosyaların indirileceğini görüp düzenleyebileceğiniz başka bir pencere açar. Ayrıca <guilabel
+>Videolar</guilabel
+>, <guilabel
+>Görseller</guilabel
+>, <guilabel
+>Sesler</guilabel
+> ve <guilabel
+>Arşivler</guilabel
+> ögelerine göre seçim yapabilirsiniz. Sonuçları süzmek için bir metin kutusu da vardır.</action
+></para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>I</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Aktarımlar İçe Aktar…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Bir <filename class="extension"
+>*.kgt</filename
+>, <filename class="extension"
+>*.metalink</filename
+>, <filename class="extension"
+>*.meta4</filename
+> veya <filename class="extension"
+>*.torrent</filename
+> dosyası yükler.</action
+></para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>E</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Aktarım Listesini Dışa Aktar…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Vurgulanan bağlantıları, sonradan yüklenmek üzere bir <filename class="extension"
+>.kgt</filename
+> dosyasına dışa aktarır.</action
+></para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Bir Metalink Oluştur</guimenuitem
+> </menuchoice
+></term>
+<listitem>
+<screenshot>
+  <screeninfo
+>Bir Metalink oluşturma 0</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="metalink0.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>Bir Metalink Oluşturma 0</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+>Yeni bir Metalink oluşturmakla var olan bir Metalink’i yüklemek arasında seçim yapın. İlerlemek için <guilabel
+>Sonraki</guilabel
+> düğmesine tıklayın.</para>
+
+<screenshot>
+  <screeninfo
+>Bir Metalink oluşturma 1</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="metalink1.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>Bir Metalink Oluşturma 1</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+>Burada bazı genel isteğe bağlı bilgiler girebilirsiniz; örneğin, bu Metalink’in nereden alınabileceği (&URL;’yi <guilabel
+>Kaynak</guilabel
+> ögesinin yanındaki metin kutusuna girin).</para>
+
+<screenshot>
+  <screeninfo
+>Bir Metalink oluşturma 2</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="metalink2.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>Bir Metalink Oluşturma 2</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+>Burada, dosyayı indirmeye çalıştığınız yerin &URL;’sini girmeniz gerekir. İndirmek istediğiniz dosya için birden çok yansı ekliyorsanız belirli bir yansı için Yeğleme (Öncelik) gibi bazı isteğe bağlı bilgiler de girebilirsiniz.</para>
+
+<screenshot>
+  <screeninfo
+>Bir Metalink oluşturma 3</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="metalink3.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>Bir Metalink Oluşturma 3</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+>İçe aktarılacak tüm dosyalarınızın gösterildiği yeni bir pencere görmelisiniz.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>H</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Aktarım Geçmişi</guimenuitem
+> </menuchoice
+></term>
+<listitem>
+<screenshot>
+  <screeninfo
+>Aktarım Geçmişi</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="kget_transfer_hostory.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>Aktarım Geçmişi</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+<para
+><action
+>&kget; ile indirilen tüm dosyaları görebileceğiniz yeni bir pencere açar. Geçmişinizi süzmek ve temizlemek de içinde olmak üzere buradan yönetebilirsiniz. </action
+></para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Çık</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>&kget; uygulamasından çıkar</action
+></para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+
+</chapter>
+
+<chapter id="credits">
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&kget; </para>
+
+<para
+>Belgelendirme telif hakkı &copy; 2009 Gaurav Chaturvedi <email
+>gaurav.p.chaturvedi@gmail.com </email
+> </para>
+<para
+>Teşekkürler:</para>
+
+<para
+>&Anne-Marie.Mahfouf; &Anne-Marie.Mahfouf.mail; (DocBook ile ilgili konulardaki yardımları için)</para>
+<para
+>&Jonathan.Drews; &Jonathan.Drews.mail; (eski &kget; belgelendirmesinden pek çok şey kopyalanıp yapıştırıldı) </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+// vim:ts=2:sw=2:tw=78:noet:noai
+-->
